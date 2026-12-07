@@ -1,4 +1,4 @@
-"""Regression smoke tests for Salvador v0.1.7."""
+"""Regression smoke tests for Salvador v0.1.8."""
 
 from __future__ import annotations
 
@@ -10,8 +10,8 @@ from salvador.parser import read
 from salvador.utils import is_vertex_cover
 
 
-def test_version_is_017() -> None:
-    assert __version__ == "0.1.7"
+def test_version_is_018() -> None:
+    assert __version__ == "0.1.8"
 
 
 def test_small_benchmark_cover_is_valid() -> None:
@@ -324,3 +324,56 @@ def test_bipartite_layers_c9_valid_exact_on_bipartite_and_refined_by_c17() -> No
                 assert len(c9) == tau
         cands = final_candidates(G)
         assert len(cands["c17"]) <= len(cands["c9"])
+
+
+def test_seeded_first_layer_contains_every_edge_of_the_remainder() -> None:
+    """With the modulator X supplied, the first layer of c9 is built from a proper colouring of G - X, so it
+    contains every edge of G - X, and the cover of the layers is a vertex cover of G."""
+    import random
+
+    from salvador import bipartite_peel as bp
+
+    rng = random.Random(18)
+    for t in range(60):
+        a, b, k = rng.randint(3, 9), rng.randint(3, 9), rng.randint(0, 4)
+        left, right = [("l", i) for i in range(a)], [("r", i) for i in range(b)]
+        X = [("x", i) for i in range(k)]
+        G = nx.Graph()
+        G.add_nodes_from(left + right + X)
+        G.add_edges_from((u, w) for u in left for w in right if rng.random() < 0.4)
+        G.add_edges_from((x, v) for x in X for v in left + right + X if v != x and rng.random() < 0.4)
+        adj = {v: set(G[v]) for v in G}
+        modulator = set(X)
+        assert is_vertex_cover(G, bp.bipartite_layers_cover(adj, modulator=modulator))
+        rest = G.subgraph([v for v in G if v not in modulator])
+        for comp in nx.connected_components(G):
+            if len(comp) < 2:
+                continue
+            layers = bp.bipartite_layers(adj, comp, [v for v in adj if v in comp], modulator)
+            first = layers[0][0]
+            for u, v in rest.edges:
+                if u in comp:
+                    assert v in first.get(u, set())
+
+
+def test_truncated_koenig_cover_is_valid_and_within_the_capped_bound() -> None:
+    """bipartite_cover keeps the smallest of the Koenig cover and the truncated covers K_1..K_(p+1): it is a
+    vertex cover with (p + 1)|D| <= (p + 2)|M| for the matching M it ends with (p Hopcroft-Karp phases)."""
+    import random
+
+    from salvador import bipartite_peel as bp
+
+    rng = random.Random(8)
+    for t in range(80):
+        a, b = rng.randint(2, 14), rng.randint(2, 14)
+        G = nx.bipartite.random_graph(a, b, rng.choice([0.15, 0.3, 0.5]), seed=t)
+        G.remove_nodes_from(list(nx.isolates(G)))
+        if G.number_of_edges() == 0:
+            continue
+        adj = {v: set(G[v]) for v in G}
+        side = {v: (0 if v < a else 1) for v in G}
+        for p in (0, 1, 2, 4, 8):
+            info: dict = {}
+            cover = bp.bipartite_cover(adj, side, p, info)
+            assert is_vertex_cover(G, cover)
+            assert len(cover) * (p + 1) <= (p + 2) * info["matching"]

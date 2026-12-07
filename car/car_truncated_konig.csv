@@ -1,0 +1,1261 @@
+instance,group,n,X,phases,valid,M,D,nu,rho_M,rho_nu,bound,cut,exact
+"oct_n200_d3_k0_r0","OCT modulator k=00",200,0,0,True,80,89,89,1.1125,1.0,True,0,False
+"oct_n200_d3_k0_r0","OCT modulator k=00",200,0,1,True,84,89,89,1.059524,1.0,True,0,False
+"oct_n200_d3_k0_r0","OCT modulator k=00",200,0,2,True,87,89,89,1.022989,1.0,True,0,False
+"oct_n200_d3_k0_r0","OCT modulator k=00",200,0,4,True,89,89,89,1.0,1.0,True,0,True
+"oct_n200_d3_k0_r0","OCT modulator k=00",200,0,8,True,89,89,89,1.0,1.0,True,0,True
+"oct_n200_d3_k1_r0","OCT modulator k=01",200,1,0,True,71,91,87,1.28169,1.045977,True,0,False
+"oct_n200_d3_k1_r0","OCT modulator k=01",200,1,1,True,78,90,87,1.153846,1.034483,True,0,False
+"oct_n200_d3_k1_r0","OCT modulator k=01",200,1,2,True,83,89,87,1.072289,1.022989,True,0,False
+"oct_n200_d3_k1_r0","OCT modulator k=01",200,1,4,True,87,87,87,1.0,1.0,True,0,True
+"oct_n200_d3_k1_r0","OCT modulator k=01",200,1,8,True,87,87,87,1.0,1.0,True,0,True
+"oct_n200_d3_k2_r0","OCT modulator k=02",200,2,0,True,78,92,92,1.179487,1.0,True,0,False
+"oct_n200_d3_k2_r0","OCT modulator k=02",200,2,1,True,82,92,92,1.121951,1.0,True,0,False
+"oct_n200_d3_k2_r0","OCT modulator k=02",200,2,2,True,87,92,92,1.057471,1.0,True,0,False
+"oct_n200_d3_k2_r0","OCT modulator k=02",200,2,4,True,91,92,92,1.010989,1.0,True,0,False
+"oct_n200_d3_k2_r0","OCT modulator k=02",200,2,8,True,92,92,92,1.0,1.0,True,0,True
+"oct_n200_d3_k4_r0","OCT modulator k=04",200,4,0,True,78,93,91,1.192308,1.021978,True,0,False
+"oct_n200_d3_k4_r0","OCT modulator k=04",200,4,1,True,82,93,91,1.134146,1.021978,True,0,False
+"oct_n200_d3_k4_r0","OCT modulator k=04",200,4,2,True,89,91,91,1.022472,1.0,True,0,False
+"oct_n200_d3_k4_r0","OCT modulator k=04",200,4,4,True,91,91,91,1.0,1.0,True,0,True
+"oct_n200_d3_k4_r0","OCT modulator k=04",200,4,8,True,91,91,91,1.0,1.0,True,0,True
+"oct_n200_d3_k8_r0","OCT modulator k=08",200,8,0,True,80,92,90,1.15,1.022222,True,0,False
+"oct_n200_d3_k8_r0","OCT modulator k=08",200,8,1,True,85,91,90,1.070588,1.011111,True,0,False
+"oct_n200_d3_k8_r0","OCT modulator k=08",200,8,2,True,88,90,90,1.022727,1.0,True,0,False
+"oct_n200_d3_k8_r0","OCT modulator k=08",200,8,4,True,90,90,90,1.0,1.0,True,0,True
+"oct_n200_d3_k8_r0","OCT modulator k=08",200,8,8,True,90,90,90,1.0,1.0,True,0,True
+"oct_n200_d3_k12_r0","OCT modulator k=12",200,12,0,True,78,88,87,1.128205,1.011494,True,0,False
+"oct_n200_d3_k12_r0","OCT modulator k=12",200,12,1,True,81,87,87,1.074074,1.0,True,0,False
+"oct_n200_d3_k12_r0","OCT modulator k=12",200,12,2,True,84,87,87,1.035714,1.0,True,0,False
+"oct_n200_d3_k12_r0","OCT modulator k=12",200,12,4,True,87,87,87,1.0,1.0,True,0,True
+"oct_n200_d3_k12_r0","OCT modulator k=12",200,12,8,True,87,87,87,1.0,1.0,True,0,True
+"oct_n200_d3_k16_r0","OCT modulator k=16",200,16,0,True,69,88,87,1.275362,1.011494,True,0,False
+"oct_n200_d3_k16_r0","OCT modulator k=16",200,16,1,True,79,88,87,1.113924,1.011494,True,0,False
+"oct_n200_d3_k16_r0","OCT modulator k=16",200,16,2,True,81,88,87,1.08642,1.011494,True,0,False
+"oct_n200_d3_k16_r0","OCT modulator k=16",200,16,4,True,85,88,87,1.035294,1.011494,True,0,False
+"oct_n200_d3_k16_r0","OCT modulator k=16",200,16,8,True,87,87,87,1.0,1.0,True,0,True
+"oddedges_n200_d3_q1_r0","odd-cycle edges q=01",200,1,0,True,81,96,93,1.185185,1.032258,True,0,False
+"oddedges_n200_d3_q1_r0","odd-cycle edges q=01",200,1,1,True,88,93,93,1.056818,1.0,True,0,False
+"oddedges_n200_d3_q1_r0","odd-cycle edges q=01",200,1,2,True,92,93,93,1.01087,1.0,True,0,False
+"oddedges_n200_d3_q1_r0","odd-cycle edges q=01",200,1,4,True,93,93,93,1.0,1.0,True,0,True
+"oddedges_n200_d3_q1_r0","odd-cycle edges q=01",200,1,8,True,93,93,93,1.0,1.0,True,0,True
+"oddedges_n200_d3_q2_r0","odd-cycle edges q=02",200,2,0,True,75,94,92,1.253333,1.021739,True,0,False
+"oddedges_n200_d3_q2_r0","odd-cycle edges q=02",200,2,1,True,82,94,92,1.146341,1.021739,True,0,False
+"oddedges_n200_d3_q2_r0","odd-cycle edges q=02",200,2,2,True,84,94,92,1.119048,1.021739,True,0,False
+"oddedges_n200_d3_q2_r0","odd-cycle edges q=02",200,2,4,True,89,92,92,1.033708,1.0,True,0,False
+"oddedges_n200_d3_q2_r0","odd-cycle edges q=02",200,2,8,True,92,92,92,1.0,1.0,True,0,True
+"oddedges_n200_d3_q4_r0","odd-cycle edges q=04",200,4,0,True,76,90,89,1.184211,1.011236,True,0,False
+"oddedges_n200_d3_q4_r0","odd-cycle edges q=04",200,4,1,True,82,90,89,1.097561,1.011236,True,0,False
+"oddedges_n200_d3_q4_r0","odd-cycle edges q=04",200,4,2,True,87,89,89,1.022989,1.0,True,0,False
+"oddedges_n200_d3_q4_r0","odd-cycle edges q=04",200,4,4,True,89,89,89,1.0,1.0,True,0,True
+"oddedges_n200_d3_q4_r0","odd-cycle edges q=04",200,4,8,True,89,89,89,1.0,1.0,True,0,True
+"oddedges_n200_d3_q8_r0","odd-cycle edges q=08",200,8,0,True,78,89,88,1.141026,1.011364,True,0,False
+"oddedges_n200_d3_q8_r0","odd-cycle edges q=08",200,8,1,True,83,88,88,1.060241,1.0,True,0,False
+"oddedges_n200_d3_q8_r0","odd-cycle edges q=08",200,8,2,True,84,88,88,1.047619,1.0,True,0,False
+"oddedges_n200_d3_q8_r0","odd-cycle edges q=08",200,8,4,True,87,88,88,1.011494,1.0,True,0,False
+"oddedges_n200_d3_q8_r0","odd-cycle edges q=08",200,8,8,True,88,88,88,1.0,1.0,True,0,True
+"oddedges_n200_d3_q20_r0","odd-cycle edges q=20",200,19,0,True,69,86,83,1.246377,1.036145,True,0,False
+"oddedges_n200_d3_q20_r0","odd-cycle edges q=20",200,19,1,True,77,85,83,1.103896,1.024096,True,0,False
+"oddedges_n200_d3_q20_r0","odd-cycle edges q=20",200,19,2,True,80,85,83,1.0625,1.024096,True,0,False
+"oddedges_n200_d3_q20_r0","odd-cycle edges q=20",200,19,4,True,83,83,83,1.0,1.0,True,0,True
+"oddedges_n200_d3_q20_r0","odd-cycle edges q=20",200,19,8,True,83,83,83,1.0,1.0,True,0,True
+"oddedges_n200_d3_q60_r0","odd-cycle edges q=60",200,54,0,True,50,55,55,1.1,1.0,True,0,False
+"oddedges_n200_d3_q60_r0","odd-cycle edges q=60",200,54,1,True,51,55,55,1.078431,1.0,True,0,False
+"oddedges_n200_d3_q60_r0","odd-cycle edges q=60",200,54,2,True,52,55,55,1.057692,1.0,True,0,False
+"oddedges_n200_d3_q60_r0","odd-cycle edges q=60",200,54,4,True,55,55,55,1.0,1.0,True,0,True
+"oddedges_n200_d3_q60_r0","odd-cycle edges q=60",200,54,8,True,55,55,55,1.0,1.0,True,0,True
+"delta_n200_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",200,2,0,True,77,92,91,1.194805,1.010989,True,0,False
+"delta_n200_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",200,2,1,True,84,92,91,1.095238,1.010989,True,0,False
+"delta_n200_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",200,2,2,True,87,92,91,1.057471,1.010989,True,0,False
+"delta_n200_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",200,2,4,True,90,91,91,1.011111,1.0,True,3,False
+"delta_n200_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",200,2,8,True,91,91,91,1.0,1.0,True,0,True
+"delta_n200_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",200,4,0,True,77,90,89,1.168831,1.011236,True,0,False
+"delta_n200_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",200,4,1,True,84,90,89,1.071429,1.011236,True,0,False
+"delta_n200_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",200,4,2,True,85,90,89,1.058824,1.011236,True,0,False
+"delta_n200_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",200,4,4,True,88,90,89,1.022727,1.011236,True,0,False
+"delta_n200_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",200,4,8,True,89,89,89,1.0,1.0,True,0,True
+"delta_n200_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",200,10,0,True,74,90,88,1.216216,1.022727,True,0,False
+"delta_n200_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",200,10,1,True,82,89,88,1.085366,1.011364,True,0,False
+"delta_n200_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",200,10,2,True,85,88,88,1.035294,1.0,True,0,False
+"delta_n200_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",200,10,4,True,88,88,88,1.0,1.0,True,0,True
+"delta_n200_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",200,10,8,True,88,88,88,1.0,1.0,True,0,True
+"delta_n200_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",200,20,0,True,68,85,84,1.25,1.011905,True,0,False
+"delta_n200_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",200,20,1,True,76,84,84,1.105263,1.0,True,0,False
+"delta_n200_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",200,20,2,True,79,84,84,1.063291,1.0,True,0,False
+"delta_n200_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",200,20,4,True,83,84,84,1.012048,1.0,True,0,False
+"delta_n200_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",200,20,8,True,84,84,84,1.0,1.0,True,0,True
+"delta_n200_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",200,40,0,True,63,75,74,1.190476,1.013514,True,0,False
+"delta_n200_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",200,40,1,True,68,75,74,1.102941,1.013514,True,0,False
+"delta_n200_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",200,40,2,True,71,74,74,1.042254,1.0,True,0,False
+"delta_n200_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",200,40,4,True,74,74,74,1.0,1.0,True,0,True
+"delta_n200_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",200,40,8,True,74,74,74,1.0,1.0,True,0,True
+"oct_n200_d8_k0_r0","OCT modulator k=00",200,0,0,True,92,100,100,1.086957,1.0,True,0,False
+"oct_n200_d8_k0_r0","OCT modulator k=00",200,0,1,True,98,100,100,1.020408,1.0,True,0,False
+"oct_n200_d8_k0_r0","OCT modulator k=00",200,0,2,True,100,100,100,1.0,1.0,True,0,True
+"oct_n200_d8_k0_r0","OCT modulator k=00",200,0,4,True,100,100,100,1.0,1.0,True,0,True
+"oct_n200_d8_k0_r0","OCT modulator k=00",200,0,8,True,100,100,100,1.0,1.0,True,0,True
+"oct_n200_d8_k1_r0","OCT modulator k=01",200,1,0,True,89,99,99,1.11236,1.0,True,0,False
+"oct_n200_d8_k1_r0","OCT modulator k=01",200,1,1,True,96,99,99,1.03125,1.0,True,0,False
+"oct_n200_d8_k1_r0","OCT modulator k=01",200,1,2,True,98,99,99,1.010204,1.0,True,0,False
+"oct_n200_d8_k1_r0","OCT modulator k=01",200,1,4,True,99,99,99,1.0,1.0,True,0,True
+"oct_n200_d8_k1_r0","OCT modulator k=01",200,1,8,True,99,99,99,1.0,1.0,True,0,True
+"oct_n200_d8_k2_r0","OCT modulator k=02",200,2,0,True,89,99,99,1.11236,1.0,True,0,False
+"oct_n200_d8_k2_r0","OCT modulator k=02",200,2,1,True,97,99,99,1.020619,1.0,True,0,False
+"oct_n200_d8_k2_r0","OCT modulator k=02",200,2,2,True,98,99,99,1.010204,1.0,True,0,False
+"oct_n200_d8_k2_r0","OCT modulator k=02",200,2,4,True,99,99,99,1.0,1.0,True,0,True
+"oct_n200_d8_k2_r0","OCT modulator k=02",200,2,8,True,99,99,99,1.0,1.0,True,0,True
+"oct_n200_d8_k4_r0","OCT modulator k=04",200,4,0,True,90,98,98,1.088889,1.0,True,0,False
+"oct_n200_d8_k4_r0","OCT modulator k=04",200,4,1,True,96,98,98,1.020833,1.0,True,0,False
+"oct_n200_d8_k4_r0","OCT modulator k=04",200,4,2,True,98,98,98,1.0,1.0,True,0,True
+"oct_n200_d8_k4_r0","OCT modulator k=04",200,4,4,True,98,98,98,1.0,1.0,True,0,True
+"oct_n200_d8_k4_r0","OCT modulator k=04",200,4,8,True,98,98,98,1.0,1.0,True,0,True
+"oct_n200_d8_k8_r0","OCT modulator k=08",200,8,0,True,86,96,96,1.116279,1.0,True,0,False
+"oct_n200_d8_k8_r0","OCT modulator k=08",200,8,1,True,94,96,96,1.021277,1.0,True,0,False
+"oct_n200_d8_k8_r0","OCT modulator k=08",200,8,2,True,95,96,96,1.010526,1.0,True,0,False
+"oct_n200_d8_k8_r0","OCT modulator k=08",200,8,4,True,96,96,96,1.0,1.0,True,0,True
+"oct_n200_d8_k8_r0","OCT modulator k=08",200,8,8,True,96,96,96,1.0,1.0,True,0,True
+"oct_n200_d8_k12_r0","OCT modulator k=12",200,12,0,True,87,94,94,1.08046,1.0,True,0,False
+"oct_n200_d8_k12_r0","OCT modulator k=12",200,12,1,True,92,94,94,1.021739,1.0,True,0,False
+"oct_n200_d8_k12_r0","OCT modulator k=12",200,12,2,True,93,94,94,1.010753,1.0,True,0,False
+"oct_n200_d8_k12_r0","OCT modulator k=12",200,12,4,True,94,94,94,1.0,1.0,True,0,True
+"oct_n200_d8_k12_r0","OCT modulator k=12",200,12,8,True,94,94,94,1.0,1.0,True,0,True
+"oct_n200_d8_k16_r0","OCT modulator k=16",200,16,0,True,85,92,92,1.082353,1.0,True,0,False
+"oct_n200_d8_k16_r0","OCT modulator k=16",200,16,1,True,91,92,92,1.010989,1.0,True,0,False
+"oct_n200_d8_k16_r0","OCT modulator k=16",200,16,2,True,92,92,92,1.0,1.0,True,0,True
+"oct_n200_d8_k16_r0","OCT modulator k=16",200,16,4,True,92,92,92,1.0,1.0,True,0,True
+"oct_n200_d8_k16_r0","OCT modulator k=16",200,16,8,True,92,92,92,1.0,1.0,True,0,True
+"oddedges_n200_d8_q1_r0","odd-cycle edges q=01",200,1,0,True,92,99,99,1.076087,1.0,True,0,False
+"oddedges_n200_d8_q1_r0","odd-cycle edges q=01",200,1,1,True,96,99,99,1.03125,1.0,True,0,False
+"oddedges_n200_d8_q1_r0","odd-cycle edges q=01",200,1,2,True,99,99,99,1.0,1.0,True,0,True
+"oddedges_n200_d8_q1_r0","odd-cycle edges q=01",200,1,4,True,99,99,99,1.0,1.0,True,0,True
+"oddedges_n200_d8_q1_r0","odd-cycle edges q=01",200,1,8,True,99,99,99,1.0,1.0,True,0,True
+"oddedges_n200_d8_q2_r0","odd-cycle edges q=02",200,2,0,True,92,99,99,1.076087,1.0,True,0,False
+"oddedges_n200_d8_q2_r0","odd-cycle edges q=02",200,2,1,True,96,99,99,1.03125,1.0,True,0,False
+"oddedges_n200_d8_q2_r0","odd-cycle edges q=02",200,2,2,True,99,99,99,1.0,1.0,True,0,True
+"oddedges_n200_d8_q2_r0","odd-cycle edges q=02",200,2,4,True,99,99,99,1.0,1.0,True,0,True
+"oddedges_n200_d8_q2_r0","odd-cycle edges q=02",200,2,8,True,99,99,99,1.0,1.0,True,0,True
+"oddedges_n200_d8_q4_r0","odd-cycle edges q=04",200,4,0,True,89,97,97,1.089888,1.0,True,0,False
+"oddedges_n200_d8_q4_r0","odd-cycle edges q=04",200,4,1,True,96,97,97,1.010417,1.0,True,0,False
+"oddedges_n200_d8_q4_r0","odd-cycle edges q=04",200,4,2,True,97,97,97,1.0,1.0,True,0,True
+"oddedges_n200_d8_q4_r0","odd-cycle edges q=04",200,4,4,True,97,97,97,1.0,1.0,True,0,True
+"oddedges_n200_d8_q4_r0","odd-cycle edges q=04",200,4,8,True,97,97,97,1.0,1.0,True,0,True
+"oddedges_n200_d8_q8_r0","odd-cycle edges q=08",200,8,0,True,87,92,92,1.057471,1.0,True,0,False
+"oddedges_n200_d8_q8_r0","odd-cycle edges q=08",200,8,1,True,92,92,92,1.0,1.0,True,0,True
+"oddedges_n200_d8_q8_r0","odd-cycle edges q=08",200,8,2,True,92,92,92,1.0,1.0,True,0,True
+"oddedges_n200_d8_q8_r0","odd-cycle edges q=08",200,8,4,True,92,92,92,1.0,1.0,True,0,True
+"oddedges_n200_d8_q8_r0","odd-cycle edges q=08",200,8,8,True,92,92,92,1.0,1.0,True,0,True
+"oddedges_n200_d8_q20_r0","odd-cycle edges q=20",200,19,0,True,81,89,89,1.098765,1.0,True,0,False
+"oddedges_n200_d8_q20_r0","odd-cycle edges q=20",200,19,1,True,86,89,89,1.034884,1.0,True,0,False
+"oddedges_n200_d8_q20_r0","odd-cycle edges q=20",200,19,2,True,89,89,89,1.0,1.0,True,0,True
+"oddedges_n200_d8_q20_r0","odd-cycle edges q=20",200,19,4,True,89,89,89,1.0,1.0,True,0,True
+"oddedges_n200_d8_q20_r0","odd-cycle edges q=20",200,19,8,True,89,89,89,1.0,1.0,True,0,True
+"oddedges_n200_d8_q60_r0","odd-cycle edges q=60",200,54,0,True,65,70,70,1.076923,1.0,True,0,False
+"oddedges_n200_d8_q60_r0","odd-cycle edges q=60",200,54,1,True,69,70,70,1.014493,1.0,True,0,False
+"oddedges_n200_d8_q60_r0","odd-cycle edges q=60",200,54,2,True,70,70,70,1.0,1.0,True,0,True
+"oddedges_n200_d8_q60_r0","odd-cycle edges q=60",200,54,4,True,70,70,70,1.0,1.0,True,0,True
+"oddedges_n200_d8_q60_r0","odd-cycle edges q=60",200,54,8,True,70,70,70,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",200,2,0,True,91,99,99,1.087912,1.0,True,0,False
+"delta_n200_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",200,2,1,True,97,99,99,1.020619,1.0,True,0,False
+"delta_n200_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",200,2,2,True,98,99,99,1.010204,1.0,True,0,False
+"delta_n200_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",200,2,4,True,99,99,99,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",200,2,8,True,99,99,99,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",200,4,0,True,90,98,98,1.088889,1.0,True,0,False
+"delta_n200_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",200,4,1,True,94,98,98,1.042553,1.0,True,0,False
+"delta_n200_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",200,4,2,True,97,98,98,1.010309,1.0,True,0,False
+"delta_n200_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",200,4,4,True,98,98,98,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",200,4,8,True,98,98,98,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",200,10,0,True,88,94,94,1.068182,1.0,True,0,False
+"delta_n200_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",200,10,1,True,92,94,94,1.021739,1.0,True,0,False
+"delta_n200_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",200,10,2,True,93,94,94,1.010753,1.0,True,0,False
+"delta_n200_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",200,10,4,True,94,94,94,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",200,10,8,True,94,94,94,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",200,20,0,True,83,90,90,1.084337,1.0,True,0,False
+"delta_n200_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",200,20,1,True,88,90,90,1.022727,1.0,True,0,False
+"delta_n200_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",200,20,2,True,89,90,90,1.011236,1.0,True,0,False
+"delta_n200_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",200,20,4,True,90,90,90,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",200,20,8,True,90,90,90,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",200,40,0,True,72,80,80,1.111111,1.0,True,0,False
+"delta_n200_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",200,40,1,True,78,80,80,1.025641,1.0,True,0,False
+"delta_n200_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",200,40,2,True,80,80,80,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",200,40,4,True,80,80,80,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",200,40,8,True,80,80,80,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",200,104,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",200,104,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",200,104,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",200,104,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",200,104,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",200,104,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",200,104,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",200,104,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",200,104,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",200,104,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",200,110,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",200,110,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",200,110,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",200,110,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",200,110,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",200,110,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",200,110,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",200,110,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",200,110,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",200,110,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",200,120,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",200,120,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",200,120,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",200,120,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",200,120,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",200,120,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",200,120,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",200,120,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",200,120,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",200,120,8,True,0,0,0,1.0,1.0,True,0,True
+"oct_n200_d3_k0_r1","OCT modulator k=00",200,0,0,True,82,95,93,1.158537,1.021505,True,0,False
+"oct_n200_d3_k0_r1","OCT modulator k=00",200,0,1,True,86,95,93,1.104651,1.021505,True,0,False
+"oct_n200_d3_k0_r1","OCT modulator k=00",200,0,2,True,90,95,93,1.055556,1.021505,True,0,False
+"oct_n200_d3_k0_r1","OCT modulator k=00",200,0,4,True,93,93,93,1.0,1.0,True,0,True
+"oct_n200_d3_k0_r1","OCT modulator k=00",200,0,8,True,93,93,93,1.0,1.0,True,0,True
+"oct_n200_d3_k1_r1","OCT modulator k=01",200,1,0,True,77,89,88,1.155844,1.011364,True,0,False
+"oct_n200_d3_k1_r1","OCT modulator k=01",200,1,1,True,82,88,88,1.073171,1.0,True,0,False
+"oct_n200_d3_k1_r1","OCT modulator k=01",200,1,2,True,86,88,88,1.023256,1.0,True,0,False
+"oct_n200_d3_k1_r1","OCT modulator k=01",200,1,4,True,88,88,88,1.0,1.0,True,0,True
+"oct_n200_d3_k1_r1","OCT modulator k=01",200,1,8,True,88,88,88,1.0,1.0,True,0,True
+"oct_n200_d3_k2_r1","OCT modulator k=02",200,2,0,True,78,95,94,1.217949,1.010638,True,0,False
+"oct_n200_d3_k2_r1","OCT modulator k=02",200,2,1,True,83,95,94,1.144578,1.010638,True,0,False
+"oct_n200_d3_k2_r1","OCT modulator k=02",200,2,2,True,87,94,94,1.08046,1.0,True,0,False
+"oct_n200_d3_k2_r1","OCT modulator k=02",200,2,4,True,91,94,94,1.032967,1.0,True,0,False
+"oct_n200_d3_k2_r1","OCT modulator k=02",200,2,8,True,94,94,94,1.0,1.0,True,0,True
+"oct_n200_d3_k4_r1","OCT modulator k=04",200,4,0,True,78,92,91,1.179487,1.010989,True,0,False
+"oct_n200_d3_k4_r1","OCT modulator k=04",200,4,1,True,82,92,91,1.121951,1.010989,True,0,False
+"oct_n200_d3_k4_r1","OCT modulator k=04",200,4,2,True,86,92,91,1.069767,1.010989,True,0,False
+"oct_n200_d3_k4_r1","OCT modulator k=04",200,4,4,True,89,92,91,1.033708,1.010989,True,1,False
+"oct_n200_d3_k4_r1","OCT modulator k=04",200,4,8,True,91,91,91,1.0,1.0,True,0,True
+"oct_n200_d3_k8_r1","OCT modulator k=08",200,8,0,True,79,93,92,1.177215,1.01087,True,0,False
+"oct_n200_d3_k8_r1","OCT modulator k=08",200,8,1,True,83,93,92,1.120482,1.01087,True,0,False
+"oct_n200_d3_k8_r1","OCT modulator k=08",200,8,2,True,88,93,92,1.056818,1.01087,True,0,False
+"oct_n200_d3_k8_r1","OCT modulator k=08",200,8,4,True,91,92,92,1.010989,1.0,True,0,False
+"oct_n200_d3_k8_r1","OCT modulator k=08",200,8,8,True,92,92,92,1.0,1.0,True,0,True
+"oct_n200_d3_k12_r1","OCT modulator k=12",200,12,0,True,73,87,87,1.191781,1.0,True,0,False
+"oct_n200_d3_k12_r1","OCT modulator k=12",200,12,1,True,81,87,87,1.074074,1.0,True,0,False
+"oct_n200_d3_k12_r1","OCT modulator k=12",200,12,2,True,86,87,87,1.011628,1.0,True,0,False
+"oct_n200_d3_k12_r1","OCT modulator k=12",200,12,4,True,87,87,87,1.0,1.0,True,0,True
+"oct_n200_d3_k12_r1","OCT modulator k=12",200,12,8,True,87,87,87,1.0,1.0,True,0,True
+"oct_n200_d3_k16_r1","OCT modulator k=16",200,16,0,True,72,86,85,1.194444,1.011765,True,0,False
+"oct_n200_d3_k16_r1","OCT modulator k=16",200,16,1,True,76,85,85,1.118421,1.0,True,0,False
+"oct_n200_d3_k16_r1","OCT modulator k=16",200,16,2,True,81,85,85,1.049383,1.0,True,0,False
+"oct_n200_d3_k16_r1","OCT modulator k=16",200,16,4,True,84,85,85,1.011905,1.0,True,0,False
+"oct_n200_d3_k16_r1","OCT modulator k=16",200,16,8,True,85,85,85,1.0,1.0,True,0,True
+"oddedges_n200_d3_q1_r1","odd-cycle edges q=01",200,1,0,True,78,91,90,1.166667,1.011111,True,0,False
+"oddedges_n200_d3_q1_r1","odd-cycle edges q=01",200,1,1,True,81,90,90,1.111111,1.0,True,0,False
+"oddedges_n200_d3_q1_r1","odd-cycle edges q=01",200,1,2,True,85,90,90,1.058824,1.0,True,0,False
+"oddedges_n200_d3_q1_r1","odd-cycle edges q=01",200,1,4,True,88,90,90,1.022727,1.0,True,0,False
+"oddedges_n200_d3_q1_r1","odd-cycle edges q=01",200,1,8,True,90,90,90,1.0,1.0,True,0,True
+"oddedges_n200_d3_q2_r1","odd-cycle edges q=02",200,2,0,True,75,85,84,1.133333,1.011905,True,0,False
+"oddedges_n200_d3_q2_r1","odd-cycle edges q=02",200,2,1,True,79,84,84,1.063291,1.0,True,0,False
+"oddedges_n200_d3_q2_r1","odd-cycle edges q=02",200,2,2,True,82,84,84,1.02439,1.0,True,0,False
+"oddedges_n200_d3_q2_r1","odd-cycle edges q=02",200,2,4,True,84,84,84,1.0,1.0,True,0,True
+"oddedges_n200_d3_q2_r1","odd-cycle edges q=02",200,2,8,True,84,84,84,1.0,1.0,True,0,True
+"oddedges_n200_d3_q4_r1","odd-cycle edges q=04",200,4,0,True,75,90,89,1.2,1.011236,True,0,False
+"oddedges_n200_d3_q4_r1","odd-cycle edges q=04",200,4,1,True,82,90,89,1.097561,1.011236,True,0,False
+"oddedges_n200_d3_q4_r1","odd-cycle edges q=04",200,4,2,True,84,90,89,1.071429,1.011236,True,0,False
+"oddedges_n200_d3_q4_r1","odd-cycle edges q=04",200,4,4,True,87,89,89,1.022989,1.0,True,0,False
+"oddedges_n200_d3_q4_r1","odd-cycle edges q=04",200,4,8,True,89,89,89,1.0,1.0,True,0,True
+"oddedges_n200_d3_q8_r1","odd-cycle edges q=08",200,7,0,True,77,91,90,1.181818,1.011111,True,0,False
+"oddedges_n200_d3_q8_r1","odd-cycle edges q=08",200,7,1,True,80,90,90,1.125,1.0,True,0,False
+"oddedges_n200_d3_q8_r1","odd-cycle edges q=08",200,7,2,True,87,90,90,1.034483,1.0,True,0,False
+"oddedges_n200_d3_q8_r1","odd-cycle edges q=08",200,7,4,True,89,90,90,1.011236,1.0,True,0,False
+"oddedges_n200_d3_q8_r1","odd-cycle edges q=08",200,7,8,True,90,90,90,1.0,1.0,True,0,True
+"oddedges_n200_d3_q20_r1","odd-cycle edges q=20",200,20,0,True,69,83,82,1.202899,1.012195,True,0,False
+"oddedges_n200_d3_q20_r1","odd-cycle edges q=20",200,20,1,True,75,83,82,1.106667,1.012195,True,0,False
+"oddedges_n200_d3_q20_r1","odd-cycle edges q=20",200,20,2,True,78,82,82,1.051282,1.0,True,0,False
+"oddedges_n200_d3_q20_r1","odd-cycle edges q=20",200,20,4,True,82,82,82,1.0,1.0,True,0,True
+"oddedges_n200_d3_q20_r1","odd-cycle edges q=20",200,20,8,True,82,82,82,1.0,1.0,True,0,True
+"oddedges_n200_d3_q60_r1","odd-cycle edges q=60",200,44,0,True,56,67,66,1.196429,1.015152,True,0,False
+"oddedges_n200_d3_q60_r1","odd-cycle edges q=60",200,44,1,True,59,67,66,1.135593,1.015152,True,0,False
+"oddedges_n200_d3_q60_r1","odd-cycle edges q=60",200,44,2,True,63,67,66,1.063492,1.015152,True,0,False
+"oddedges_n200_d3_q60_r1","odd-cycle edges q=60",200,44,4,True,66,66,66,1.0,1.0,True,0,True
+"oddedges_n200_d3_q60_r1","odd-cycle edges q=60",200,44,8,True,66,66,66,1.0,1.0,True,0,True
+"delta_n200_d3_delta0.01_r1","delta-almost-bipartite delta=0.01",200,2,0,True,76,95,93,1.25,1.021505,True,0,False
+"delta_n200_d3_delta0.01_r1","delta-almost-bipartite delta=0.01",200,2,1,True,84,95,93,1.130952,1.021505,True,0,False
+"delta_n200_d3_delta0.01_r1","delta-almost-bipartite delta=0.01",200,2,2,True,88,94,93,1.068182,1.010753,True,0,False
+"delta_n200_d3_delta0.01_r1","delta-almost-bipartite delta=0.01",200,2,4,True,93,93,93,1.0,1.0,True,0,True
+"delta_n200_d3_delta0.01_r1","delta-almost-bipartite delta=0.01",200,2,8,True,93,93,93,1.0,1.0,True,0,True
+"delta_n200_d3_delta0.02_r1","delta-almost-bipartite delta=0.02",200,4,0,True,75,88,86,1.173333,1.023256,True,0,False
+"delta_n200_d3_delta0.02_r1","delta-almost-bipartite delta=0.02",200,4,1,True,80,87,86,1.0875,1.011628,True,0,False
+"delta_n200_d3_delta0.02_r1","delta-almost-bipartite delta=0.02",200,4,2,True,83,87,86,1.048193,1.011628,True,0,False
+"delta_n200_d3_delta0.02_r1","delta-almost-bipartite delta=0.02",200,4,4,True,86,86,86,1.0,1.0,True,0,True
+"delta_n200_d3_delta0.02_r1","delta-almost-bipartite delta=0.02",200,4,8,True,86,86,86,1.0,1.0,True,0,True
+"delta_n200_d3_delta0.05_r1","delta-almost-bipartite delta=0.05",200,10,0,True,69,86,81,1.246377,1.061728,True,0,False
+"delta_n200_d3_delta0.05_r1","delta-almost-bipartite delta=0.05",200,10,1,True,75,86,81,1.146667,1.061728,True,0,False
+"delta_n200_d3_delta0.05_r1","delta-almost-bipartite delta=0.05",200,10,2,True,77,86,81,1.116883,1.061728,True,0,False
+"delta_n200_d3_delta0.05_r1","delta-almost-bipartite delta=0.05",200,10,4,True,80,81,81,1.0125,1.0,True,0,False
+"delta_n200_d3_delta0.05_r1","delta-almost-bipartite delta=0.05",200,10,8,True,81,81,81,1.0,1.0,True,0,True
+"delta_n200_d3_delta0.1_r1","delta-almost-bipartite delta=0.10",200,20,0,True,72,84,81,1.166667,1.037037,True,0,False
+"delta_n200_d3_delta0.1_r1","delta-almost-bipartite delta=0.10",200,20,1,True,73,84,81,1.150685,1.037037,True,0,False
+"delta_n200_d3_delta0.1_r1","delta-almost-bipartite delta=0.10",200,20,2,True,78,82,81,1.051282,1.012346,True,0,False
+"delta_n200_d3_delta0.1_r1","delta-almost-bipartite delta=0.10",200,20,4,True,81,81,81,1.0,1.0,True,0,True
+"delta_n200_d3_delta0.1_r1","delta-almost-bipartite delta=0.10",200,20,8,True,81,81,81,1.0,1.0,True,0,True
+"delta_n200_d3_delta0.2_r1","delta-almost-bipartite delta=0.20",200,40,0,True,64,75,75,1.171875,1.0,True,0,False
+"delta_n200_d3_delta0.2_r1","delta-almost-bipartite delta=0.20",200,40,1,True,71,75,75,1.056338,1.0,True,0,False
+"delta_n200_d3_delta0.2_r1","delta-almost-bipartite delta=0.20",200,40,2,True,74,75,75,1.013514,1.0,True,0,False
+"delta_n200_d3_delta0.2_r1","delta-almost-bipartite delta=0.20",200,40,4,True,75,75,75,1.0,1.0,True,0,True
+"delta_n200_d3_delta0.2_r1","delta-almost-bipartite delta=0.20",200,40,8,True,75,75,75,1.0,1.0,True,0,True
+"oct_n200_d8_k0_r1","OCT modulator k=00",200,0,0,True,91,100,100,1.098901,1.0,True,0,False
+"oct_n200_d8_k0_r1","OCT modulator k=00",200,0,1,True,98,100,100,1.020408,1.0,True,0,False
+"oct_n200_d8_k0_r1","OCT modulator k=00",200,0,2,True,100,100,100,1.0,1.0,True,0,True
+"oct_n200_d8_k0_r1","OCT modulator k=00",200,0,4,True,100,100,100,1.0,1.0,True,0,True
+"oct_n200_d8_k0_r1","OCT modulator k=00",200,0,8,True,100,100,100,1.0,1.0,True,0,True
+"oct_n200_d8_k1_r1","OCT modulator k=01",200,1,0,True,90,99,99,1.1,1.0,True,0,False
+"oct_n200_d8_k1_r1","OCT modulator k=01",200,1,1,True,98,99,99,1.010204,1.0,True,0,False
+"oct_n200_d8_k1_r1","OCT modulator k=01",200,1,2,True,99,99,99,1.0,1.0,True,0,True
+"oct_n200_d8_k1_r1","OCT modulator k=01",200,1,4,True,99,99,99,1.0,1.0,True,0,True
+"oct_n200_d8_k1_r1","OCT modulator k=01",200,1,8,True,99,99,99,1.0,1.0,True,0,True
+"oct_n200_d8_k2_r1","OCT modulator k=02",200,2,0,True,89,99,99,1.11236,1.0,True,0,False
+"oct_n200_d8_k2_r1","OCT modulator k=02",200,2,1,True,96,99,99,1.03125,1.0,True,0,False
+"oct_n200_d8_k2_r1","OCT modulator k=02",200,2,2,True,99,99,99,1.0,1.0,True,0,True
+"oct_n200_d8_k2_r1","OCT modulator k=02",200,2,4,True,99,99,99,1.0,1.0,True,0,True
+"oct_n200_d8_k2_r1","OCT modulator k=02",200,2,8,True,99,99,99,1.0,1.0,True,0,True
+"oct_n200_d8_k4_r1","OCT modulator k=04",200,4,0,True,92,98,98,1.065217,1.0,True,0,False
+"oct_n200_d8_k4_r1","OCT modulator k=04",200,4,1,True,96,98,98,1.020833,1.0,True,0,False
+"oct_n200_d8_k4_r1","OCT modulator k=04",200,4,2,True,97,98,98,1.010309,1.0,True,0,False
+"oct_n200_d8_k4_r1","OCT modulator k=04",200,4,4,True,98,98,98,1.0,1.0,True,0,True
+"oct_n200_d8_k4_r1","OCT modulator k=04",200,4,8,True,98,98,98,1.0,1.0,True,0,True
+"oct_n200_d8_k8_r1","OCT modulator k=08",200,8,0,True,90,96,96,1.066667,1.0,True,0,False
+"oct_n200_d8_k8_r1","OCT modulator k=08",200,8,1,True,93,96,96,1.032258,1.0,True,0,False
+"oct_n200_d8_k8_r1","OCT modulator k=08",200,8,2,True,96,96,96,1.0,1.0,True,0,True
+"oct_n200_d8_k8_r1","OCT modulator k=08",200,8,4,True,96,96,96,1.0,1.0,True,0,True
+"oct_n200_d8_k8_r1","OCT modulator k=08",200,8,8,True,96,96,96,1.0,1.0,True,0,True
+"oct_n200_d8_k12_r1","OCT modulator k=12",200,12,0,True,88,94,94,1.068182,1.0,True,0,False
+"oct_n200_d8_k12_r1","OCT modulator k=12",200,12,1,True,94,94,94,1.0,1.0,True,0,True
+"oct_n200_d8_k12_r1","OCT modulator k=12",200,12,2,True,94,94,94,1.0,1.0,True,0,True
+"oct_n200_d8_k12_r1","OCT modulator k=12",200,12,4,True,94,94,94,1.0,1.0,True,0,True
+"oct_n200_d8_k12_r1","OCT modulator k=12",200,12,8,True,94,94,94,1.0,1.0,True,0,True
+"oct_n200_d8_k16_r1","OCT modulator k=16",200,16,0,True,87,92,92,1.057471,1.0,True,0,False
+"oct_n200_d8_k16_r1","OCT modulator k=16",200,16,1,True,90,92,92,1.022222,1.0,True,0,False
+"oct_n200_d8_k16_r1","OCT modulator k=16",200,16,2,True,92,92,92,1.0,1.0,True,0,True
+"oct_n200_d8_k16_r1","OCT modulator k=16",200,16,4,True,92,92,92,1.0,1.0,True,0,True
+"oct_n200_d8_k16_r1","OCT modulator k=16",200,16,8,True,92,92,92,1.0,1.0,True,0,True
+"oddedges_n200_d8_q1_r1","odd-cycle edges q=01",200,1,0,True,90,99,99,1.1,1.0,True,0,False
+"oddedges_n200_d8_q1_r1","odd-cycle edges q=01",200,1,1,True,96,99,99,1.03125,1.0,True,0,False
+"oddedges_n200_d8_q1_r1","odd-cycle edges q=01",200,1,2,True,99,99,99,1.0,1.0,True,0,True
+"oddedges_n200_d8_q1_r1","odd-cycle edges q=01",200,1,4,True,99,99,99,1.0,1.0,True,0,True
+"oddedges_n200_d8_q1_r1","odd-cycle edges q=01",200,1,8,True,99,99,99,1.0,1.0,True,0,True
+"oddedges_n200_d8_q2_r1","odd-cycle edges q=02",200,2,0,True,89,99,99,1.11236,1.0,True,0,False
+"oddedges_n200_d8_q2_r1","odd-cycle edges q=02",200,2,1,True,97,99,99,1.020619,1.0,True,0,False
+"oddedges_n200_d8_q2_r1","odd-cycle edges q=02",200,2,2,True,98,99,99,1.010204,1.0,True,0,False
+"oddedges_n200_d8_q2_r1","odd-cycle edges q=02",200,2,4,True,99,99,99,1.0,1.0,True,0,True
+"oddedges_n200_d8_q2_r1","odd-cycle edges q=02",200,2,8,True,99,99,99,1.0,1.0,True,0,True
+"oddedges_n200_d8_q4_r1","odd-cycle edges q=04",200,4,0,True,92,98,98,1.065217,1.0,True,0,False
+"oddedges_n200_d8_q4_r1","odd-cycle edges q=04",200,4,1,True,96,98,98,1.020833,1.0,True,0,False
+"oddedges_n200_d8_q4_r1","odd-cycle edges q=04",200,4,2,True,97,98,98,1.010309,1.0,True,0,False
+"oddedges_n200_d8_q4_r1","odd-cycle edges q=04",200,4,4,True,98,98,98,1.0,1.0,True,0,True
+"oddedges_n200_d8_q4_r1","odd-cycle edges q=04",200,4,8,True,98,98,98,1.0,1.0,True,0,True
+"oddedges_n200_d8_q8_r1","odd-cycle edges q=08",200,8,0,True,87,94,94,1.08046,1.0,True,0,False
+"oddedges_n200_d8_q8_r1","odd-cycle edges q=08",200,8,1,True,93,94,94,1.010753,1.0,True,0,False
+"oddedges_n200_d8_q8_r1","odd-cycle edges q=08",200,8,2,True,94,94,94,1.0,1.0,True,0,True
+"oddedges_n200_d8_q8_r1","odd-cycle edges q=08",200,8,4,True,94,94,94,1.0,1.0,True,0,True
+"oddedges_n200_d8_q8_r1","odd-cycle edges q=08",200,8,8,True,94,94,94,1.0,1.0,True,0,True
+"oddedges_n200_d8_q20_r1","odd-cycle edges q=20",200,19,0,True,85,89,89,1.047059,1.0,True,0,False
+"oddedges_n200_d8_q20_r1","odd-cycle edges q=20",200,19,1,True,88,89,89,1.011364,1.0,True,0,False
+"oddedges_n200_d8_q20_r1","odd-cycle edges q=20",200,19,2,True,89,89,89,1.0,1.0,True,0,True
+"oddedges_n200_d8_q20_r1","odd-cycle edges q=20",200,19,4,True,89,89,89,1.0,1.0,True,0,True
+"oddedges_n200_d8_q20_r1","odd-cycle edges q=20",200,19,8,True,89,89,89,1.0,1.0,True,0,True
+"oddedges_n200_d8_q60_r1","odd-cycle edges q=60",200,52,0,True,66,73,73,1.106061,1.0,True,0,False
+"oddedges_n200_d8_q60_r1","odd-cycle edges q=60",200,52,1,True,70,73,73,1.042857,1.0,True,0,False
+"oddedges_n200_d8_q60_r1","odd-cycle edges q=60",200,52,2,True,73,73,73,1.0,1.0,True,0,True
+"oddedges_n200_d8_q60_r1","odd-cycle edges q=60",200,52,4,True,73,73,73,1.0,1.0,True,0,True
+"oddedges_n200_d8_q60_r1","odd-cycle edges q=60",200,52,8,True,73,73,73,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.01_r1","delta-almost-bipartite delta=0.01",200,2,0,True,90,99,99,1.1,1.0,True,0,False
+"delta_n200_d8_delta0.01_r1","delta-almost-bipartite delta=0.01",200,2,1,True,95,99,99,1.042105,1.0,True,0,False
+"delta_n200_d8_delta0.01_r1","delta-almost-bipartite delta=0.01",200,2,2,True,99,99,99,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.01_r1","delta-almost-bipartite delta=0.01",200,2,4,True,99,99,99,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.01_r1","delta-almost-bipartite delta=0.01",200,2,8,True,99,99,99,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.02_r1","delta-almost-bipartite delta=0.02",200,4,0,True,89,98,98,1.101124,1.0,True,0,False
+"delta_n200_d8_delta0.02_r1","delta-almost-bipartite delta=0.02",200,4,1,True,96,98,98,1.020833,1.0,True,0,False
+"delta_n200_d8_delta0.02_r1","delta-almost-bipartite delta=0.02",200,4,2,True,98,98,98,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.02_r1","delta-almost-bipartite delta=0.02",200,4,4,True,98,98,98,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.02_r1","delta-almost-bipartite delta=0.02",200,4,8,True,98,98,98,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.05_r1","delta-almost-bipartite delta=0.05",200,10,0,True,87,95,95,1.091954,1.0,True,0,False
+"delta_n200_d8_delta0.05_r1","delta-almost-bipartite delta=0.05",200,10,1,True,92,95,95,1.032609,1.0,True,0,False
+"delta_n200_d8_delta0.05_r1","delta-almost-bipartite delta=0.05",200,10,2,True,95,95,95,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.05_r1","delta-almost-bipartite delta=0.05",200,10,4,True,95,95,95,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.05_r1","delta-almost-bipartite delta=0.05",200,10,8,True,95,95,95,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.1_r1","delta-almost-bipartite delta=0.10",200,20,0,True,82,90,90,1.097561,1.0,True,0,False
+"delta_n200_d8_delta0.1_r1","delta-almost-bipartite delta=0.10",200,20,1,True,87,90,90,1.034483,1.0,True,0,False
+"delta_n200_d8_delta0.1_r1","delta-almost-bipartite delta=0.10",200,20,2,True,89,90,90,1.011236,1.0,True,0,False
+"delta_n200_d8_delta0.1_r1","delta-almost-bipartite delta=0.10",200,20,4,True,90,90,90,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.1_r1","delta-almost-bipartite delta=0.10",200,20,8,True,90,90,90,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.2_r1","delta-almost-bipartite delta=0.20",200,40,0,True,74,80,80,1.081081,1.0,True,0,False
+"delta_n200_d8_delta0.2_r1","delta-almost-bipartite delta=0.20",200,40,1,True,79,80,80,1.012658,1.0,True,0,False
+"delta_n200_d8_delta0.2_r1","delta-almost-bipartite delta=0.20",200,40,2,True,80,80,80,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.2_r1","delta-almost-bipartite delta=0.20",200,40,4,True,80,80,80,1.0,1.0,True,0,True
+"delta_n200_d8_delta0.2_r1","delta-almost-bipartite delta=0.20",200,40,8,True,80,80,80,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din0.5_r1","planted near-half delta=0.02 d_in=0.5",200,104,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din0.5_r1","planted near-half delta=0.02 d_in=0.5",200,104,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din0.5_r1","planted near-half delta=0.02 d_in=0.5",200,104,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din0.5_r1","planted near-half delta=0.02 d_in=0.5",200,104,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din0.5_r1","planted near-half delta=0.02 d_in=0.5",200,104,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din2.0_r1","planted near-half delta=0.02 d_in=2.0",200,104,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din2.0_r1","planted near-half delta=0.02 d_in=2.0",200,104,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din2.0_r1","planted near-half delta=0.02 d_in=2.0",200,104,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din2.0_r1","planted near-half delta=0.02 d_in=2.0",200,104,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.02_din2.0_r1","planted near-half delta=0.02 d_in=2.0",200,104,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din0.5_r1","planted near-half delta=0.05 d_in=0.5",200,110,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din0.5_r1","planted near-half delta=0.05 d_in=0.5",200,110,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din0.5_r1","planted near-half delta=0.05 d_in=0.5",200,110,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din0.5_r1","planted near-half delta=0.05 d_in=0.5",200,110,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din0.5_r1","planted near-half delta=0.05 d_in=0.5",200,110,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din2.0_r1","planted near-half delta=0.05 d_in=2.0",200,110,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din2.0_r1","planted near-half delta=0.05 d_in=2.0",200,110,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din2.0_r1","planted near-half delta=0.05 d_in=2.0",200,110,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din2.0_r1","planted near-half delta=0.05 d_in=2.0",200,110,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.05_din2.0_r1","planted near-half delta=0.05 d_in=2.0",200,110,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din0.5_r1","planted near-half delta=0.10 d_in=0.5",200,120,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din0.5_r1","planted near-half delta=0.10 d_in=0.5",200,120,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din0.5_r1","planted near-half delta=0.10 d_in=0.5",200,120,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din0.5_r1","planted near-half delta=0.10 d_in=0.5",200,120,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din0.5_r1","planted near-half delta=0.10 d_in=0.5",200,120,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din2.0_r1","planted near-half delta=0.10 d_in=2.0",200,120,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din2.0_r1","planted near-half delta=0.10 d_in=2.0",200,120,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din2.0_r1","planted near-half delta=0.10 d_in=2.0",200,120,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din2.0_r1","planted near-half delta=0.10 d_in=2.0",200,120,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n200_delta0.1_din2.0_r1","planted near-half delta=0.10 d_in=2.0",200,120,8,True,0,0,0,1.0,1.0,True,0,True
+"oct_n1000_d3_k0_r0","OCT modulator k=00",1000,0,0,True,382,456,447,1.193717,1.020134,True,0,False
+"oct_n1000_d3_k0_r0","OCT modulator k=00",1000,0,1,True,409,451,447,1.102689,1.008949,True,0,False
+"oct_n1000_d3_k0_r0","OCT modulator k=00",1000,0,2,True,427,451,447,1.056206,1.008949,True,0,False
+"oct_n1000_d3_k0_r0","OCT modulator k=00",1000,0,4,True,434,451,447,1.039171,1.008949,True,0,False
+"oct_n1000_d3_k0_r0","OCT modulator k=00",1000,0,8,True,444,448,447,1.009009,1.002237,True,0,False
+"oct_n1000_d3_k1_r0","OCT modulator k=01",1000,1,0,True,382,467,457,1.222513,1.021882,True,0,False
+"oct_n1000_d3_k1_r0","OCT modulator k=01",1000,1,1,True,418,465,457,1.11244,1.017505,True,0,False
+"oct_n1000_d3_k1_r0","OCT modulator k=01",1000,1,2,True,432,463,457,1.071759,1.013129,True,0,False
+"oct_n1000_d3_k1_r0","OCT modulator k=01",1000,1,4,True,447,462,457,1.033557,1.010941,True,0,False
+"oct_n1000_d3_k1_r0","OCT modulator k=01",1000,1,8,True,455,459,457,1.008791,1.004376,True,0,False
+"oct_n1000_d3_k2_r0","OCT modulator k=02",1000,2,0,True,394,471,467,1.195431,1.008565,True,0,False
+"oct_n1000_d3_k2_r0","OCT modulator k=02",1000,2,1,True,423,470,467,1.111111,1.006424,True,0,False
+"oct_n1000_d3_k2_r0","OCT modulator k=02",1000,2,2,True,445,468,467,1.051685,1.002141,True,0,False
+"oct_n1000_d3_k2_r0","OCT modulator k=02",1000,2,4,True,456,468,467,1.026316,1.002141,True,0,False
+"oct_n1000_d3_k2_r0","OCT modulator k=02",1000,2,8,True,464,467,467,1.006466,1.0,True,0,False
+"oct_n1000_d3_k4_r0","OCT modulator k=04",1000,4,0,True,376,466,457,1.239362,1.019694,True,0,False
+"oct_n1000_d3_k4_r0","OCT modulator k=04",1000,4,1,True,417,465,457,1.115108,1.017505,True,0,False
+"oct_n1000_d3_k4_r0","OCT modulator k=04",1000,4,2,True,431,465,457,1.078886,1.017505,True,0,False
+"oct_n1000_d3_k4_r0","OCT modulator k=04",1000,4,4,True,450,461,457,1.024444,1.008753,True,0,False
+"oct_n1000_d3_k4_r0","OCT modulator k=04",1000,4,8,True,457,457,457,1.0,1.0,True,0,True
+"oct_n1000_d3_k8_r0","OCT modulator k=08",1000,8,0,True,388,465,460,1.198454,1.01087,True,0,False
+"oct_n1000_d3_k8_r0","OCT modulator k=08",1000,8,1,True,417,465,460,1.115108,1.01087,True,0,False
+"oct_n1000_d3_k8_r0","OCT modulator k=08",1000,8,2,True,431,463,460,1.074246,1.006522,True,0,False
+"oct_n1000_d3_k8_r0","OCT modulator k=08",1000,8,4,True,449,462,460,1.028953,1.004348,True,0,False
+"oct_n1000_d3_k8_r0","OCT modulator k=08",1000,8,8,True,458,460,460,1.004367,1.0,True,0,False
+"oct_n1000_d3_k12_r0","OCT modulator k=12",1000,12,0,True,395,470,460,1.189873,1.021739,True,0,False
+"oct_n1000_d3_k12_r0","OCT modulator k=12",1000,12,1,True,414,469,460,1.13285,1.019565,True,0,False
+"oct_n1000_d3_k12_r0","OCT modulator k=12",1000,12,2,True,432,467,460,1.081019,1.015217,True,0,False
+"oct_n1000_d3_k12_r0","OCT modulator k=12",1000,12,4,True,452,465,460,1.028761,1.01087,True,0,False
+"oct_n1000_d3_k12_r0","OCT modulator k=12",1000,12,8,True,459,461,460,1.004357,1.002174,True,0,False
+"oct_n1000_d3_k16_r0","OCT modulator k=16",1000,16,0,True,383,463,460,1.208877,1.006522,True,0,False
+"oct_n1000_d3_k16_r0","OCT modulator k=16",1000,16,1,True,417,463,460,1.110312,1.006522,True,0,False
+"oct_n1000_d3_k16_r0","OCT modulator k=16",1000,16,2,True,431,462,460,1.071926,1.004348,True,0,False
+"oct_n1000_d3_k16_r0","OCT modulator k=16",1000,16,4,True,450,462,460,1.026667,1.004348,True,0,False
+"oct_n1000_d3_k16_r0","OCT modulator k=16",1000,16,8,True,456,461,460,1.010965,1.002174,True,0,False
+"oddedges_n1000_d3_q1_r0","odd-cycle edges q=01",1000,1,0,True,404,475,468,1.175743,1.014957,True,0,False
+"oddedges_n1000_d3_q1_r0","odd-cycle edges q=01",1000,1,1,True,428,474,468,1.107477,1.012821,True,0,False
+"oddedges_n1000_d3_q1_r0","odd-cycle edges q=01",1000,1,2,True,446,472,468,1.058296,1.008547,True,0,False
+"oddedges_n1000_d3_q1_r0","odd-cycle edges q=01",1000,1,4,True,459,469,468,1.021786,1.002137,True,0,False
+"oddedges_n1000_d3_q1_r0","odd-cycle edges q=01",1000,1,8,True,467,468,468,1.002141,1.0,True,0,False
+"oddedges_n1000_d3_q2_r0","odd-cycle edges q=02",1000,2,0,True,390,467,459,1.197436,1.017429,True,0,False
+"oddedges_n1000_d3_q2_r0","odd-cycle edges q=02",1000,2,1,True,413,466,459,1.128329,1.015251,True,0,False
+"oddedges_n1000_d3_q2_r0","odd-cycle edges q=02",1000,2,2,True,435,466,459,1.071264,1.015251,True,0,False
+"oddedges_n1000_d3_q2_r0","odd-cycle edges q=02",1000,2,4,True,449,463,459,1.03118,1.008715,True,0,False
+"oddedges_n1000_d3_q2_r0","odd-cycle edges q=02",1000,2,8,True,456,459,459,1.006579,1.0,True,0,False
+"oddedges_n1000_d3_q4_r0","odd-cycle edges q=04",1000,4,0,True,388,470,466,1.21134,1.008584,True,0,False
+"oddedges_n1000_d3_q4_r0","odd-cycle edges q=04",1000,4,1,True,420,469,466,1.116667,1.006438,True,0,False
+"oddedges_n1000_d3_q4_r0","odd-cycle edges q=04",1000,4,2,True,441,468,466,1.061224,1.004292,True,0,False
+"oddedges_n1000_d3_q4_r0","odd-cycle edges q=04",1000,4,4,True,456,468,466,1.026316,1.004292,True,0,False
+"oddedges_n1000_d3_q4_r0","odd-cycle edges q=04",1000,4,8,True,461,466,466,1.010846,1.0,True,0,False
+"oddedges_n1000_d3_q8_r0","odd-cycle edges q=08",1000,8,0,True,380,461,457,1.213158,1.008753,True,0,False
+"oddedges_n1000_d3_q8_r0","odd-cycle edges q=08",1000,8,1,True,406,461,457,1.135468,1.008753,True,0,False
+"oddedges_n1000_d3_q8_r0","odd-cycle edges q=08",1000,8,2,True,428,461,457,1.077103,1.008753,True,0,False
+"oddedges_n1000_d3_q8_r0","odd-cycle edges q=08",1000,8,4,True,446,460,457,1.03139,1.006565,True,0,False
+"oddedges_n1000_d3_q8_r0","odd-cycle edges q=08",1000,8,8,True,453,459,457,1.013245,1.004376,True,0,False
+"oddedges_n1000_d3_q20_r0","odd-cycle edges q=20",1000,20,0,True,379,453,449,1.195251,1.008909,True,0,False
+"oddedges_n1000_d3_q20_r0","odd-cycle edges q=20",1000,20,1,True,411,451,449,1.097324,1.004454,True,0,False
+"oddedges_n1000_d3_q20_r0","odd-cycle edges q=20",1000,20,2,True,424,451,449,1.063679,1.004454,True,0,False
+"oddedges_n1000_d3_q20_r0","odd-cycle edges q=20",1000,20,4,True,439,451,449,1.027335,1.004454,True,0,False
+"oddedges_n1000_d3_q20_r0","odd-cycle edges q=20",1000,20,8,True,448,449,449,1.002232,1.0,True,0,False
+"oddedges_n1000_d3_q60_r0","odd-cycle edges q=60",1000,58,0,True,375,439,436,1.170667,1.006881,True,0,False
+"oddedges_n1000_d3_q60_r0","odd-cycle edges q=60",1000,58,1,True,400,439,436,1.0975,1.006881,True,0,False
+"oddedges_n1000_d3_q60_r0","odd-cycle edges q=60",1000,58,2,True,413,438,436,1.060533,1.004587,True,0,False
+"oddedges_n1000_d3_q60_r0","odd-cycle edges q=60",1000,58,4,True,426,438,436,1.028169,1.004587,True,0,False
+"oddedges_n1000_d3_q60_r0","odd-cycle edges q=60",1000,58,8,True,435,436,436,1.002299,1.0,True,5,False
+"delta_n1000_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",1000,10,0,True,384,461,455,1.200521,1.013187,True,0,False
+"delta_n1000_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",1000,10,1,True,417,460,455,1.103118,1.010989,True,0,False
+"delta_n1000_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",1000,10,2,True,428,457,455,1.067757,1.004396,True,0,False
+"delta_n1000_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",1000,10,4,True,446,456,455,1.022422,1.002198,True,0,False
+"delta_n1000_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",1000,10,8,True,455,455,455,1.0,1.0,True,0,True
+"delta_n1000_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",1000,20,0,True,379,456,450,1.203166,1.013333,True,0,False
+"delta_n1000_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",1000,20,1,True,410,454,450,1.107317,1.008889,True,0,False
+"delta_n1000_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",1000,20,2,True,427,453,450,1.06089,1.006667,True,0,False
+"delta_n1000_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",1000,20,4,True,442,452,450,1.022624,1.004444,True,0,False
+"delta_n1000_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",1000,20,8,True,449,450,450,1.002227,1.0,True,0,False
+"delta_n1000_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",1000,50,0,True,361,437,435,1.210526,1.004598,True,0,False
+"delta_n1000_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",1000,50,1,True,398,437,435,1.09799,1.004598,True,0,False
+"delta_n1000_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",1000,50,2,True,418,435,435,1.04067,1.0,True,0,False
+"delta_n1000_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",1000,50,4,True,428,435,435,1.016355,1.0,True,0,False
+"delta_n1000_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",1000,50,8,True,434,435,435,1.002304,1.0,True,0,False
+"delta_n1000_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",1000,100,0,True,367,425,422,1.158038,1.007109,True,0,False
+"delta_n1000_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",1000,100,1,True,389,424,422,1.089974,1.004739,True,0,False
+"delta_n1000_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",1000,100,2,True,403,423,422,1.049628,1.00237,True,0,False
+"delta_n1000_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",1000,100,4,True,414,423,422,1.021739,1.00237,True,0,False
+"delta_n1000_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",1000,100,8,True,421,422,422,1.002375,1.0,True,0,False
+"delta_n1000_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",1000,200,0,True,310,374,370,1.206452,1.010811,True,0,False
+"delta_n1000_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",1000,200,1,True,336,373,370,1.110119,1.008108,True,0,False
+"delta_n1000_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",1000,200,2,True,355,372,370,1.047887,1.005405,True,0,False
+"delta_n1000_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",1000,200,4,True,364,372,370,1.021978,1.005405,True,0,False
+"delta_n1000_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",1000,200,8,True,369,370,370,1.00271,1.0,True,0,False
+"oct_n1000_d8_k0_r0","OCT modulator k=00",1000,0,0,True,460,499,499,1.084783,1.0,True,0,False
+"oct_n1000_d8_k0_r0","OCT modulator k=00",1000,0,1,True,491,499,499,1.016293,1.0,True,0,False
+"oct_n1000_d8_k0_r0","OCT modulator k=00",1000,0,2,True,497,499,499,1.004024,1.0,True,0,False
+"oct_n1000_d8_k0_r0","OCT modulator k=00",1000,0,4,True,499,499,499,1.0,1.0,True,0,True
+"oct_n1000_d8_k0_r0","OCT modulator k=00",1000,0,8,True,499,499,499,1.0,1.0,True,0,True
+"oct_n1000_d8_k1_r0","OCT modulator k=01",1000,1,0,True,457,499,499,1.091904,1.0,True,0,False
+"oct_n1000_d8_k1_r0","OCT modulator k=01",1000,1,1,True,490,499,499,1.018367,1.0,True,0,False
+"oct_n1000_d8_k1_r0","OCT modulator k=01",1000,1,2,True,498,499,499,1.002008,1.0,True,0,False
+"oct_n1000_d8_k1_r0","OCT modulator k=01",1000,1,4,True,499,499,499,1.0,1.0,True,0,True
+"oct_n1000_d8_k1_r0","OCT modulator k=01",1000,1,8,True,499,499,499,1.0,1.0,True,0,True
+"oct_n1000_d8_k2_r0","OCT modulator k=02",1000,2,0,True,460,499,499,1.084783,1.0,True,0,False
+"oct_n1000_d8_k2_r0","OCT modulator k=02",1000,2,1,True,488,499,499,1.022541,1.0,True,0,False
+"oct_n1000_d8_k2_r0","OCT modulator k=02",1000,2,2,True,494,499,499,1.010121,1.0,True,0,False
+"oct_n1000_d8_k2_r0","OCT modulator k=02",1000,2,4,True,499,499,499,1.0,1.0,True,0,True
+"oct_n1000_d8_k2_r0","OCT modulator k=02",1000,2,8,True,499,499,499,1.0,1.0,True,0,True
+"oct_n1000_d8_k4_r0","OCT modulator k=04",1000,4,0,True,454,498,498,1.096916,1.0,True,0,False
+"oct_n1000_d8_k4_r0","OCT modulator k=04",1000,4,1,True,490,498,498,1.016327,1.0,True,0,False
+"oct_n1000_d8_k4_r0","OCT modulator k=04",1000,4,2,True,496,498,498,1.004032,1.0,True,0,False
+"oct_n1000_d8_k4_r0","OCT modulator k=04",1000,4,4,True,498,498,498,1.0,1.0,True,0,True
+"oct_n1000_d8_k4_r0","OCT modulator k=04",1000,4,8,True,498,498,498,1.0,1.0,True,0,True
+"oct_n1000_d8_k8_r0","OCT modulator k=08",1000,8,0,True,459,496,496,1.08061,1.0,True,0,False
+"oct_n1000_d8_k8_r0","OCT modulator k=08",1000,8,1,True,482,496,496,1.029046,1.0,True,0,False
+"oct_n1000_d8_k8_r0","OCT modulator k=08",1000,8,2,True,493,496,496,1.006085,1.0,True,0,False
+"oct_n1000_d8_k8_r0","OCT modulator k=08",1000,8,4,True,496,496,496,1.0,1.0,True,0,True
+"oct_n1000_d8_k8_r0","OCT modulator k=08",1000,8,8,True,496,496,496,1.0,1.0,True,0,True
+"oct_n1000_d8_k12_r0","OCT modulator k=12",1000,12,0,True,456,494,494,1.083333,1.0,True,0,False
+"oct_n1000_d8_k12_r0","OCT modulator k=12",1000,12,1,True,485,494,494,1.018557,1.0,True,0,False
+"oct_n1000_d8_k12_r0","OCT modulator k=12",1000,12,2,True,492,494,494,1.004065,1.0,True,0,False
+"oct_n1000_d8_k12_r0","OCT modulator k=12",1000,12,4,True,494,494,494,1.0,1.0,True,0,True
+"oct_n1000_d8_k12_r0","OCT modulator k=12",1000,12,8,True,494,494,494,1.0,1.0,True,0,True
+"oct_n1000_d8_k16_r0","OCT modulator k=16",1000,16,0,True,450,492,492,1.093333,1.0,True,0,False
+"oct_n1000_d8_k16_r0","OCT modulator k=16",1000,16,1,True,477,492,492,1.031447,1.0,True,0,False
+"oct_n1000_d8_k16_r0","OCT modulator k=16",1000,16,2,True,488,492,492,1.008197,1.0,True,0,False
+"oct_n1000_d8_k16_r0","OCT modulator k=16",1000,16,4,True,492,492,492,1.0,1.0,True,0,True
+"oct_n1000_d8_k16_r0","OCT modulator k=16",1000,16,8,True,492,492,492,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q1_r0","odd-cycle edges q=01",1000,1,0,True,455,499,499,1.096703,1.0,True,0,False
+"oddedges_n1000_d8_q1_r0","odd-cycle edges q=01",1000,1,1,True,484,499,499,1.030992,1.0,True,0,False
+"oddedges_n1000_d8_q1_r0","odd-cycle edges q=01",1000,1,2,True,498,499,499,1.002008,1.0,True,0,False
+"oddedges_n1000_d8_q1_r0","odd-cycle edges q=01",1000,1,4,True,499,499,499,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q1_r0","odd-cycle edges q=01",1000,1,8,True,499,499,499,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q2_r0","odd-cycle edges q=02",1000,2,0,True,457,498,498,1.089716,1.0,True,0,False
+"oddedges_n1000_d8_q2_r0","odd-cycle edges q=02",1000,2,1,True,487,498,498,1.022587,1.0,True,0,False
+"oddedges_n1000_d8_q2_r0","odd-cycle edges q=02",1000,2,2,True,496,498,498,1.004032,1.0,True,0,False
+"oddedges_n1000_d8_q2_r0","odd-cycle edges q=02",1000,2,4,True,498,498,498,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q2_r0","odd-cycle edges q=02",1000,2,8,True,498,498,498,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q4_r0","odd-cycle edges q=04",1000,4,0,True,458,497,497,1.085153,1.0,True,0,False
+"oddedges_n1000_d8_q4_r0","odd-cycle edges q=04",1000,4,1,True,487,497,497,1.020534,1.0,True,0,False
+"oddedges_n1000_d8_q4_r0","odd-cycle edges q=04",1000,4,2,True,496,497,497,1.002016,1.0,True,0,False
+"oddedges_n1000_d8_q4_r0","odd-cycle edges q=04",1000,4,4,True,497,497,497,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q4_r0","odd-cycle edges q=04",1000,4,8,True,497,497,497,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q8_r0","odd-cycle edges q=08",1000,8,0,True,449,496,496,1.104677,1.0,True,0,False
+"oddedges_n1000_d8_q8_r0","odd-cycle edges q=08",1000,8,1,True,483,496,496,1.026915,1.0,True,0,False
+"oddedges_n1000_d8_q8_r0","odd-cycle edges q=08",1000,8,2,True,494,496,496,1.004049,1.0,True,0,False
+"oddedges_n1000_d8_q8_r0","odd-cycle edges q=08",1000,8,4,True,496,496,496,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q8_r0","odd-cycle edges q=08",1000,8,8,True,496,496,496,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q20_r0","odd-cycle edges q=20",1000,20,0,True,456,489,489,1.072368,1.0,True,0,False
+"oddedges_n1000_d8_q20_r0","odd-cycle edges q=20",1000,20,1,True,476,489,489,1.027311,1.0,True,0,False
+"oddedges_n1000_d8_q20_r0","odd-cycle edges q=20",1000,20,2,True,487,489,489,1.004107,1.0,True,0,False
+"oddedges_n1000_d8_q20_r0","odd-cycle edges q=20",1000,20,4,True,489,489,489,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q20_r0","odd-cycle edges q=20",1000,20,8,True,489,489,489,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q60_r0","odd-cycle edges q=60",1000,57,0,True,432,471,471,1.090278,1.0,True,0,False
+"oddedges_n1000_d8_q60_r0","odd-cycle edges q=60",1000,57,1,True,460,471,471,1.023913,1.0,True,0,False
+"oddedges_n1000_d8_q60_r0","odd-cycle edges q=60",1000,57,2,True,468,471,471,1.00641,1.0,True,0,False
+"oddedges_n1000_d8_q60_r0","odd-cycle edges q=60",1000,57,4,True,471,471,471,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q60_r0","odd-cycle edges q=60",1000,57,8,True,471,471,471,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",1000,10,0,True,456,495,495,1.085526,1.0,True,0,False
+"delta_n1000_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",1000,10,1,True,487,495,495,1.016427,1.0,True,0,False
+"delta_n1000_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",1000,10,2,True,491,495,495,1.008147,1.0,True,0,False
+"delta_n1000_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",1000,10,4,True,495,495,495,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",1000,10,8,True,495,495,495,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",1000,20,0,True,446,490,490,1.098655,1.0,True,0,False
+"delta_n1000_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",1000,20,1,True,478,490,490,1.025105,1.0,True,0,False
+"delta_n1000_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",1000,20,2,True,487,490,490,1.00616,1.0,True,0,False
+"delta_n1000_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",1000,20,4,True,490,490,490,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",1000,20,8,True,490,490,490,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",1000,50,0,True,428,475,475,1.109813,1.0,True,0,False
+"delta_n1000_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",1000,50,1,True,462,475,475,1.028139,1.0,True,0,False
+"delta_n1000_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",1000,50,2,True,470,475,475,1.010638,1.0,True,0,False
+"delta_n1000_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",1000,50,4,True,475,475,475,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",1000,50,8,True,475,475,475,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",1000,100,0,True,419,450,450,1.073986,1.0,True,0,False
+"delta_n1000_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",1000,100,1,True,441,450,450,1.020408,1.0,True,0,False
+"delta_n1000_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",1000,100,2,True,447,450,450,1.006711,1.0,True,0,False
+"delta_n1000_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",1000,100,4,True,450,450,450,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",1000,100,8,True,450,450,450,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",1000,200,0,True,358,399,399,1.114525,1.0,True,0,False
+"delta_n1000_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",1000,200,1,True,391,399,399,1.02046,1.0,True,0,False
+"delta_n1000_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",1000,200,2,True,397,399,399,1.005038,1.0,True,0,False
+"delta_n1000_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",1000,200,4,True,399,399,399,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",1000,200,8,True,399,399,399,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",1000,520,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",1000,520,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",1000,520,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",1000,520,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",1000,520,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",1000,520,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",1000,520,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",1000,520,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",1000,520,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",1000,520,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",1000,550,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",1000,550,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",1000,550,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",1000,550,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",1000,550,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",1000,550,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",1000,550,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",1000,550,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",1000,550,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",1000,550,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",1000,600,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",1000,600,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",1000,600,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",1000,600,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",1000,600,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",1000,600,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",1000,600,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",1000,600,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",1000,600,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",1000,600,8,True,0,0,0,1.0,1.0,True,0,True
+"oct_n1000_d3_k0_r1","OCT modulator k=00",1000,0,0,True,392,473,470,1.206633,1.006383,True,0,False
+"oct_n1000_d3_k0_r1","OCT modulator k=00",1000,0,1,True,423,473,470,1.118203,1.006383,True,0,False
+"oct_n1000_d3_k0_r1","OCT modulator k=00",1000,0,2,True,448,473,470,1.055804,1.006383,True,0,False
+"oct_n1000_d3_k0_r1","OCT modulator k=00",1000,0,4,True,460,470,470,1.021739,1.0,True,0,False
+"oct_n1000_d3_k0_r1","OCT modulator k=00",1000,0,8,True,468,470,470,1.004274,1.0,True,0,False
+"oct_n1000_d3_k1_r1","OCT modulator k=01",1000,1,0,True,389,469,463,1.205656,1.012959,True,0,False
+"oct_n1000_d3_k1_r1","OCT modulator k=01",1000,1,1,True,424,469,463,1.106132,1.012959,True,0,False
+"oct_n1000_d3_k1_r1","OCT modulator k=01",1000,1,2,True,442,468,463,1.058824,1.010799,True,0,False
+"oct_n1000_d3_k1_r1","OCT modulator k=01",1000,1,4,True,452,467,463,1.033186,1.008639,True,0,False
+"oct_n1000_d3_k1_r1","OCT modulator k=01",1000,1,8,True,461,463,463,1.004338,1.0,True,0,False
+"oct_n1000_d3_k2_r1","OCT modulator k=02",1000,2,0,True,391,472,468,1.207161,1.008547,True,0,False
+"oct_n1000_d3_k2_r1","OCT modulator k=02",1000,2,1,True,424,470,468,1.108491,1.004274,True,0,False
+"oct_n1000_d3_k2_r1","OCT modulator k=02",1000,2,2,True,439,469,468,1.068337,1.002137,True,0,False
+"oct_n1000_d3_k2_r1","OCT modulator k=02",1000,2,4,True,457,468,468,1.02407,1.0,True,0,False
+"oct_n1000_d3_k2_r1","OCT modulator k=02",1000,2,8,True,466,468,468,1.004292,1.0,True,0,False
+"oct_n1000_d3_k4_r1","OCT modulator k=04",1000,4,0,True,383,464,459,1.211488,1.010893,True,0,False
+"oct_n1000_d3_k4_r1","OCT modulator k=04",1000,4,1,True,419,463,459,1.105012,1.008715,True,0,False
+"oct_n1000_d3_k4_r1","OCT modulator k=04",1000,4,2,True,436,462,459,1.059633,1.006536,True,0,False
+"oct_n1000_d3_k4_r1","OCT modulator k=04",1000,4,4,True,451,461,459,1.022173,1.004357,True,0,False
+"oct_n1000_d3_k4_r1","OCT modulator k=04",1000,4,8,True,459,459,459,1.0,1.0,True,0,True
+"oct_n1000_d3_k8_r1","OCT modulator k=08",1000,8,0,True,376,455,446,1.210106,1.020179,True,0,False
+"oct_n1000_d3_k8_r1","OCT modulator k=08",1000,8,1,True,409,454,446,1.110024,1.017937,True,0,False
+"oct_n1000_d3_k8_r1","OCT modulator k=08",1000,8,2,True,426,451,446,1.058685,1.011211,True,0,False
+"oct_n1000_d3_k8_r1","OCT modulator k=08",1000,8,4,True,436,451,446,1.034404,1.011211,True,0,False
+"oct_n1000_d3_k8_r1","OCT modulator k=08",1000,8,8,True,445,450,446,1.011236,1.008969,True,0,False
+"oct_n1000_d3_k12_r1","OCT modulator k=12",1000,12,0,True,383,461,458,1.203655,1.00655,True,0,False
+"oct_n1000_d3_k12_r1","OCT modulator k=12",1000,12,1,True,414,461,458,1.113527,1.00655,True,0,False
+"oct_n1000_d3_k12_r1","OCT modulator k=12",1000,12,2,True,433,459,458,1.060046,1.002183,True,0,False
+"oct_n1000_d3_k12_r1","OCT modulator k=12",1000,12,4,True,446,458,458,1.026906,1.0,True,0,False
+"oct_n1000_d3_k12_r1","OCT modulator k=12",1000,12,8,True,454,458,458,1.008811,1.0,True,0,False
+"oct_n1000_d3_k16_r1","OCT modulator k=16",1000,16,0,True,383,464,454,1.211488,1.022026,True,0,False
+"oct_n1000_d3_k16_r1","OCT modulator k=16",1000,16,1,True,420,463,454,1.102381,1.019824,True,0,False
+"oct_n1000_d3_k16_r1","OCT modulator k=16",1000,16,2,True,435,460,454,1.057471,1.013216,True,0,False
+"oct_n1000_d3_k16_r1","OCT modulator k=16",1000,16,4,True,446,455,454,1.020179,1.002203,True,0,False
+"oct_n1000_d3_k16_r1","OCT modulator k=16",1000,16,8,True,452,454,454,1.004425,1.0,True,0,False
+"oddedges_n1000_d3_q1_r1","odd-cycle edges q=01",1000,1,0,True,390,467,463,1.197436,1.008639,True,0,False
+"oddedges_n1000_d3_q1_r1","odd-cycle edges q=01",1000,1,1,True,419,466,463,1.112172,1.006479,True,0,False
+"oddedges_n1000_d3_q1_r1","odd-cycle edges q=01",1000,1,2,True,435,466,463,1.071264,1.006479,True,0,False
+"oddedges_n1000_d3_q1_r1","odd-cycle edges q=01",1000,1,4,True,452,466,463,1.030973,1.006479,True,0,False
+"oddedges_n1000_d3_q1_r1","odd-cycle edges q=01",1000,1,8,True,459,465,463,1.013072,1.00432,True,0,False
+"oddedges_n1000_d3_q2_r1","odd-cycle edges q=02",1000,2,0,True,385,465,458,1.207792,1.015284,True,0,False
+"oddedges_n1000_d3_q2_r1","odd-cycle edges q=02",1000,2,1,True,414,464,458,1.120773,1.0131,True,0,False
+"oddedges_n1000_d3_q2_r1","odd-cycle edges q=02",1000,2,2,True,437,461,458,1.05492,1.00655,True,0,False
+"oddedges_n1000_d3_q2_r1","odd-cycle edges q=02",1000,2,4,True,445,459,458,1.031461,1.002183,True,0,False
+"oddedges_n1000_d3_q2_r1","odd-cycle edges q=02",1000,2,8,True,457,458,458,1.002188,1.0,True,0,False
+"oddedges_n1000_d3_q4_r1","odd-cycle edges q=04",1000,4,0,True,384,463,460,1.205729,1.006522,True,0,False
+"oddedges_n1000_d3_q4_r1","odd-cycle edges q=04",1000,4,1,True,417,461,460,1.105516,1.002174,True,0,False
+"oddedges_n1000_d3_q4_r1","odd-cycle edges q=04",1000,4,2,True,431,461,460,1.069606,1.002174,True,0,False
+"oddedges_n1000_d3_q4_r1","odd-cycle edges q=04",1000,4,4,True,447,460,460,1.029083,1.0,True,0,False
+"oddedges_n1000_d3_q4_r1","odd-cycle edges q=04",1000,4,8,True,457,460,460,1.006565,1.0,True,0,False
+"oddedges_n1000_d3_q8_r1","odd-cycle edges q=08",1000,8,0,True,383,469,463,1.224543,1.012959,True,0,False
+"oddedges_n1000_d3_q8_r1","odd-cycle edges q=08",1000,8,1,True,420,469,463,1.116667,1.012959,True,0,False
+"oddedges_n1000_d3_q8_r1","odd-cycle edges q=08",1000,8,2,True,438,468,463,1.068493,1.010799,True,0,False
+"oddedges_n1000_d3_q8_r1","odd-cycle edges q=08",1000,8,4,True,449,467,463,1.040089,1.008639,True,0,False
+"oddedges_n1000_d3_q8_r1","odd-cycle edges q=08",1000,8,8,True,459,465,463,1.013072,1.00432,True,0,False
+"oddedges_n1000_d3_q20_r1","odd-cycle edges q=20",1000,20,0,True,394,465,455,1.180203,1.021978,True,0,False
+"oddedges_n1000_d3_q20_r1","odd-cycle edges q=20",1000,20,1,True,418,464,455,1.110048,1.01978,True,0,False
+"oddedges_n1000_d3_q20_r1","odd-cycle edges q=20",1000,20,2,True,432,462,455,1.069444,1.015385,True,0,False
+"oddedges_n1000_d3_q20_r1","odd-cycle edges q=20",1000,20,4,True,446,461,455,1.033632,1.013187,True,0,False
+"oddedges_n1000_d3_q20_r1","odd-cycle edges q=20",1000,20,8,True,451,458,455,1.015521,1.006593,True,0,False
+"oddedges_n1000_d3_q60_r1","odd-cycle edges q=60",1000,59,0,True,350,421,415,1.202857,1.014458,True,0,False
+"oddedges_n1000_d3_q60_r1","odd-cycle edges q=60",1000,59,1,True,380,421,415,1.107895,1.014458,True,0,False
+"oddedges_n1000_d3_q60_r1","odd-cycle edges q=60",1000,59,2,True,400,418,415,1.045,1.007229,True,0,False
+"oddedges_n1000_d3_q60_r1","odd-cycle edges q=60",1000,59,4,True,408,418,415,1.02451,1.007229,True,0,False
+"oddedges_n1000_d3_q60_r1","odd-cycle edges q=60",1000,59,8,True,415,415,415,1.0,1.0,True,0,True
+"delta_n1000_d3_delta0.01_r1","delta-almost-bipartite delta=0.01",1000,10,0,True,384,466,464,1.213542,1.00431,True,0,False
+"delta_n1000_d3_delta0.01_r1","delta-almost-bipartite delta=0.01",1000,10,1,True,422,466,464,1.104265,1.00431,True,0,False
+"delta_n1000_d3_delta0.01_r1","delta-almost-bipartite delta=0.01",1000,10,2,True,440,464,464,1.054545,1.0,True,0,False
+"delta_n1000_d3_delta0.01_r1","delta-almost-bipartite delta=0.01",1000,10,4,True,456,464,464,1.017544,1.0,True,0,False
+"delta_n1000_d3_delta0.01_r1","delta-almost-bipartite delta=0.01",1000,10,8,True,462,464,464,1.004329,1.0,True,0,False
+"delta_n1000_d3_delta0.02_r1","delta-almost-bipartite delta=0.02",1000,20,0,True,376,449,446,1.194149,1.006726,True,0,False
+"delta_n1000_d3_delta0.02_r1","delta-almost-bipartite delta=0.02",1000,20,1,True,411,449,446,1.092457,1.006726,True,0,False
+"delta_n1000_d3_delta0.02_r1","delta-almost-bipartite delta=0.02",1000,20,2,True,429,449,446,1.04662,1.006726,True,0,False
+"delta_n1000_d3_delta0.02_r1","delta-almost-bipartite delta=0.02",1000,20,4,True,441,447,446,1.013605,1.002242,True,0,False
+"delta_n1000_d3_delta0.02_r1","delta-almost-bipartite delta=0.02",1000,20,8,True,446,446,446,1.0,1.0,True,0,True
+"delta_n1000_d3_delta0.05_r1","delta-almost-bipartite delta=0.05",1000,50,0,True,374,452,445,1.208556,1.01573,True,0,False
+"delta_n1000_d3_delta0.05_r1","delta-almost-bipartite delta=0.05",1000,50,1,True,409,451,445,1.102689,1.013483,True,0,False
+"delta_n1000_d3_delta0.05_r1","delta-almost-bipartite delta=0.05",1000,50,2,True,423,449,445,1.061466,1.008989,True,0,False
+"delta_n1000_d3_delta0.05_r1","delta-almost-bipartite delta=0.05",1000,50,4,True,434,448,445,1.032258,1.006742,True,0,False
+"delta_n1000_d3_delta0.05_r1","delta-almost-bipartite delta=0.05",1000,50,8,True,443,446,445,1.006772,1.002247,True,3,False
+"delta_n1000_d3_delta0.1_r1","delta-almost-bipartite delta=0.10",1000,100,0,True,348,414,414,1.189655,1.0,True,0,False
+"delta_n1000_d3_delta0.1_r1","delta-almost-bipartite delta=0.10",1000,100,1,True,377,414,414,1.098143,1.0,True,0,False
+"delta_n1000_d3_delta0.1_r1","delta-almost-bipartite delta=0.10",1000,100,2,True,392,414,414,1.056122,1.0,True,0,False
+"delta_n1000_d3_delta0.1_r1","delta-almost-bipartite delta=0.10",1000,100,4,True,403,414,414,1.027295,1.0,True,0,False
+"delta_n1000_d3_delta0.1_r1","delta-almost-bipartite delta=0.10",1000,100,8,True,412,414,414,1.004854,1.0,True,0,False
+"delta_n1000_d3_delta0.2_r1","delta-almost-bipartite delta=0.20",1000,200,0,True,304,370,362,1.217105,1.022099,True,0,False
+"delta_n1000_d3_delta0.2_r1","delta-almost-bipartite delta=0.20",1000,200,1,True,331,369,362,1.114804,1.019337,True,0,False
+"delta_n1000_d3_delta0.2_r1","delta-almost-bipartite delta=0.20",1000,200,2,True,344,369,362,1.072674,1.019337,True,0,False
+"delta_n1000_d3_delta0.2_r1","delta-almost-bipartite delta=0.20",1000,200,4,True,352,367,362,1.042614,1.013812,True,0,False
+"delta_n1000_d3_delta0.2_r1","delta-almost-bipartite delta=0.20",1000,200,8,True,361,362,362,1.00277,1.0,True,0,False
+"oct_n1000_d8_k0_r1","OCT modulator k=00",1000,0,0,True,454,499,499,1.099119,1.0,True,0,False
+"oct_n1000_d8_k0_r1","OCT modulator k=00",1000,0,1,True,484,499,499,1.030992,1.0,True,0,False
+"oct_n1000_d8_k0_r1","OCT modulator k=00",1000,0,2,True,496,499,499,1.006048,1.0,True,0,False
+"oct_n1000_d8_k0_r1","OCT modulator k=00",1000,0,4,True,499,499,499,1.0,1.0,True,0,True
+"oct_n1000_d8_k0_r1","OCT modulator k=00",1000,0,8,True,499,499,499,1.0,1.0,True,0,True
+"oct_n1000_d8_k1_r1","OCT modulator k=01",1000,1,0,True,461,499,499,1.08243,1.0,True,0,False
+"oct_n1000_d8_k1_r1","OCT modulator k=01",1000,1,1,True,489,499,499,1.02045,1.0,True,0,False
+"oct_n1000_d8_k1_r1","OCT modulator k=01",1000,1,2,True,496,499,499,1.006048,1.0,True,0,False
+"oct_n1000_d8_k1_r1","OCT modulator k=01",1000,1,4,True,499,499,499,1.0,1.0,True,0,True
+"oct_n1000_d8_k1_r1","OCT modulator k=01",1000,1,8,True,499,499,499,1.0,1.0,True,0,True
+"oct_n1000_d8_k2_r1","OCT modulator k=02",1000,2,0,True,466,499,499,1.070815,1.0,True,0,False
+"oct_n1000_d8_k2_r1","OCT modulator k=02",1000,2,1,True,487,499,499,1.024641,1.0,True,0,False
+"oct_n1000_d8_k2_r1","OCT modulator k=02",1000,2,2,True,495,499,499,1.008081,1.0,True,0,False
+"oct_n1000_d8_k2_r1","OCT modulator k=02",1000,2,4,True,498,499,499,1.002008,1.0,True,0,False
+"oct_n1000_d8_k2_r1","OCT modulator k=02",1000,2,8,True,499,499,499,1.0,1.0,True,0,True
+"oct_n1000_d8_k4_r1","OCT modulator k=04",1000,4,0,True,462,497,497,1.075758,1.0,True,0,False
+"oct_n1000_d8_k4_r1","OCT modulator k=04",1000,4,1,True,488,497,497,1.018443,1.0,True,0,False
+"oct_n1000_d8_k4_r1","OCT modulator k=04",1000,4,2,True,495,497,497,1.00404,1.0,True,0,False
+"oct_n1000_d8_k4_r1","OCT modulator k=04",1000,4,4,True,497,497,497,1.0,1.0,True,0,True
+"oct_n1000_d8_k4_r1","OCT modulator k=04",1000,4,8,True,497,497,497,1.0,1.0,True,0,True
+"oct_n1000_d8_k8_r1","OCT modulator k=08",1000,8,0,True,451,496,496,1.099778,1.0,True,0,False
+"oct_n1000_d8_k8_r1","OCT modulator k=08",1000,8,1,True,485,496,496,1.02268,1.0,True,0,False
+"oct_n1000_d8_k8_r1","OCT modulator k=08",1000,8,2,True,493,496,496,1.006085,1.0,True,0,False
+"oct_n1000_d8_k8_r1","OCT modulator k=08",1000,8,4,True,496,496,496,1.0,1.0,True,0,True
+"oct_n1000_d8_k8_r1","OCT modulator k=08",1000,8,8,True,496,496,496,1.0,1.0,True,0,True
+"oct_n1000_d8_k12_r1","OCT modulator k=12",1000,12,0,True,455,493,493,1.083516,1.0,True,0,False
+"oct_n1000_d8_k12_r1","OCT modulator k=12",1000,12,1,True,485,493,493,1.016495,1.0,True,0,False
+"oct_n1000_d8_k12_r1","OCT modulator k=12",1000,12,2,True,488,493,493,1.010246,1.0,True,0,False
+"oct_n1000_d8_k12_r1","OCT modulator k=12",1000,12,4,True,493,493,493,1.0,1.0,True,0,True
+"oct_n1000_d8_k12_r1","OCT modulator k=12",1000,12,8,True,493,493,493,1.0,1.0,True,0,True
+"oct_n1000_d8_k16_r1","OCT modulator k=16",1000,16,0,True,448,491,491,1.095982,1.0,True,0,False
+"oct_n1000_d8_k16_r1","OCT modulator k=16",1000,16,1,True,478,491,491,1.027197,1.0,True,0,False
+"oct_n1000_d8_k16_r1","OCT modulator k=16",1000,16,2,True,489,491,491,1.00409,1.0,True,0,False
+"oct_n1000_d8_k16_r1","OCT modulator k=16",1000,16,4,True,491,491,491,1.0,1.0,True,0,True
+"oct_n1000_d8_k16_r1","OCT modulator k=16",1000,16,8,True,491,491,491,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q1_r1","odd-cycle edges q=01",1000,1,0,True,454,499,499,1.099119,1.0,True,0,False
+"oddedges_n1000_d8_q1_r1","odd-cycle edges q=01",1000,1,1,True,486,499,499,1.026749,1.0,True,0,False
+"oddedges_n1000_d8_q1_r1","odd-cycle edges q=01",1000,1,2,True,497,499,499,1.004024,1.0,True,0,False
+"oddedges_n1000_d8_q1_r1","odd-cycle edges q=01",1000,1,4,True,499,499,499,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q1_r1","odd-cycle edges q=01",1000,1,8,True,499,499,499,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q2_r1","odd-cycle edges q=02",1000,2,0,True,462,499,499,1.080087,1.0,True,0,False
+"oddedges_n1000_d8_q2_r1","odd-cycle edges q=02",1000,2,1,True,488,499,499,1.022541,1.0,True,0,False
+"oddedges_n1000_d8_q2_r1","odd-cycle edges q=02",1000,2,2,True,497,499,499,1.004024,1.0,True,0,False
+"oddedges_n1000_d8_q2_r1","odd-cycle edges q=02",1000,2,4,True,499,499,499,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q2_r1","odd-cycle edges q=02",1000,2,8,True,499,499,499,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q4_r1","odd-cycle edges q=04",1000,4,0,True,455,496,496,1.09011,1.0,True,0,False
+"oddedges_n1000_d8_q4_r1","odd-cycle edges q=04",1000,4,1,True,486,496,496,1.020576,1.0,True,0,False
+"oddedges_n1000_d8_q4_r1","odd-cycle edges q=04",1000,4,2,True,495,496,496,1.00202,1.0,True,1,False
+"oddedges_n1000_d8_q4_r1","odd-cycle edges q=04",1000,4,4,True,496,496,496,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q4_r1","odd-cycle edges q=04",1000,4,8,True,496,496,496,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q8_r1","odd-cycle edges q=08",1000,8,0,True,455,495,495,1.087912,1.0,True,0,False
+"oddedges_n1000_d8_q8_r1","odd-cycle edges q=08",1000,8,1,True,485,495,495,1.020619,1.0,True,0,False
+"oddedges_n1000_d8_q8_r1","odd-cycle edges q=08",1000,8,2,True,490,495,495,1.010204,1.0,True,0,False
+"oddedges_n1000_d8_q8_r1","odd-cycle edges q=08",1000,8,4,True,494,495,495,1.002024,1.0,True,0,False
+"oddedges_n1000_d8_q8_r1","odd-cycle edges q=08",1000,8,8,True,495,495,495,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q20_r1","odd-cycle edges q=20",1000,20,0,True,443,488,488,1.10158,1.0,True,0,False
+"oddedges_n1000_d8_q20_r1","odd-cycle edges q=20",1000,20,1,True,477,488,488,1.023061,1.0,True,0,False
+"oddedges_n1000_d8_q20_r1","odd-cycle edges q=20",1000,20,2,True,485,488,488,1.006186,1.0,True,0,False
+"oddedges_n1000_d8_q20_r1","odd-cycle edges q=20",1000,20,4,True,488,488,488,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q20_r1","odd-cycle edges q=20",1000,20,8,True,488,488,488,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q60_r1","odd-cycle edges q=60",1000,59,0,True,431,470,470,1.090487,1.0,True,0,False
+"oddedges_n1000_d8_q60_r1","odd-cycle edges q=60",1000,59,1,True,458,470,470,1.026201,1.0,True,0,False
+"oddedges_n1000_d8_q60_r1","odd-cycle edges q=60",1000,59,2,True,466,470,470,1.008584,1.0,True,0,False
+"oddedges_n1000_d8_q60_r1","odd-cycle edges q=60",1000,59,4,True,470,470,470,1.0,1.0,True,0,True
+"oddedges_n1000_d8_q60_r1","odd-cycle edges q=60",1000,59,8,True,470,470,470,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.01_r1","delta-almost-bipartite delta=0.01",1000,10,0,True,451,495,495,1.097561,1.0,True,0,False
+"delta_n1000_d8_delta0.01_r1","delta-almost-bipartite delta=0.01",1000,10,1,True,478,495,495,1.035565,1.0,True,0,False
+"delta_n1000_d8_delta0.01_r1","delta-almost-bipartite delta=0.01",1000,10,2,True,489,495,495,1.01227,1.0,True,0,False
+"delta_n1000_d8_delta0.01_r1","delta-almost-bipartite delta=0.01",1000,10,4,True,495,495,495,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.01_r1","delta-almost-bipartite delta=0.01",1000,10,8,True,495,495,495,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.02_r1","delta-almost-bipartite delta=0.02",1000,20,0,True,447,489,489,1.09396,1.0,True,0,False
+"delta_n1000_d8_delta0.02_r1","delta-almost-bipartite delta=0.02",1000,20,1,True,476,489,489,1.027311,1.0,True,0,False
+"delta_n1000_d8_delta0.02_r1","delta-almost-bipartite delta=0.02",1000,20,2,True,487,489,489,1.004107,1.0,True,0,False
+"delta_n1000_d8_delta0.02_r1","delta-almost-bipartite delta=0.02",1000,20,4,True,489,489,489,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.02_r1","delta-almost-bipartite delta=0.02",1000,20,8,True,489,489,489,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.05_r1","delta-almost-bipartite delta=0.05",1000,50,0,True,436,475,475,1.08945,1.0,True,0,False
+"delta_n1000_d8_delta0.05_r1","delta-almost-bipartite delta=0.05",1000,50,1,True,463,475,475,1.025918,1.0,True,0,False
+"delta_n1000_d8_delta0.05_r1","delta-almost-bipartite delta=0.05",1000,50,2,True,471,475,475,1.008493,1.0,True,0,False
+"delta_n1000_d8_delta0.05_r1","delta-almost-bipartite delta=0.05",1000,50,4,True,475,475,475,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.05_r1","delta-almost-bipartite delta=0.05",1000,50,8,True,475,475,475,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.1_r1","delta-almost-bipartite delta=0.10",1000,100,0,True,413,450,450,1.089588,1.0,True,0,False
+"delta_n1000_d8_delta0.1_r1","delta-almost-bipartite delta=0.10",1000,100,1,True,443,450,450,1.015801,1.0,True,0,False
+"delta_n1000_d8_delta0.1_r1","delta-almost-bipartite delta=0.10",1000,100,2,True,448,450,450,1.004464,1.0,True,0,False
+"delta_n1000_d8_delta0.1_r1","delta-almost-bipartite delta=0.10",1000,100,4,True,450,450,450,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.1_r1","delta-almost-bipartite delta=0.10",1000,100,8,True,450,450,450,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.2_r1","delta-almost-bipartite delta=0.20",1000,200,0,True,364,400,400,1.098901,1.0,True,0,False
+"delta_n1000_d8_delta0.2_r1","delta-almost-bipartite delta=0.20",1000,200,1,True,392,400,400,1.020408,1.0,True,0,False
+"delta_n1000_d8_delta0.2_r1","delta-almost-bipartite delta=0.20",1000,200,2,True,398,400,400,1.005025,1.0,True,0,False
+"delta_n1000_d8_delta0.2_r1","delta-almost-bipartite delta=0.20",1000,200,4,True,400,400,400,1.0,1.0,True,0,True
+"delta_n1000_d8_delta0.2_r1","delta-almost-bipartite delta=0.20",1000,200,8,True,400,400,400,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din0.5_r1","planted near-half delta=0.02 d_in=0.5",1000,520,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din0.5_r1","planted near-half delta=0.02 d_in=0.5",1000,520,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din0.5_r1","planted near-half delta=0.02 d_in=0.5",1000,520,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din0.5_r1","planted near-half delta=0.02 d_in=0.5",1000,520,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din0.5_r1","planted near-half delta=0.02 d_in=0.5",1000,520,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din2.0_r1","planted near-half delta=0.02 d_in=2.0",1000,520,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din2.0_r1","planted near-half delta=0.02 d_in=2.0",1000,520,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din2.0_r1","planted near-half delta=0.02 d_in=2.0",1000,520,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din2.0_r1","planted near-half delta=0.02 d_in=2.0",1000,520,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.02_din2.0_r1","planted near-half delta=0.02 d_in=2.0",1000,520,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din0.5_r1","planted near-half delta=0.05 d_in=0.5",1000,550,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din0.5_r1","planted near-half delta=0.05 d_in=0.5",1000,550,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din0.5_r1","planted near-half delta=0.05 d_in=0.5",1000,550,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din0.5_r1","planted near-half delta=0.05 d_in=0.5",1000,550,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din0.5_r1","planted near-half delta=0.05 d_in=0.5",1000,550,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din2.0_r1","planted near-half delta=0.05 d_in=2.0",1000,550,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din2.0_r1","planted near-half delta=0.05 d_in=2.0",1000,550,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din2.0_r1","planted near-half delta=0.05 d_in=2.0",1000,550,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din2.0_r1","planted near-half delta=0.05 d_in=2.0",1000,550,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.05_din2.0_r1","planted near-half delta=0.05 d_in=2.0",1000,550,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din0.5_r1","planted near-half delta=0.10 d_in=0.5",1000,600,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din0.5_r1","planted near-half delta=0.10 d_in=0.5",1000,600,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din0.5_r1","planted near-half delta=0.10 d_in=0.5",1000,600,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din0.5_r1","planted near-half delta=0.10 d_in=0.5",1000,600,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din0.5_r1","planted near-half delta=0.10 d_in=0.5",1000,600,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din2.0_r1","planted near-half delta=0.10 d_in=2.0",1000,600,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din2.0_r1","planted near-half delta=0.10 d_in=2.0",1000,600,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din2.0_r1","planted near-half delta=0.10 d_in=2.0",1000,600,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din2.0_r1","planted near-half delta=0.10 d_in=2.0",1000,600,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n1000_delta0.1_din2.0_r1","planted near-half delta=0.10 d_in=2.0",1000,600,8,True,0,0,0,1.0,1.0,True,0,True
+"oct_n5000_d3_k0_r0","OCT modulator k=00",5000,0,0,True,1968,2369,2328,1.20376,1.017612,True,0,False
+"oct_n5000_d3_k0_r0","OCT modulator k=00",5000,0,1,True,2127,2366,2328,1.112365,1.016323,True,0,False
+"oct_n5000_d3_k0_r0","OCT modulator k=00",5000,0,2,True,2208,2362,2328,1.069746,1.014605,True,0,False
+"oct_n5000_d3_k0_r0","OCT modulator k=00",5000,0,4,True,2274,2343,2328,1.030343,1.006443,True,0,False
+"oct_n5000_d3_k0_r0","OCT modulator k=00",5000,0,8,True,2308,2336,2328,1.012132,1.003436,True,0,False
+"oct_n5000_d3_k1_r0","OCT modulator k=01",5000,1,0,True,1937,2355,2307,1.215798,1.020806,True,0,False
+"oct_n5000_d3_k1_r0","OCT modulator k=01",5000,1,1,True,2098,2348,2307,1.119161,1.017772,True,0,False
+"oct_n5000_d3_k1_r0","OCT modulator k=01",5000,1,2,True,2173,2345,2307,1.079153,1.016472,True,0,False
+"oct_n5000_d3_k1_r0","OCT modulator k=01",5000,1,4,True,2244,2336,2307,1.040998,1.01257,True,0,False
+"oct_n5000_d3_k1_r0","OCT modulator k=01",5000,1,8,True,2291,2318,2307,1.011785,1.004768,True,0,False
+"oct_n5000_d3_k2_r0","OCT modulator k=02",5000,2,0,True,1934,2343,2296,1.211479,1.02047,True,0,False
+"oct_n5000_d3_k2_r0","OCT modulator k=02",5000,2,1,True,2081,2338,2296,1.123498,1.018293,True,0,False
+"oct_n5000_d3_k2_r0","OCT modulator k=02",5000,2,2,True,2169,2332,2296,1.07515,1.015679,True,0,False
+"oct_n5000_d3_k2_r0","OCT modulator k=02",5000,2,4,True,2237,2318,2296,1.036209,1.009582,True,0,False
+"oct_n5000_d3_k2_r0","OCT modulator k=02",5000,2,8,True,2276,2302,2296,1.011424,1.002613,True,0,False
+"oct_n5000_d3_k4_r0","OCT modulator k=04",5000,4,0,True,1938,2334,2304,1.204334,1.013021,True,0,False
+"oct_n5000_d3_k4_r0","OCT modulator k=04",5000,4,1,True,2099,2328,2304,1.1091,1.010417,True,0,False
+"oct_n5000_d3_k4_r0","OCT modulator k=04",5000,4,2,True,2172,2324,2304,1.069982,1.008681,True,0,False
+"oct_n5000_d3_k4_r0","OCT modulator k=04",5000,4,4,True,2245,2315,2304,1.03118,1.004774,True,0,False
+"oct_n5000_d3_k4_r0","OCT modulator k=04",5000,4,8,True,2286,2310,2304,1.010499,1.002604,True,0,False
+"oct_n5000_d3_k8_r0","OCT modulator k=08",5000,8,0,True,1949,2359,2318,1.210364,1.017688,True,0,False
+"oct_n5000_d3_k8_r0","OCT modulator k=08",5000,8,1,True,2089,2351,2318,1.125419,1.014236,True,0,False
+"oct_n5000_d3_k8_r0","OCT modulator k=08",5000,8,2,True,2187,2338,2318,1.069044,1.008628,True,0,False
+"oct_n5000_d3_k8_r0","OCT modulator k=08",5000,8,4,True,2253,2331,2318,1.034621,1.005608,True,0,False
+"oct_n5000_d3_k8_r0","OCT modulator k=08",5000,8,8,True,2296,2323,2318,1.01176,1.002157,True,0,False
+"oct_n5000_d3_k12_r0","OCT modulator k=12",5000,12,0,True,1927,2329,2297,1.208614,1.013931,True,0,False
+"oct_n5000_d3_k12_r0","OCT modulator k=12",5000,12,1,True,2081,2321,2297,1.115329,1.010448,True,0,False
+"oct_n5000_d3_k12_r0","OCT modulator k=12",5000,12,2,True,2174,2315,2297,1.064857,1.007836,True,0,False
+"oct_n5000_d3_k12_r0","OCT modulator k=12",5000,12,4,True,2250,2310,2297,1.026667,1.00566,True,0,False
+"oct_n5000_d3_k12_r0","OCT modulator k=12",5000,12,8,True,2283,2305,2297,1.009636,1.003483,True,0,False
+"oct_n5000_d3_k16_r0","OCT modulator k=16",5000,16,0,True,1941,2329,2309,1.199897,1.008662,True,0,False
+"oct_n5000_d3_k16_r0","OCT modulator k=16",5000,16,1,True,2103,2326,2309,1.106039,1.007362,True,0,False
+"oct_n5000_d3_k16_r0","OCT modulator k=16",5000,16,2,True,2188,2324,2309,1.062157,1.006496,True,0,False
+"oct_n5000_d3_k16_r0","OCT modulator k=16",5000,16,4,True,2245,2321,2309,1.033853,1.005197,True,0,False
+"oct_n5000_d3_k16_r0","OCT modulator k=16",5000,16,8,True,2284,2317,2309,1.014448,1.003465,True,0,False
+"oddedges_n5000_d3_q1_r0","odd-cycle edges q=01",5000,1,0,True,1945,2359,2336,1.212853,1.009846,True,0,False
+"oddedges_n5000_d3_q1_r0","odd-cycle edges q=01",5000,1,1,True,2108,2356,2336,1.117647,1.008562,True,0,False
+"oddedges_n5000_d3_q1_r0","odd-cycle edges q=01",5000,1,2,True,2207,2351,2336,1.065247,1.006421,True,0,False
+"oddedges_n5000_d3_q1_r0","odd-cycle edges q=01",5000,1,4,True,2274,2344,2336,1.030783,1.003425,True,0,False
+"oddedges_n5000_d3_q1_r0","odd-cycle edges q=01",5000,1,8,True,2313,2340,2336,1.011673,1.001712,True,0,False
+"oddedges_n5000_d3_q2_r0","odd-cycle edges q=02",5000,2,0,True,1952,2325,2302,1.191086,1.009991,True,0,False
+"oddedges_n5000_d3_q2_r0","odd-cycle edges q=02",5000,2,1,True,2092,2323,2302,1.110421,1.009123,True,0,False
+"oddedges_n5000_d3_q2_r0","odd-cycle edges q=02",5000,2,2,True,2183,2318,2302,1.061842,1.00695,True,0,False
+"oddedges_n5000_d3_q2_r0","odd-cycle edges q=02",5000,2,4,True,2246,2316,2302,1.031167,1.006082,True,0,False
+"oddedges_n5000_d3_q2_r0","odd-cycle edges q=02",5000,2,8,True,2281,2309,2302,1.012275,1.003041,True,0,False
+"oddedges_n5000_d3_q4_r0","odd-cycle edges q=04",5000,4,0,True,1959,2321,2299,1.184788,1.009569,True,0,False
+"oddedges_n5000_d3_q4_r0","odd-cycle edges q=04",5000,4,1,True,2120,2315,2299,1.091981,1.00696,True,0,False
+"oddedges_n5000_d3_q4_r0","odd-cycle edges q=04",5000,4,2,True,2197,2312,2299,1.052344,1.005655,True,0,False
+"oddedges_n5000_d3_q4_r0","odd-cycle edges q=04",5000,4,4,True,2262,2309,2299,1.020778,1.00435,True,0,False
+"oddedges_n5000_d3_q4_r0","odd-cycle edges q=04",5000,4,8,True,2292,2303,2299,1.004799,1.00174,True,0,False
+"oddedges_n5000_d3_q8_r0","odd-cycle edges q=08",5000,8,0,True,1934,2316,2287,1.197518,1.01268,True,0,False
+"oddedges_n5000_d3_q8_r0","odd-cycle edges q=08",5000,8,1,True,2083,2308,2287,1.108017,1.009182,True,0,False
+"oddedges_n5000_d3_q8_r0","odd-cycle edges q=08",5000,8,2,True,2163,2306,2287,1.066112,1.008308,True,0,False
+"oddedges_n5000_d3_q8_r0","odd-cycle edges q=08",5000,8,4,True,2235,2300,2287,1.029083,1.005684,True,0,False
+"oddedges_n5000_d3_q8_r0","odd-cycle edges q=08",5000,8,8,True,2272,2297,2287,1.011004,1.004373,True,0,False
+"oddedges_n5000_d3_q20_r0","odd-cycle edges q=20",5000,20,0,True,1943,2321,2300,1.194545,1.00913,True,0,False
+"oddedges_n5000_d3_q20_r0","odd-cycle edges q=20",5000,20,1,True,2088,2317,2300,1.109674,1.007391,True,0,False
+"oddedges_n5000_d3_q20_r0","odd-cycle edges q=20",5000,20,2,True,2169,2315,2300,1.067312,1.006522,True,0,False
+"oddedges_n5000_d3_q20_r0","odd-cycle edges q=20",5000,20,4,True,2244,2311,2300,1.029857,1.004783,True,0,False
+"oddedges_n5000_d3_q20_r0","odd-cycle edges q=20",5000,20,8,True,2286,2300,2300,1.006124,1.0,True,0,False
+"oddedges_n5000_d3_q60_r0","odd-cycle edges q=60",5000,60,0,True,1926,2322,2306,1.205607,1.006938,True,0,False
+"oddedges_n5000_d3_q60_r0","odd-cycle edges q=60",5000,60,1,True,2086,2319,2306,1.111697,1.005637,True,0,False
+"oddedges_n5000_d3_q60_r0","odd-cycle edges q=60",5000,60,2,True,2164,2316,2306,1.07024,1.004337,True,0,False
+"oddedges_n5000_d3_q60_r0","odd-cycle edges q=60",5000,60,4,True,2250,2315,2306,1.028889,1.003903,True,0,False
+"oddedges_n5000_d3_q60_r0","odd-cycle edges q=60",5000,60,8,True,2286,2309,2306,1.010061,1.001301,True,0,False
+"delta_n5000_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",5000,50,0,True,1925,2296,2263,1.192727,1.014582,True,0,False
+"delta_n5000_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",5000,50,1,True,2060,2293,2263,1.113107,1.013257,True,0,False
+"delta_n5000_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",5000,50,2,True,2152,2289,2263,1.063662,1.011489,True,0,False
+"delta_n5000_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",5000,50,4,True,2213,2284,2263,1.032083,1.00928,True,0,False
+"delta_n5000_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",5000,50,8,True,2245,2280,2263,1.01559,1.007512,True,0,False
+"delta_n5000_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",5000,100,0,True,1895,2304,2263,1.215831,1.018118,True,0,False
+"delta_n5000_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",5000,100,1,True,2054,2294,2263,1.116845,1.013699,True,0,False
+"delta_n5000_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",5000,100,2,True,2134,2290,2263,1.073102,1.011931,True,0,False
+"delta_n5000_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",5000,100,4,True,2205,2287,2263,1.037188,1.010605,True,0,False
+"delta_n5000_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",5000,100,8,True,2239,2276,2263,1.016525,1.005745,True,0,False
+"delta_n5000_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",5000,250,0,True,1853,2240,2211,1.208851,1.013116,True,0,False
+"delta_n5000_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",5000,250,1,True,2018,2234,2211,1.107037,1.010403,True,0,False
+"delta_n5000_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",5000,250,2,True,2084,2231,2211,1.070537,1.009046,True,0,False
+"delta_n5000_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",5000,250,4,True,2156,2229,2211,1.033859,1.008141,True,0,False
+"delta_n5000_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",5000,250,8,True,2188,2220,2211,1.014625,1.004071,True,0,False
+"delta_n5000_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",5000,500,0,True,1746,2109,2088,1.207904,1.010057,True,0,False
+"delta_n5000_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",5000,500,1,True,1893,2107,2088,1.113048,1.0091,True,0,False
+"delta_n5000_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",5000,500,2,True,1963,2105,2088,1.072338,1.008142,True,0,False
+"delta_n5000_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",5000,500,4,True,2033,2100,2088,1.032956,1.005747,True,0,False
+"delta_n5000_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",5000,500,8,True,2068,2098,2088,1.014507,1.004789,True,0,False
+"delta_n5000_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",5000,1000,0,True,1546,1874,1843,1.21216,1.01682,True,0,False
+"delta_n5000_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",5000,1000,1,True,1668,1870,1843,1.121103,1.01465,True,0,False
+"delta_n5000_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",5000,1000,2,True,1739,1868,1843,1.074181,1.013565,True,0,False
+"delta_n5000_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",5000,1000,4,True,1794,1864,1843,1.039019,1.011394,True,0,False
+"delta_n5000_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",5000,1000,8,True,1825,1858,1843,1.018082,1.008139,True,0,False
+"oct_n5000_d8_k0_r0","OCT modulator k=00",5000,0,0,True,2278,2500,2500,1.097454,1.0,True,0,False
+"oct_n5000_d8_k0_r0","OCT modulator k=00",5000,0,1,True,2438,2500,2500,1.025431,1.0,True,0,False
+"oct_n5000_d8_k0_r0","OCT modulator k=00",5000,0,2,True,2485,2500,2500,1.006036,1.0,True,0,False
+"oct_n5000_d8_k0_r0","OCT modulator k=00",5000,0,4,True,2498,2500,2500,1.000801,1.0,True,0,False
+"oct_n5000_d8_k0_r0","OCT modulator k=00",5000,0,8,True,2500,2500,2500,1.0,1.0,True,0,True
+"oct_n5000_d8_k1_r0","OCT modulator k=01",5000,1,0,True,2290,2496,2496,1.089956,1.0,True,0,False
+"oct_n5000_d8_k1_r0","OCT modulator k=01",5000,1,1,True,2443,2496,2496,1.021695,1.0,True,0,False
+"oct_n5000_d8_k1_r0","OCT modulator k=01",5000,1,2,True,2482,2496,2496,1.005641,1.0,True,0,False
+"oct_n5000_d8_k1_r0","OCT modulator k=01",5000,1,4,True,2496,2496,2496,1.0,1.0,True,0,True
+"oct_n5000_d8_k1_r0","OCT modulator k=01",5000,1,8,True,2496,2496,2496,1.0,1.0,True,0,True
+"oct_n5000_d8_k2_r0","OCT modulator k=02",5000,2,0,True,2288,2499,2499,1.09222,1.0,True,0,False
+"oct_n5000_d8_k2_r0","OCT modulator k=02",5000,2,1,True,2439,2499,2499,1.0246,1.0,True,0,False
+"oct_n5000_d8_k2_r0","OCT modulator k=02",5000,2,2,True,2487,2499,2499,1.004825,1.0,True,0,False
+"oct_n5000_d8_k2_r0","OCT modulator k=02",5000,2,4,True,2498,2499,2499,1.0004,1.0,True,0,False
+"oct_n5000_d8_k2_r0","OCT modulator k=02",5000,2,8,True,2499,2499,2499,1.0,1.0,True,0,True
+"oct_n5000_d8_k4_r0","OCT modulator k=04",5000,4,0,True,2285,2496,2496,1.092341,1.0,True,0,False
+"oct_n5000_d8_k4_r0","OCT modulator k=04",5000,4,1,True,2440,2496,2496,1.022951,1.0,True,0,False
+"oct_n5000_d8_k4_r0","OCT modulator k=04",5000,4,2,True,2484,2496,2496,1.004831,1.0,True,0,False
+"oct_n5000_d8_k4_r0","OCT modulator k=04",5000,4,4,True,2496,2496,2496,1.0,1.0,True,0,True
+"oct_n5000_d8_k4_r0","OCT modulator k=04",5000,4,8,True,2496,2496,2496,1.0,1.0,True,0,True
+"oct_n5000_d8_k8_r0","OCT modulator k=08",5000,8,0,True,2270,2495,2495,1.099119,1.0,True,0,False
+"oct_n5000_d8_k8_r0","OCT modulator k=08",5000,8,1,True,2438,2495,2495,1.02338,1.0,True,0,False
+"oct_n5000_d8_k8_r0","OCT modulator k=08",5000,8,2,True,2481,2495,2495,1.005643,1.0,True,0,False
+"oct_n5000_d8_k8_r0","OCT modulator k=08",5000,8,4,True,2494,2495,2495,1.000401,1.0,True,1,False
+"oct_n5000_d8_k8_r0","OCT modulator k=08",5000,8,8,True,2495,2495,2495,1.0,1.0,True,0,True
+"oct_n5000_d8_k12_r0","OCT modulator k=12",5000,12,0,True,2287,2492,2492,1.089637,1.0,True,0,False
+"oct_n5000_d8_k12_r0","OCT modulator k=12",5000,12,1,True,2429,2492,2492,1.025937,1.0,True,0,False
+"oct_n5000_d8_k12_r0","OCT modulator k=12",5000,12,2,True,2479,2492,2492,1.005244,1.0,True,0,False
+"oct_n5000_d8_k12_r0","OCT modulator k=12",5000,12,4,True,2492,2492,2492,1.0,1.0,True,0,True
+"oct_n5000_d8_k12_r0","OCT modulator k=12",5000,12,8,True,2492,2492,2492,1.0,1.0,True,0,True
+"oct_n5000_d8_k16_r0","OCT modulator k=16",5000,16,0,True,2266,2489,2489,1.098411,1.0,True,0,False
+"oct_n5000_d8_k16_r0","OCT modulator k=16",5000,16,1,True,2426,2489,2489,1.025969,1.0,True,0,False
+"oct_n5000_d8_k16_r0","OCT modulator k=16",5000,16,2,True,2474,2489,2489,1.006063,1.0,True,0,False
+"oct_n5000_d8_k16_r0","OCT modulator k=16",5000,16,4,True,2489,2489,2489,1.0,1.0,True,0,True
+"oct_n5000_d8_k16_r0","OCT modulator k=16",5000,16,8,True,2489,2489,2489,1.0,1.0,True,0,True
+"oddedges_n5000_d8_q1_r0","odd-cycle edges q=01",5000,1,0,True,2292,2499,2499,1.090314,1.0,True,0,False
+"oddedges_n5000_d8_q1_r0","odd-cycle edges q=01",5000,1,1,True,2439,2499,2499,1.0246,1.0,True,0,False
+"oddedges_n5000_d8_q1_r0","odd-cycle edges q=01",5000,1,2,True,2481,2499,2499,1.007255,1.0,True,0,False
+"oddedges_n5000_d8_q1_r0","odd-cycle edges q=01",5000,1,4,True,2498,2499,2499,1.0004,1.0,True,0,False
+"oddedges_n5000_d8_q1_r0","odd-cycle edges q=01",5000,1,8,True,2499,2499,2499,1.0,1.0,True,0,True
+"oddedges_n5000_d8_q2_r0","odd-cycle edges q=02",5000,2,0,True,2289,2496,2496,1.090433,1.0,True,0,False
+"oddedges_n5000_d8_q2_r0","odd-cycle edges q=02",5000,2,1,True,2440,2496,2496,1.022951,1.0,True,0,False
+"oddedges_n5000_d8_q2_r0","odd-cycle edges q=02",5000,2,2,True,2479,2496,2496,1.006858,1.0,True,0,False
+"oddedges_n5000_d8_q2_r0","odd-cycle edges q=02",5000,2,4,True,2495,2496,2496,1.000401,1.0,True,0,False
+"oddedges_n5000_d8_q2_r0","odd-cycle edges q=02",5000,2,8,True,2496,2496,2496,1.0,1.0,True,0,True
+"oddedges_n5000_d8_q4_r0","odd-cycle edges q=04",5000,4,0,True,2293,2496,2496,1.08853,1.0,True,0,False
+"oddedges_n5000_d8_q4_r0","odd-cycle edges q=04",5000,4,1,True,2441,2496,2496,1.022532,1.0,True,0,False
+"oddedges_n5000_d8_q4_r0","odd-cycle edges q=04",5000,4,2,True,2483,2496,2496,1.005236,1.0,True,0,False
+"oddedges_n5000_d8_q4_r0","odd-cycle edges q=04",5000,4,4,True,2495,2496,2496,1.000401,1.0,True,0,False
+"oddedges_n5000_d8_q4_r0","odd-cycle edges q=04",5000,4,8,True,2496,2496,2496,1.0,1.0,True,0,True
+"oddedges_n5000_d8_q8_r0","odd-cycle edges q=08",5000,8,0,True,2277,2495,2495,1.09574,1.0,True,0,False
+"oddedges_n5000_d8_q8_r0","odd-cycle edges q=08",5000,8,1,True,2431,2495,2495,1.026327,1.0,True,0,False
+"oddedges_n5000_d8_q8_r0","odd-cycle edges q=08",5000,8,2,True,2481,2495,2495,1.005643,1.0,True,0,False
+"oddedges_n5000_d8_q8_r0","odd-cycle edges q=08",5000,8,4,True,2495,2495,2495,1.0,1.0,True,0,True
+"oddedges_n5000_d8_q8_r0","odd-cycle edges q=08",5000,8,8,True,2495,2495,2495,1.0,1.0,True,0,True
+"oddedges_n5000_d8_q20_r0","odd-cycle edges q=20",5000,20,0,True,2276,2487,2487,1.092707,1.0,True,0,False
+"oddedges_n5000_d8_q20_r0","odd-cycle edges q=20",5000,20,1,True,2421,2487,2487,1.027261,1.0,True,0,False
+"oddedges_n5000_d8_q20_r0","odd-cycle edges q=20",5000,20,2,True,2472,2487,2487,1.006068,1.0,True,0,False
+"oddedges_n5000_d8_q20_r0","odd-cycle edges q=20",5000,20,4,True,2487,2487,2487,1.0,1.0,True,0,True
+"oddedges_n5000_d8_q20_r0","odd-cycle edges q=20",5000,20,8,True,2487,2487,2487,1.0,1.0,True,0,True
+"oddedges_n5000_d8_q60_r0","odd-cycle edges q=60",5000,60,0,True,2255,2461,2461,1.091353,1.0,True,0,False
+"oddedges_n5000_d8_q60_r0","odd-cycle edges q=60",5000,60,1,True,2401,2461,2461,1.02499,1.0,True,0,False
+"oddedges_n5000_d8_q60_r0","odd-cycle edges q=60",5000,60,2,True,2452,2461,2461,1.00367,1.0,True,0,False
+"oddedges_n5000_d8_q60_r0","odd-cycle edges q=60",5000,60,4,True,2461,2461,2461,1.0,1.0,True,0,True
+"oddedges_n5000_d8_q60_r0","odd-cycle edges q=60",5000,60,8,True,2461,2461,2461,1.0,1.0,True,0,True
+"delta_n5000_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",5000,50,0,True,2255,2475,2475,1.097561,1.0,True,0,False
+"delta_n5000_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",5000,50,1,True,2419,2475,2475,1.02315,1.0,True,0,False
+"delta_n5000_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",5000,50,2,True,2461,2475,2475,1.005689,1.0,True,0,False
+"delta_n5000_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",5000,50,4,True,2473,2475,2475,1.000809,1.0,True,0,False
+"delta_n5000_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",5000,50,8,True,2475,2475,2475,1.0,1.0,True,0,True
+"delta_n5000_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",5000,100,0,True,2234,2447,2447,1.095345,1.0,True,0,False
+"delta_n5000_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",5000,100,1,True,2389,2447,2447,1.024278,1.0,True,0,False
+"delta_n5000_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",5000,100,2,True,2437,2447,2447,1.004103,1.0,True,0,False
+"delta_n5000_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",5000,100,4,True,2447,2447,2447,1.0,1.0,True,0,True
+"delta_n5000_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",5000,100,8,True,2447,2447,2447,1.0,1.0,True,0,True
+"delta_n5000_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",5000,250,0,True,2159,2374,2374,1.099583,1.0,True,0,False
+"delta_n5000_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",5000,250,1,True,2318,2374,2374,1.024159,1.0,True,0,False
+"delta_n5000_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",5000,250,2,True,2356,2374,2374,1.00764,1.0,True,0,False
+"delta_n5000_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",5000,250,4,True,2373,2374,2374,1.000421,1.0,True,0,False
+"delta_n5000_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",5000,250,8,True,2374,2374,2374,1.0,1.0,True,0,True
+"delta_n5000_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",5000,500,0,True,2052,2250,2250,1.096491,1.0,True,0,False
+"delta_n5000_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",5000,500,1,True,2194,2250,2250,1.025524,1.0,True,0,False
+"delta_n5000_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",5000,500,2,True,2236,2250,2250,1.006261,1.0,True,0,False
+"delta_n5000_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",5000,500,4,True,2248,2250,2250,1.00089,1.0,True,0,False
+"delta_n5000_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",5000,500,8,True,2250,2250,2250,1.0,1.0,True,0,True
+"delta_n5000_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",5000,1000,0,True,1833,2000,2000,1.091107,1.0,True,0,False
+"delta_n5000_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",5000,1000,1,True,1959,2000,2000,1.020929,1.0,True,0,False
+"delta_n5000_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",5000,1000,2,True,1983,2000,2000,1.008573,1.0,True,0,False
+"delta_n5000_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",5000,1000,4,True,1999,2000,2000,1.0005,1.0,True,0,False
+"delta_n5000_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",5000,1000,8,True,2000,2000,2000,1.0,1.0,True,0,True
+"planted_n5000_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",5000,2600,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",5000,2600,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",5000,2600,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",5000,2600,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",5000,2600,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",5000,2600,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",5000,2600,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",5000,2600,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",5000,2600,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",5000,2600,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",5000,2750,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",5000,2750,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",5000,2750,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",5000,2750,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",5000,2750,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",5000,2750,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",5000,2750,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",5000,2750,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",5000,2750,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",5000,2750,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",5000,3000,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",5000,3000,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",5000,3000,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",5000,3000,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",5000,3000,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",5000,3000,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",5000,3000,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",5000,3000,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",5000,3000,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n5000_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",5000,3000,8,True,0,0,0,1.0,1.0,True,0,True
+"oct_n20000_d3_k0_r0","OCT modulator k=00",20000,0,0,True,7767,9399,9277,1.21012,1.013151,True,0,False
+"oct_n20000_d3_k0_r0","OCT modulator k=00",20000,0,1,True,8414,9377,9277,1.114452,1.010779,True,0,False
+"oct_n20000_d3_k0_r0","OCT modulator k=00",20000,0,2,True,8750,9359,9277,1.0696,1.008839,True,0,False
+"oct_n20000_d3_k0_r0","OCT modulator k=00",20000,0,4,True,9020,9337,9277,1.035144,1.006468,True,0,False
+"oct_n20000_d3_k0_r0","OCT modulator k=00",20000,0,8,True,9182,9311,9277,1.014049,1.003665,True,0,False
+"oct_n20000_d3_k1_r0","OCT modulator k=01",20000,1,0,True,7733,9383,9248,1.213371,1.014598,True,0,False
+"oct_n20000_d3_k1_r0","OCT modulator k=01",20000,1,1,True,8342,9362,9248,1.122273,1.012327,True,0,False
+"oct_n20000_d3_k1_r0","OCT modulator k=01",20000,1,2,True,8743,9331,9248,1.067254,1.008975,True,0,False
+"oct_n20000_d3_k1_r0","OCT modulator k=01",20000,1,4,True,9002,9303,9248,1.033437,1.005947,True,0,False
+"oct_n20000_d3_k1_r0","OCT modulator k=01",20000,1,8,True,9166,9275,9248,1.011892,1.00292,True,0,False
+"oct_n20000_d3_k2_r0","OCT modulator k=02",20000,2,0,True,7762,9363,9235,1.206261,1.01386,True,0,False
+"oct_n20000_d3_k2_r0","OCT modulator k=02",20000,2,1,True,8357,9344,9235,1.118105,1.011803,True,0,False
+"oct_n20000_d3_k2_r0","OCT modulator k=02",20000,2,2,True,8710,9321,9235,1.070149,1.009312,True,0,False
+"oct_n20000_d3_k2_r0","OCT modulator k=02",20000,2,4,True,8974,9299,9235,1.036216,1.00693,True,0,False
+"oct_n20000_d3_k2_r0","OCT modulator k=02",20000,2,8,True,9141,9272,9235,1.014331,1.004006,True,0,False
+"oct_n20000_d3_k4_r0","OCT modulator k=04",20000,4,0,True,7757,9402,9271,1.212067,1.01413,True,0,False
+"oct_n20000_d3_k4_r0","OCT modulator k=04",20000,4,1,True,8397,9386,9271,1.11778,1.012404,True,0,False
+"oct_n20000_d3_k4_r0","OCT modulator k=04",20000,4,2,True,8736,9367,9271,1.07223,1.010355,True,0,False
+"oct_n20000_d3_k4_r0","OCT modulator k=04",20000,4,4,True,9016,9336,9271,1.035492,1.007011,True,0,False
+"oct_n20000_d3_k4_r0","OCT modulator k=04",20000,4,8,True,9184,9307,9271,1.013393,1.003883,True,0,False
+"oct_n20000_d3_k8_r0","OCT modulator k=08",20000,8,0,True,7777,9362,9259,1.203806,1.011124,True,0,False
+"oct_n20000_d3_k8_r0","OCT modulator k=08",20000,8,1,True,8399,9346,9259,1.112752,1.009396,True,0,False
+"oct_n20000_d3_k8_r0","OCT modulator k=08",20000,8,2,True,8748,9325,9259,1.065958,1.007128,True,0,False
+"oct_n20000_d3_k8_r0","OCT modulator k=08",20000,8,4,True,9029,9298,9259,1.029793,1.004212,True,0,False
+"oct_n20000_d3_k8_r0","OCT modulator k=08",20000,8,8,True,9179,9277,9259,1.010677,1.001944,True,0,False
+"oct_n20000_d3_k12_r0","OCT modulator k=12",20000,12,0,True,7802,9431,9321,1.208793,1.011801,True,0,False
+"oct_n20000_d3_k12_r0","OCT modulator k=12",20000,12,1,True,8442,9411,9321,1.114783,1.009656,True,0,False
+"oct_n20000_d3_k12_r0","OCT modulator k=12",20000,12,2,True,8832,9394,9321,1.063632,1.007832,True,0,False
+"oct_n20000_d3_k12_r0","OCT modulator k=12",20000,12,4,True,9083,9367,9321,1.031267,1.004935,True,0,False
+"oct_n20000_d3_k12_r0","OCT modulator k=12",20000,12,8,True,9240,9344,9321,1.011255,1.002468,True,0,False
+"oct_n20000_d3_k16_r0","OCT modulator k=16",20000,16,0,True,7749,9368,9252,1.20893,1.012538,True,0,False
+"oct_n20000_d3_k16_r0","OCT modulator k=16",20000,16,1,True,8363,9348,9252,1.117781,1.010376,True,0,False
+"oct_n20000_d3_k16_r0","OCT modulator k=16",20000,16,2,True,8730,9333,9252,1.069072,1.008755,True,0,False
+"oct_n20000_d3_k16_r0","OCT modulator k=16",20000,16,4,True,8991,9305,9252,1.034924,1.005728,True,0,False
+"oct_n20000_d3_k16_r0","OCT modulator k=16",20000,16,8,True,9163,9283,9252,1.013096,1.003351,True,0,False
+"oddedges_n20000_d3_q1_r0","odd-cycle edges q=01",20000,1,0,True,7787,9389,9253,1.205727,1.014698,True,0,False
+"oddedges_n20000_d3_q1_r0","odd-cycle edges q=01",20000,1,1,True,8403,9378,9253,1.11603,1.013509,True,0,False
+"oddedges_n20000_d3_q1_r0","odd-cycle edges q=01",20000,1,2,True,8751,9359,9253,1.069478,1.011456,True,0,False
+"oddedges_n20000_d3_q1_r0","odd-cycle edges q=01",20000,1,4,True,9034,9314,9253,1.030994,1.006592,True,0,False
+"oddedges_n20000_d3_q1_r0","odd-cycle edges q=01",20000,1,8,True,9185,9288,9253,1.011214,1.003783,True,0,False
+"oddedges_n20000_d3_q2_r0","odd-cycle edges q=02",20000,2,0,True,7749,9390,9232,1.211769,1.017114,True,0,False
+"oddedges_n20000_d3_q2_r0","odd-cycle edges q=02",20000,2,1,True,8360,9370,9232,1.120813,1.014948,True,0,False
+"oddedges_n20000_d3_q2_r0","odd-cycle edges q=02",20000,2,2,True,8720,9336,9232,1.070642,1.011265,True,0,False
+"oddedges_n20000_d3_q2_r0","odd-cycle edges q=02",20000,2,4,True,9004,9295,9232,1.032319,1.006824,True,0,False
+"oddedges_n20000_d3_q2_r0","odd-cycle edges q=02",20000,2,8,True,9154,9255,9232,1.011033,1.002491,True,0,False
+"oddedges_n20000_d3_q4_r0","odd-cycle edges q=04",20000,4,0,True,7791,9399,9272,1.206392,1.013697,True,0,False
+"oddedges_n20000_d3_q4_r0","odd-cycle edges q=04",20000,4,1,True,8417,9371,9272,1.113342,1.010677,True,0,False
+"oddedges_n20000_d3_q4_r0","odd-cycle edges q=04",20000,4,2,True,8764,9346,9272,1.066408,1.007981,True,0,False
+"oddedges_n20000_d3_q4_r0","odd-cycle edges q=04",20000,4,4,True,9037,9320,9272,1.031316,1.005177,True,0,False
+"oddedges_n20000_d3_q4_r0","odd-cycle edges q=04",20000,4,8,True,9193,9300,9272,1.011639,1.00302,True,0,False
+"oddedges_n20000_d3_q8_r0","odd-cycle edges q=08",20000,8,0,True,7728,9380,9226,1.213768,1.016692,True,0,False
+"oddedges_n20000_d3_q8_r0","odd-cycle edges q=08",20000,8,1,True,8366,9350,9226,1.117619,1.01344,True,0,False
+"oddedges_n20000_d3_q8_r0","odd-cycle edges q=08",20000,8,2,True,8714,9319,9226,1.069429,1.01008,True,0,False
+"oddedges_n20000_d3_q8_r0","odd-cycle edges q=08",20000,8,4,True,8982,9295,9226,1.034847,1.007479,True,0,False
+"oddedges_n20000_d3_q8_r0","odd-cycle edges q=08",20000,8,8,True,9142,9261,9226,1.013017,1.003794,True,0,False
+"oddedges_n20000_d3_q20_r0","odd-cycle edges q=20",20000,20,0,True,7773,9381,9274,1.20687,1.011538,True,0,False
+"oddedges_n20000_d3_q20_r0","odd-cycle edges q=20",20000,20,1,True,8415,9362,9274,1.112537,1.009489,True,0,False
+"oddedges_n20000_d3_q20_r0","odd-cycle edges q=20",20000,20,2,True,8764,9347,9274,1.066522,1.007871,True,0,False
+"oddedges_n20000_d3_q20_r0","odd-cycle edges q=20",20000,20,4,True,9020,9328,9274,1.034146,1.005823,True,0,False
+"oddedges_n20000_d3_q20_r0","odd-cycle edges q=20",20000,20,8,True,9203,9305,9274,1.011083,1.003343,True,0,False
+"oddedges_n20000_d3_q60_r0","odd-cycle edges q=60",20000,60,0,True,7768,9377,9251,1.207132,1.01362,True,0,False
+"oddedges_n20000_d3_q60_r0","odd-cycle edges q=60",20000,60,1,True,8371,9357,9251,1.117788,1.011458,True,0,False
+"oddedges_n20000_d3_q60_r0","odd-cycle edges q=60",20000,60,2,True,8725,9324,9251,1.068653,1.007891,True,0,False
+"oddedges_n20000_d3_q60_r0","odd-cycle edges q=60",20000,60,4,True,9002,9301,9251,1.033215,1.005405,True,0,False
+"oddedges_n20000_d3_q60_r0","odd-cycle edges q=60",20000,60,8,True,9163,9275,9251,1.012223,1.002594,True,0,False
+"delta_n20000_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",20000,200,0,True,7732,9332,9187,1.206932,1.015783,True,0,False
+"delta_n20000_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",20000,200,1,True,8377,9314,9187,1.111854,1.013824,True,0,False
+"delta_n20000_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",20000,200,2,True,8699,9291,9187,1.068054,1.01132,True,0,False
+"delta_n20000_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",20000,200,4,True,8965,9251,9187,1.031902,1.006966,True,0,False
+"delta_n20000_d3_delta0.01_r0","delta-almost-bipartite delta=0.01",20000,200,8,True,9117,9219,9187,1.011188,1.003483,True,0,False
+"delta_n20000_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",20000,400,0,True,7621,9200,9075,1.207191,1.013774,True,0,False
+"delta_n20000_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",20000,400,1,True,8232,9187,9075,1.116011,1.012342,True,0,False
+"delta_n20000_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",20000,400,2,True,8566,9160,9075,1.069344,1.009366,True,0,False
+"delta_n20000_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",20000,400,4,True,8839,9135,9075,1.033488,1.006612,True,0,False
+"delta_n20000_d3_delta0.02_r0","delta-almost-bipartite delta=0.02",20000,400,8,True,8974,9110,9075,1.015155,1.003857,True,0,False
+"delta_n20000_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",20000,1000,0,True,7433,8928,8843,1.20113,1.009612,True,0,False
+"delta_n20000_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",20000,1000,1,True,8025,8919,8843,1.111402,1.008594,True,0,False
+"delta_n20000_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",20000,1000,2,True,8363,8897,8843,1.063853,1.006107,True,0,False
+"delta_n20000_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",20000,1000,4,True,8632,8876,8843,1.028267,1.003732,True,0,False
+"delta_n20000_d3_delta0.05_r0","delta-almost-bipartite delta=0.05",20000,1000,8,True,8777,8856,8843,1.009001,1.00147,True,0,False
+"delta_n20000_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",20000,2000,0,True,7002,8450,8340,1.206798,1.013189,True,0,False
+"delta_n20000_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",20000,2000,1,True,7563,8436,8340,1.11543,1.011511,True,0,False
+"delta_n20000_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",20000,2000,2,True,7861,8399,8340,1.068439,1.007074,True,0,False
+"delta_n20000_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",20000,2000,4,True,8116,8382,8340,1.032775,1.005036,True,0,False
+"delta_n20000_d3_delta0.1_r0","delta-almost-bipartite delta=0.10",20000,2000,8,True,8253,8368,8340,1.013934,1.003357,True,0,False
+"delta_n20000_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",20000,4000,0,True,6205,7499,7398,1.208541,1.013652,True,0,False
+"delta_n20000_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",20000,4000,1,True,6704,7478,7398,1.115453,1.010814,True,0,False
+"delta_n20000_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",20000,4000,2,True,6987,7465,7398,1.068413,1.009057,True,0,False
+"delta_n20000_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",20000,4000,4,True,7207,7450,7398,1.033717,1.007029,True,0,False
+"delta_n20000_d3_delta0.2_r0","delta-almost-bipartite delta=0.20",20000,4000,8,True,7331,7432,7398,1.013777,1.004596,True,0,False
+"oct_n20000_d8_k0_r0","OCT modulator k=00",20000,0,0,True,9128,9995,9995,1.094982,1.0,True,0,False
+"oct_n20000_d8_k0_r0","OCT modulator k=00",20000,0,1,True,9759,9995,9995,1.024183,1.0,True,0,False
+"oct_n20000_d8_k0_r0","OCT modulator k=00",20000,0,2,True,9938,9995,9995,1.005736,1.0,True,0,False
+"oct_n20000_d8_k0_r0","OCT modulator k=00",20000,0,4,True,9993,9995,9995,1.0002,1.0,True,0,False
+"oct_n20000_d8_k0_r0","OCT modulator k=00",20000,0,8,True,9995,9995,9995,1.0,1.0,True,0,True
+"oct_n20000_d8_k1_r0","OCT modulator k=01",20000,1,0,True,9109,9996,9996,1.097376,1.0,True,0,False
+"oct_n20000_d8_k1_r0","OCT modulator k=01",20000,1,1,True,9772,9996,9996,1.022923,1.0,True,0,False
+"oct_n20000_d8_k1_r0","OCT modulator k=01",20000,1,2,True,9940,9996,9996,1.005634,1.0,True,0,False
+"oct_n20000_d8_k1_r0","OCT modulator k=01",20000,1,4,True,9993,9996,9996,1.0003,1.0,True,0,False
+"oct_n20000_d8_k1_r0","OCT modulator k=01",20000,1,8,True,9996,9996,9996,1.0,1.0,True,0,True
+"oct_n20000_d8_k2_r0","OCT modulator k=02",20000,2,0,True,9104,9991,9991,1.09743,1.0,True,0,False
+"oct_n20000_d8_k2_r0","OCT modulator k=02",20000,2,1,True,9747,9991,9991,1.025033,1.0,True,0,False
+"oct_n20000_d8_k2_r0","OCT modulator k=02",20000,2,2,True,9933,9991,9991,1.005839,1.0,True,0,False
+"oct_n20000_d8_k2_r0","OCT modulator k=02",20000,2,4,True,9988,9991,9991,1.0003,1.0,True,0,False
+"oct_n20000_d8_k2_r0","OCT modulator k=02",20000,2,8,True,9991,9991,9991,1.0,1.0,True,0,True
+"oct_n20000_d8_k4_r0","OCT modulator k=04",20000,4,0,True,9124,9994,9994,1.095353,1.0,True,0,False
+"oct_n20000_d8_k4_r0","OCT modulator k=04",20000,4,1,True,9756,9994,9994,1.024395,1.0,True,0,False
+"oct_n20000_d8_k4_r0","OCT modulator k=04",20000,4,2,True,9931,9994,9994,1.006344,1.0,True,0,False
+"oct_n20000_d8_k4_r0","OCT modulator k=04",20000,4,4,True,9988,9994,9994,1.000601,1.0,True,0,False
+"oct_n20000_d8_k4_r0","OCT modulator k=04",20000,4,8,True,9994,9994,9994,1.0,1.0,True,0,True
+"oct_n20000_d8_k8_r0","OCT modulator k=08",20000,8,0,True,9085,9993,9993,1.099945,1.0,True,0,False
+"oct_n20000_d8_k8_r0","OCT modulator k=08",20000,8,1,True,9757,9993,9993,1.024188,1.0,True,0,False
+"oct_n20000_d8_k8_r0","OCT modulator k=08",20000,8,2,True,9925,9993,9993,1.006851,1.0,True,0,False
+"oct_n20000_d8_k8_r0","OCT modulator k=08",20000,8,4,True,9987,9993,9993,1.000601,1.0,True,0,False
+"oct_n20000_d8_k8_r0","OCT modulator k=08",20000,8,8,True,9993,9993,9993,1.0,1.0,True,0,True
+"oct_n20000_d8_k12_r0","OCT modulator k=12",20000,12,0,True,9171,9991,9991,1.089412,1.0,True,0,False
+"oct_n20000_d8_k12_r0","OCT modulator k=12",20000,12,1,True,9763,9991,9991,1.023353,1.0,True,0,False
+"oct_n20000_d8_k12_r0","OCT modulator k=12",20000,12,2,True,9922,9991,9991,1.006954,1.0,True,0,False
+"oct_n20000_d8_k12_r0","OCT modulator k=12",20000,12,4,True,9986,9991,9991,1.000501,1.0,True,0,False
+"oct_n20000_d8_k12_r0","OCT modulator k=12",20000,12,8,True,9991,9991,9991,1.0,1.0,True,0,True
+"oct_n20000_d8_k16_r0","OCT modulator k=16",20000,16,0,True,9093,9990,9989,1.098647,1.0001,True,0,False
+"oct_n20000_d8_k16_r0","OCT modulator k=16",20000,16,1,True,9729,9990,9989,1.026827,1.0001,True,0,False
+"oct_n20000_d8_k16_r0","OCT modulator k=16",20000,16,2,True,9928,9990,9989,1.006245,1.0001,True,0,False
+"oct_n20000_d8_k16_r0","OCT modulator k=16",20000,16,4,True,9984,9990,9989,1.000601,1.0001,True,0,False
+"oct_n20000_d8_k16_r0","OCT modulator k=16",20000,16,8,True,9989,9989,9989,1.0,1.0,True,0,True
+"oddedges_n20000_d8_q1_r0","odd-cycle edges q=01",20000,1,0,True,9138,9995,9995,1.093784,1.0,True,0,False
+"oddedges_n20000_d8_q1_r0","odd-cycle edges q=01",20000,1,1,True,9757,9995,9995,1.024393,1.0,True,0,False
+"oddedges_n20000_d8_q1_r0","odd-cycle edges q=01",20000,1,2,True,9926,9995,9995,1.006951,1.0,True,0,False
+"oddedges_n20000_d8_q1_r0","odd-cycle edges q=01",20000,1,4,True,9988,9995,9995,1.000701,1.0,True,0,False
+"oddedges_n20000_d8_q1_r0","odd-cycle edges q=01",20000,1,8,True,9995,9995,9995,1.0,1.0,True,0,True
+"oddedges_n20000_d8_q2_r0","odd-cycle edges q=02",20000,2,0,True,9132,9997,9997,1.094722,1.0,True,0,False
+"oddedges_n20000_d8_q2_r0","odd-cycle edges q=02",20000,2,1,True,9766,9997,9997,1.023653,1.0,True,0,False
+"oddedges_n20000_d8_q2_r0","odd-cycle edges q=02",20000,2,2,True,9918,9997,9997,1.007965,1.0,True,0,False
+"oddedges_n20000_d8_q2_r0","odd-cycle edges q=02",20000,2,4,True,9990,9997,9997,1.000701,1.0,True,0,False
+"oddedges_n20000_d8_q2_r0","odd-cycle edges q=02",20000,2,8,True,9997,9997,9997,1.0,1.0,True,0,True
+"oddedges_n20000_d8_q4_r0","odd-cycle edges q=04",20000,4,0,True,9112,9993,9993,1.096686,1.0,True,0,False
+"oddedges_n20000_d8_q4_r0","odd-cycle edges q=04",20000,4,1,True,9745,9993,9993,1.025449,1.0,True,0,False
+"oddedges_n20000_d8_q4_r0","odd-cycle edges q=04",20000,4,2,True,9926,9993,9993,1.00675,1.0,True,0,False
+"oddedges_n20000_d8_q4_r0","odd-cycle edges q=04",20000,4,4,True,9987,9993,9993,1.000601,1.0,True,0,False
+"oddedges_n20000_d8_q4_r0","odd-cycle edges q=04",20000,4,8,True,9993,9993,9993,1.0,1.0,True,0,True
+"oddedges_n20000_d8_q8_r0","odd-cycle edges q=08",20000,8,0,True,9141,9990,9990,1.092878,1.0,True,0,False
+"oddedges_n20000_d8_q8_r0","odd-cycle edges q=08",20000,8,1,True,9753,9990,9990,1.0243,1.0,True,0,False
+"oddedges_n20000_d8_q8_r0","odd-cycle edges q=08",20000,8,2,True,9933,9990,9990,1.005738,1.0,True,0,False
+"oddedges_n20000_d8_q8_r0","odd-cycle edges q=08",20000,8,4,True,9985,9990,9990,1.000501,1.0,True,0,False
+"oddedges_n20000_d8_q8_r0","odd-cycle edges q=08",20000,8,8,True,9990,9990,9990,1.0,1.0,True,0,True
+"oddedges_n20000_d8_q20_r0","odd-cycle edges q=20",20000,20,0,True,9116,9985,9985,1.095327,1.0,True,0,False
+"oddedges_n20000_d8_q20_r0","odd-cycle edges q=20",20000,20,1,True,9741,9985,9985,1.025049,1.0,True,0,False
+"oddedges_n20000_d8_q20_r0","odd-cycle edges q=20",20000,20,2,True,9913,9985,9985,1.007263,1.0,True,0,False
+"oddedges_n20000_d8_q20_r0","odd-cycle edges q=20",20000,20,4,True,9981,9985,9985,1.000401,1.0,True,0,False
+"oddedges_n20000_d8_q20_r0","odd-cycle edges q=20",20000,20,8,True,9985,9985,9985,1.0,1.0,True,0,True
+"oddedges_n20000_d8_q60_r0","odd-cycle edges q=60",20000,60,0,True,9118,9964,9964,1.092784,1.0,True,0,False
+"oddedges_n20000_d8_q60_r0","odd-cycle edges q=60",20000,60,1,True,9725,9964,9964,1.024576,1.0,True,0,False
+"oddedges_n20000_d8_q60_r0","odd-cycle edges q=60",20000,60,2,True,9902,9964,9964,1.006261,1.0,True,0,False
+"oddedges_n20000_d8_q60_r0","odd-cycle edges q=60",20000,60,4,True,9961,9964,9964,1.000301,1.0,True,0,False
+"oddedges_n20000_d8_q60_r0","odd-cycle edges q=60",20000,60,8,True,9964,9964,9964,1.0,1.0,True,0,True
+"delta_n20000_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",20000,200,0,True,9071,9897,9897,1.091059,1.0,True,0,False
+"delta_n20000_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",20000,200,1,True,9657,9897,9897,1.024852,1.0,True,0,False
+"delta_n20000_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",20000,200,2,True,9833,9897,9897,1.006509,1.0,True,0,False
+"delta_n20000_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",20000,200,4,True,9893,9897,9897,1.000404,1.0,True,0,False
+"delta_n20000_d8_delta0.01_r0","delta-almost-bipartite delta=0.01",20000,200,8,True,9897,9897,9897,1.0,1.0,True,0,True
+"delta_n20000_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",20000,400,0,True,8946,9795,9795,1.094903,1.0,True,0,False
+"delta_n20000_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",20000,400,1,True,9558,9795,9795,1.024796,1.0,True,0,False
+"delta_n20000_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",20000,400,2,True,9735,9795,9795,1.006163,1.0,True,0,False
+"delta_n20000_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",20000,400,4,True,9790,9795,9795,1.000511,1.0,True,0,False
+"delta_n20000_d8_delta0.02_r0","delta-almost-bipartite delta=0.02",20000,400,8,True,9795,9795,9795,1.0,1.0,True,0,True
+"delta_n20000_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",20000,1000,0,True,8689,9499,9499,1.093221,1.0,True,0,False
+"delta_n20000_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",20000,1000,1,True,9257,9499,9499,1.026142,1.0,True,0,False
+"delta_n20000_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",20000,1000,2,True,9437,9499,9499,1.00657,1.0,True,0,False
+"delta_n20000_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",20000,1000,4,True,9491,9499,9499,1.000843,1.0,True,0,False
+"delta_n20000_d8_delta0.05_r0","delta-almost-bipartite delta=0.05",20000,1000,8,True,9499,9499,9499,1.0,1.0,True,0,True
+"delta_n20000_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",20000,2000,0,True,8207,8996,8996,1.096137,1.0,True,0,False
+"delta_n20000_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",20000,2000,1,True,8777,8996,8996,1.024952,1.0,True,0,False
+"delta_n20000_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",20000,2000,2,True,8939,8996,8996,1.006377,1.0,True,0,False
+"delta_n20000_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",20000,2000,4,True,8992,8996,8996,1.000445,1.0,True,0,False
+"delta_n20000_d8_delta0.1_r0","delta-almost-bipartite delta=0.10",20000,2000,8,True,8996,8996,8996,1.0,1.0,True,0,True
+"delta_n20000_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",20000,4000,0,True,7299,7997,7997,1.09563,1.0,True,0,False
+"delta_n20000_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",20000,4000,1,True,7807,7997,7997,1.024337,1.0,True,0,False
+"delta_n20000_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",20000,4000,2,True,7947,7997,7997,1.006292,1.0,True,0,False
+"delta_n20000_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",20000,4000,4,True,7994,7997,7997,1.000375,1.0,True,0,False
+"delta_n20000_d8_delta0.2_r0","delta-almost-bipartite delta=0.20",20000,4000,8,True,7997,7997,7997,1.0,1.0,True,0,True
+"planted_n20000_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",20000,10400,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",20000,10400,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",20000,10400,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",20000,10400,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.02_din0.5_r0","planted near-half delta=0.02 d_in=0.5",20000,10400,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",20000,10400,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",20000,10400,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",20000,10400,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",20000,10400,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.02_din2.0_r0","planted near-half delta=0.02 d_in=2.0",20000,10400,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",20000,11000,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",20000,11000,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",20000,11000,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",20000,11000,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.05_din0.5_r0","planted near-half delta=0.05 d_in=0.5",20000,11000,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",20000,11000,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",20000,11000,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",20000,11000,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",20000,11000,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.05_din2.0_r0","planted near-half delta=0.05 d_in=2.0",20000,11000,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",20000,12000,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",20000,12000,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",20000,12000,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",20000,12000,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.1_din0.5_r0","planted near-half delta=0.10 d_in=0.5",20000,12000,8,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",20000,12000,0,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",20000,12000,1,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",20000,12000,2,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",20000,12000,4,True,0,0,0,1.0,1.0,True,0,True
+"planted_n20000_delta0.1_din2.0_r0","planted near-half delta=0.10 d_in=2.0",20000,12000,8,True,0,0,0,1.0,1.0,True,0,True

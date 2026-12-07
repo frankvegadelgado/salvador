@@ -1,6 +1,6 @@
 # Salvador: Approximate Vertex Cover Solver
 
-**Current version:** v0.1.7
+**Current version:** v0.1.8
 
 ![In Loving Memory of Salvador Vega (The Grandfather I Never Knew)](docs/salvador.jpg)
 
@@ -80,7 +80,7 @@ Vertex Cover Found `1, 3, 4`: Nodes `1`, `3`, and `4` constitute an optimal solu
 ## Installation
 
 ```bash
-pip install salvador==0.1.7
+pip install salvador==0.1.8
 ```
 
 ## Execution
@@ -230,7 +230,7 @@ python run_all.py --quick
 Install the package and its dependencies, then run a script from the repository root:
 
 ```bash
-pip install salvador==0.1.7
+pip install salvador==0.1.8
 python car/car_strategies.py
 ```
 
@@ -250,7 +250,7 @@ Each experiment writes its own result files, and `car/run_all_log.txt` records t
 
 ## Strategies
 
-Salvador 0.1.7 runs eighteen strategies in linear time, numbered in the order in which they are computed: the base strategies first, the improvers last.  `c0` accepts an optional odd-cycle transversal (modulator): it takes that modulator plus an exact minimum cover of the resulting bipartite remainder.  Without a modulator, it uses the ordinary maximal-matching fallback.
+Salvador 0.1.8 runs eighteen strategies in linear time, numbered in the order in which they are computed: the base strategies first, the improvers last.  `c0` accepts an optional odd-cycle transversal (modulator): it takes that modulator plus an exact minimum cover of the resulting bipartite remainder.  Without a modulator, it uses the ordinary maximal-matching fallback.
 
 | Strategy | What it does |
 | -------- | ------------ |
@@ -263,7 +263,7 @@ Salvador 0.1.7 runs eighteen strategies in linear time, numbered in the order in
 | `c6` | Primal-dual 2-approximation. |
 | `c7` | Planar forest-core reduction to a weighted MIDS gadget (Baker-style PTAS, epsilon = 1). |
 | `c8` | Bipartite planar oriented-incidence reduction (cycle DP). |
-| `c9` | Bipartite layers: matching + bounded Hopcroft–Karp + Koenig on bipartite components; non-bipartite components split into bipartite layers solved in several orders. |
+| `c9` | Bipartite layers: matching + bounded Hopcroft–Karp + Koenig on bipartite components; non-bipartite components split into bipartite layers solved in several orders. The Koenig cover is compared with the truncated Koenig covers of the first alternating levels; the smallest is kept. With a modulator, the first layer is built from a proper colouring of G - X. |
 | `c10` | Edge-dominating-set gadget + treewidth DP on the bipartite components. |
 | `c11` | Weighted subdivision reduction + reducing-peeling. |
 | `c12` | Bounded-treewidth exact DP. |
@@ -288,6 +288,8 @@ Pass the certificate through `find_vertex_cover(graph, modulator=X)` or `final_c
 | `car_c1_components.py` | Measures strategy `c1` (component amplification with the copy indices 0 and 1 before the NetworkX minimum maximal matching): every decoding rule against `c2`, tau (or a certified lower bound) and the rest of the ensemble. |
 | `car_c1_fix.py` | Tests the bound size(c1) <= 2 tau - r' (r' = number of components of the split graph) for every decoding rule and completion of `c1` and for `c1` itself. On graphs with a known optimum it checks the bound exactly; on the others it marks each graph certified, refuted or undecided from a certified lower bound. |
 | `car_c9_layers.py` | Studies strategy `c9`: bipartite components are solved with the NetworkX minimum maximal matching, a few Hopcroft–Karp phases and Koenig's theorem; non-bipartite components are split into bipartite layers (at most log2 m + 1), solved in several orders, a vertex selected in one layer being discarded from the later ones. It checks the bound on the number of layers and compares `c9` with the optimum (or a certified lower bound), `c1`, `c2`, the other candidates and the final cover `c17`. |
+| `car_truncated_konig.py` | Measures the truncated Koenig covers of the bipartite remainder G - X after 0, 1, 2, 4 and 8 Hopcroft–Karp phases: validity, the ratio of the cover to the matching and to the maximum matching, and the bound (p+2)/(p+1) times the matching. |
+| `car_seeded_layers.py` | Builds the first layer of `c9` from a proper colouring of G - X when the modulator X is supplied (`bipartite_layers(..., modulator=X)`), compares it with the majority colouring, and checks that the first layer contains every edge of G - X and the bound |S| <= |X| + nu(G - X) + (t - 1)|X| on exact runs. |
 | `car_regular.py` | Runs regular graphs of increasing degree. |
 | `car_bipartite.py` | Runs bipartite graphs, where the optimum is known exactly. |
 | `car_yes_instances.py` | Runs YES instances of the Khot–Regev reduction from Unique Games. |

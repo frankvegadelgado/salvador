@@ -148,26 +148,57 @@ def bipartite_cover(adj: dict[Any, set[Any]], side: dict[Any, int], phases: int 
     if not exact:
         exact = _has_no_augmenting_path(adj, top, mate)
     best: set[Any] | None = None
+    cut_level = 0
     for s in (0, 1):
         tops = [v for v in nodes if side[v] == s]
         Z = [v for v in tops if v not in mate]
         seen = set(Z)
-        q = deque(Z)
-        while q:
-            x = q.popleft()
-            for y in adj[x]:
-                if y in seen or mate.get(x) == y:
-                    continue
-                seen.add(y)
-                z = mate.get(y)
-                if z is not None and z not in seen:
-                    seen.add(z)
-                    q.append(z)
+        t_layers: list[list[Any]] = [Z]  # T_0 = free tops, T_j = mates of B_j
+        b_layers: list[list[Any]] = []  # B_j = bottoms first reached at alternating depth j
+        frontier = Z
+        while frontier:
+            level_b: list[Any] = []
+            level_t: list[Any] = []
+            for x in frontier:
+                for y in adj[x]:
+                    if y in seen or mate.get(x) == y:
+                        continue
+                    seen.add(y)
+                    level_b.append(y)
+                    z = mate.get(y)
+                    if z is not None and z not in seen:
+                        seen.add(z)
+                        level_t.append(z)
+            if not level_b:
+                break
+            b_layers.append(level_b)
+            t_layers.append(level_t)
+            frontier = level_t
         cover = {v for v in tops if v not in seen} | {v for v in nodes if side[v] != s and v in seen}
         if best is None or len(cover) < len(best):
             best = cover
+            cut_level = 0
+        # Truncated Koenig covers K_j = (tops outside T_0..T_j) | B_1..B_j | T_j, j = 1..phases + 1.
+        # Each is a vertex cover for any matching; |K_j| = |matching| + |B_j| when B_1..B_j are matched.
+        in_t = 0
+        in_b = 0
+        best_j, best_size = 0, None
+        for j in range(1, min(phases + 1, len(b_layers)) + 1):
+            in_t += len(t_layers[j - 1])
+            in_b += len(b_layers[j - 1])
+            size = (len(tops) - in_t - len(t_layers[j])) + in_b + len(t_layers[j])
+            if best_size is None or size < best_size:
+                best_j, best_size = j, size
+        if best_size is not None and best_size < len(best):
+            inside_t = {v for lay in t_layers[: best_j + 1] for v in lay}
+            cover = {v for v in tops if v not in inside_t}
+            for lay in b_layers[:best_j]:
+                cover.update(lay)
+            cover.update(t_layers[best_j])
+            best = cover
+            cut_level = best_j
     if info is not None:
-        info.update({"exact": exact, "matching": sum(1 for v in top if v in mate)})
+        info.update({"exact": exact, "matching": sum(1 for v in top if v in mate), "cut_level": cut_level})
     return best
 
 
@@ -218,9 +249,38 @@ def _majority_colouring(radj: dict[Any, set[Any]], order: list[Any]) -> dict[Any
     return colour
 
 
-def bipartite_layers(adj: dict[Any, set[Any]], comp: Iterable[Any], order: list[Any]) -> list[tuple[dict, dict]]:
+def _seeded_colouring(radj: dict[Any, set[Any]], modulator: set[Any]) -> dict[Any, int]:
+    """2-colouring that is proper on the edges of ``G - modulator`` whenever ``G - modulator`` is
+    bipartite: breadth-first parity inside every component of ``G - modulator``; a vertex of the
+    modulator takes the colour that disagrees with most of its coloured neighbours. O(n + m)."""
+    colour: dict[Any, int] = {}
+    for s in radj:
+        if s in modulator or s in colour:
+            continue
+        colour[s] = 0
+        q = deque([s])
+        while q:
+            x = q.popleft()
+            for y in radj[x]:
+                if y in modulator or y in colour:
+                    continue
+                colour[y] = 1 - colour[x]
+                q.append(y)
+    for v in radj:
+        if v in modulator:
+            c0 = sum(1 for y in radj[v] if colour.get(y) == 0)
+            c1 = sum(1 for y in radj[v] if colour.get(y) == 1)
+            colour[v] = 1 if c0 > c1 else 0
+    return colour
+
+
+def bipartite_layers(adj: dict[Any, set[Any]], comp: Iterable[Any], order: list[Any],
+                     modulator: set[Any] | None = None) -> list[tuple[dict, dict]]:
     """Layers ``(layer_adj, side)`` of the component ``comp``: every edge in exactly one layer, every
-    layer bipartite with the sides ``side``, each layer at least half of the edges left."""
+    layer bipartite with the sides ``side``, each layer at least half of the edges left. With a
+    ``modulator`` X, the first layer is built from a proper 2-colouring of ``G - X`` (see
+    :func:`_seeded_colouring`), so that it contains every edge of ``G - X`` when that graph is
+    bipartite; the later layers use the majority colouring."""
     comp = set(comp)
     radj = {v: {w for w in adj[v] if w in comp} for v in comp}
     order = [v for v in order if v in comp]
@@ -230,7 +290,10 @@ def bipartite_layers(adj: dict[Any, set[Any]], comp: Iterable[Any], order: list[
         if not radj:
             return layers
         order = [v for v in order if v in radj]
-        colour = _majority_colouring(radj, order)
+        if modulator is not None and not layers:
+            colour = _seeded_colouring(radj, modulator)
+        else:
+            colour = _majority_colouring(radj, order)
         layer = {v: {w for w in nb if colour[w] != colour[v]} for v, nb in radj.items()}
         layer = {v: nb for v, nb in layer.items() if nb}
         layers.append((layer, {v: colour[v] for v in layer}))
@@ -272,12 +335,14 @@ def _solve_order(layers: list[tuple[dict, dict]], perm: tuple[int, ...], phases:
 
 
 def bipartite_layers_cover(adj: dict[Any, set[Any]], phases: int = DEFAULT_PHASES,
-                           max_orders: int = DEFAULT_MAX_ORDERS, info: dict | None = None) -> set[Any]:
+                           max_orders: int = DEFAULT_MAX_ORDERS, info: dict | None = None,
+                           modulator: set[Any] | None = None) -> set[Any]:
     """Strategy c9 on the adjacency ``adj`` (no self-loops): a vertex cover (not pruned). ``info``
     receives ``bipartite_components``, ``nonbipartite_components``, ``max_layers``, ``layers``
     (total over the components), ``orders`` (orders tried) and ``exact`` (every bipartite solve of
     the kept orders ended with a maximum matching; on a graph whose components are all bipartite this
-    means the cover is minimum)."""
+    means the cover is minimum). With a ``modulator`` the first layer of every component contains
+    every edge of ``G - modulator`` (when that graph is bipartite)."""
     order = list(adj)
     G = nx.Graph()
     G.add_nodes_from(adj)
@@ -294,7 +359,7 @@ def bipartite_layers_cover(adj: dict[Any, set[Any]], phases: int = DEFAULT_PHASE
         if i is not None:
             comp_orders[i].append(v)
     for comp, comp_order in zip(comps, comp_orders):
-        layers = bipartite_layers(adj, comp, comp_order)
+        layers = bipartite_layers(adj, comp, comp_order, modulator)
         L = len(layers)
         stats["bipartite_components" if L == 1 else "nonbipartite_components"] += 1
         stats["max_layers"] = max(stats["max_layers"], L)

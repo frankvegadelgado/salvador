@@ -41,6 +41,8 @@ SCRIPTS: dict[str, tuple[str, list[str]]] = {
     "almost_bipartite": ("car_almost_bipartite.py", ["--quick", "--max-n", "1000", "--exact-time", "20"]),
     "c9_agreement":  ("car_c9_agreement.py",  ["--quick", "--max-n", "1000"]),
     "c9_core_optimal": ("car_c9_core_optimal.py", ["--quick", "--max-n", "1000"]),
+    "truncated_konig": ("car_truncated_konig.py", ["--quick", "--max-n", "1000"]),
+    "seeded_layers": ("car_seeded_layers.py", ["--quick", "--max-n", "1000"]),
     "yes_instances":  ("car_yes_instances.py",  ["--quick", "--max-n", "1280", "--exact-time", "20"]),
     "mechanism":      ("car_mechanism.py",      ["--quick", "--exact-time", "20"]),
     "triangle_free":  ("car_triangle_free.py",  ["--quick", "--max-n", "2000", "--exact-time", "20",
