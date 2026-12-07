@@ -31,6 +31,15 @@ maximal matching of the missing edges, a vertex cover of them, NetworkX
 ``|X| <= --exact-max-k``) and ``size_S <= planted + bound`` with ``planted = |X| + nu(G - X)``; both
 are evaluated only when every bipartite solve of the natural order ended with a maximum matching.
 
+The other algorithm of the Lean code and the paper, the cover ``D u X`` of Theorem 1 (strategy c0 with the
+supplied modulator, ``salvador.algorithm.almost_bipartite_cover``, linear time), is measured on the same
+instances: ``size_c0`` (and ``c0_exact``: the Hopcroft--Karp phases ended with a maximum matching, so
+``D`` is a minimum cover of ``G - X``), ``holds_additive`` (``|D u X| <= tau + |X|``, ``additive_bound``),
+``holds_ratio`` (``|D u X| <= (1 + |X| / |D|) tau``, ``ratio_bound_cert``; both evaluated only when
+``c0_exact`` and tau is known), and the same four checks of the exact step with ``T`` = the cover of c0
+(``*_c0``). The corollary ``c9_exact_single_layer`` is measured by ``single_layer_optimal`` (``X`` empty,
+``G`` bipartite, one layer, exact solves: the natural-order cover has ``|X| + nu(G - X)`` vertices).
+
 Run from the repository root:
 
     python car/car_c9_core_optimal.py                # sizes 200, 1000, 5000, 20000
@@ -53,7 +62,7 @@ import networkx as nx
 import car_common as cc
 import car_almost_bipartite as cab
 from salvador import bipartite_peel, treewidth_dp
-from salvador.algorithm import DEFAULT_LAYER_PHASES, c9_cover
+from salvador.algorithm import DEFAULT_LAYER_PHASES, almost_bipartite_cover, c9_cover
 
 
 def shuffled(G: nx.Graph, X: list[int], rng) -> tuple[nx.Graph, set[int]]:
@@ -133,11 +142,18 @@ def run_instance(name: str, group: str, G: nx.Graph, X: list[int], rng, args) ->
         W = {x for e in nx.approximation.min_maximal_matching(missing_edges) for x in e}
     bound = max(0, max_layers - 1) * (len(X) + len(W))
 
+    c0_info: dict = {}
+    c0 = almost_bipartite_cover(H, HX, info=c0_info)
+    assert all(u in c0 or v in c0 for u, v in H.edges()), f"{name}: c0 is not a cover"
+    d0 = len(c0 - HX)                       # |D|: the cover of G - X inside c0
+    c0_exact = bool(c0_info.get("exact", False))
     core = core_of(adj)
     S_nat, res_nat = exact_step(adj, nat, core)
     c9 = c9_cover(adj)
     S_c9, res_c9 = exact_step(adj, c9, core)
     assert all(u in c9 or v in c9 for u, v in H.edges()), f"{name}: c9 is not a cover"
+    S_c0, res_c0 = exact_step(adj, c0, core)
+    bip = nx.is_bipartite(G)
 
     row = {
         "group": group, "name": name, "n": n, "m": m, "modulator": len(X), "tau": tau, "planted": planted,
@@ -145,15 +161,20 @@ def run_instance(name: str, group: str, G: nx.Graph, X: list[int], rng, args) ->
         "exact_solves": exact_solves,
         "holds_tau": (res_nat["size_S"] <= tau + bound) if (tau is not None and exact_solves) else None,
         "holds_planted": (res_nat["size_S"] <= planted + bound) if exact_solves else None,
+        "size_c0": len(c0), "c0_exact": c0_exact, "c0_D": d0,
+        "holds_additive": (len(c0) <= tau + len(X)) if (tau is not None and c0_exact) else None,
+        "holds_ratio": (len(c0) * d0 <= (d0 + len(X)) * tau) if (tau is not None and c0_exact and d0 > 0) else None,
+        "bipartite": bip,
+        "single_layer_optimal": (len(nat) == planted) if (not X and bip and max_layers <= 1 and exact_solves) else None,
     }
-    for key, res in (("nat", res_nat), ("c9", res_c9)):
+    for key, res in (("nat", res_nat), ("c9", res_c9), ("c0", res_c0)):
         for k, v in res.items():
             row[f"{k}_{key}"] = v
     print(f"  [c9-core] {group[:36]:36} {name:34} n={n:>6,} |X|={len(X):>5,} core={res_c9['core']:>6,}"
           f" width={res_c9['width']:>2} T={res_c9['size_T']:>6,} S={res_c9['size_S']:>6,}"
-          f" natT={res_nat['size_T']:>6,} natS={res_nat['size_S']:>6,} planted={planted:>6,}"
+          f" natT={res_nat['size_T']:>6,} natS={res_nat['size_S']:>6,} c0={len(c0):>6,} c0S={res_c0['size_S']:>6,} planted={planted:>6,}"
           f" tau={'-' if tau is None else format(tau, ',')}"
-          f" ok={'yes' if all(res[k] for res in (res_nat, res_c9) for k in ('cover', 'agree', 'not_larger', 'no_removable')) else 'NO '}",
+          f" ok={'yes' if all(res[k] for res in (res_nat, res_c9, res_c0) for k in ('cover', 'agree', 'not_larger', 'no_removable')) else 'NO '}",
           flush=True)
     return row
 
@@ -179,7 +200,7 @@ def summarise(rows: list[dict]) -> dict:
         known = [r for r in grows if r["tau"] is not None]
         out[g] = {
             "instances": len(grows),
-            "checks_ok": sum(all(r[f"{k}_{key}"] for key in ("nat", "c9")
+            "checks_ok": sum(all(r[f"{k}_{key}"] for key in ("nat", "c9", "c0")
                                  for k in ("cover", "agree", "not_larger", "no_removable")) for r in grows),
             "core_empty": sum(r["exact_c9"] for r in grows),
             "max_core": max(r["core_c9"] for r in grows),
@@ -193,6 +214,17 @@ def summarise(rows: list[dict]) -> dict:
             "max_ratio_tau_c9": max((r["size_S_c9"] / r["tau"] for r in known if r["tau"]), default=1.0),
             "below_planted_c9": sum(r["size_S_c9"] < r["planted"] for r in grows),
             "max_ratio_planted_c9": max(r["size_S_c9"] / r["planted"] for r in grows if r["planted"]),
+            "c0_exact": sum(r["c0_exact"] for r in grows),
+            "c0_opt": sum(r["size_c0"] == r["tau"] for r in known),
+            "max_ratio_tau_c0": max((r["size_c0"] / r["tau"] for r in known if r["tau"]), default=1.0),
+            "improved_c0": sum(r["size_S_c0"] < r["size_T_c0"] for r in grows),
+            "saved_c0": sum(r["size_T_c0"] - r["size_S_c0"] for r in grows),
+            "holds_additive": sum(bool(r["holds_additive"]) for r in grows if r["holds_additive"] is not None),
+            "eval_additive": sum(r["holds_additive"] is not None for r in grows),
+            "holds_ratio": sum(bool(r["holds_ratio"]) for r in grows if r["holds_ratio"] is not None),
+            "eval_ratio": sum(r["holds_ratio"] is not None for r in grows),
+            "single_layer_optimal": sum(bool(r["single_layer_optimal"]) for r in grows if r["single_layer_optimal"] is not None),
+            "eval_single_layer": sum(r["single_layer_optimal"] is not None for r in grows),
             "exact_solves": sum(r["exact_solves"] for r in grows),
             "holds_planted": sum(bool(r["holds_planted"]) for r in grows if r["exact_solves"]),
             "holds_tau": sum(bool(r["holds_tau"]) for r in known if r["exact_solves"]),
@@ -213,7 +245,19 @@ def print_table(summary: dict) -> None:
               f" {s['improved_c9']:>5} {s['saved_c9']:>6} {s['tau_known']:>5} {s['optimal_c9']:>5} {s['max_ratio_tau_c9']:10.4f}"
               f" {s['below_planted_c9']:>7} {s['max_ratio_planted_c9']:9.4f} {s['exact_solves']:>6} {s['holds_planted']:>9}"
               f" {s['tau_known_exact']:>5} {s['holds_tau']:>10}")
-    print("ok = instances where S is a cover, agrees with T on the core, is not larger than T and has no removable vertex outside the core")
+    print("\nCover D u X of Theorem 1 (c0 with the supplied modulator, linear time) and the exact step applied to it")
+    h2 = (f"{'family':46} {'inst':>5} {'exact':>6} {'tau?':>5} {'opt':>5} {'max c0/tau':>11} {'impr':>5} {'saved':>6}"
+          f" {'add':>9} {'ratio':>9} {'single':>7}")
+    print(h2)
+    print("-" * len(h2))
+    for g, s in summary.items():
+        print(f"{g[:46]:46} {s['instances']:>5} {s['c0_exact']:>6} {s['tau_known']:>5} {s['c0_opt']:>5} {s['max_ratio_tau_c0']:11.4f}"
+              f" {s['improved_c0']:>5} {s['saved_c0']:>6} {s['holds_additive']:>4}/{s['eval_additive']:<4} {s['holds_ratio']:>4}/{s['eval_ratio']:<4}"
+              f" {s['single_layer_optimal']:>3}/{s['eval_single_layer']:<3}")
+    print("exact = instances where the Hopcroft-Karp phases of c0 ended with a maximum matching (D minimum); opt, max c0/tau = among the instances")
+    print("with tau known; impr/saved = the exact step on the cover of c0; add = |D u X| <= tau + |X|, ratio = |D u X| <= (1 + |X|/|D|) tau")
+    print("(both among the exact instances with tau known); single = X empty, G bipartite, one layer: the natural order has |X| + nu(G - X) vertices")
+    print("\nok = instances where S is a cover, agrees with T on the core, is not larger than T and has no removable vertex outside the core")
     print("(for both references); empty = instances with an empty core (S minimum); impr/saved = instances where S is smaller than the")
     print("cover of c9 and the vertices saved; opt, max S/tau = among the instances with tau known; <plant = |S| < |X| + nu(G - X);")
     print("exact = instances whose bipartite solves of the natural order all ended with a maximum matching; hold(pl), hold(tau) = among")

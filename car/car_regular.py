@@ -1,4 +1,4 @@
-"""car/ regular graphs with progressively higher degree (Salvador 0.1.6, default call).
+"""car/ regular graphs with progressively higher degree (Salvador 0.1.7, default call).
 
 For every degree d of a progressive sequence (default 3, 4, 5, 6, 8, 10, 12,
 16, 20, 24, 32, 48, 64) and every size n, Salvador's ensemble is run on
@@ -55,7 +55,7 @@ SEED = cc.SEED
 DEFAULT_DEGREES = (3, 4, 5, 6, 8, 10, 12, 16, 20, 24, 32, 48, 64)
 DEFAULT_SIZES = (200, 1000, 5000)
 FAMILIES = ("general", "bipartite")
-PRE_FINAL = [k for k in CANDIDATE_NAMES if k != FINAL_NAME]  # c1..c16
+PRE_FINAL = [k for k in CANDIDATE_NAMES if k != FINAL_NAME]  # c0..c16
 
 
 # ----------------------------------------------------------------------------

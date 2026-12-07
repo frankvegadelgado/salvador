@@ -115,7 +115,7 @@ import car_yes_instances as kr
 from salvador.algorithm import CANDIDATE_NAMES, FINAL_NAME, final_candidates
 
 SEED = 20261013
-NAMES = list(CANDIDATE_NAMES)  # c1..c17
+NAMES = list(CANDIDATE_NAMES)  # c0..c17
 FINAL = FINAL_NAME
 EPS_LEVELS = (0.5, 0.25, 0.1, 0.05, 0.01)
 BARRIER = 1.999999999  # the 2 - 1e-9 threshold of the a priori bound 2 - r / tau

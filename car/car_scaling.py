@@ -1,6 +1,6 @@
 """car/ scaling study: does the running time of Salvador grow linearly in n + m?
 
-Every strategy c1..c17 runs in worst-case linear time
+Every strategy c0..c17 runs in worst-case linear time
 with the default budgets (Theorem "runtime"). This script measures it. For
 every graph family it builds graphs of doubling size, n = n0, 2 n0, 4 n0, ...,
 times the default call of Salvador (final_candidates, the call behind

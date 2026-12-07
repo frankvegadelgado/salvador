@@ -21,7 +21,7 @@ The cover evaluated is ``c17``, the final cover of
 ``salvador.algorithm.final_candidates`` (the same cover
 ``find_vertex_cover`` returns).
 
-Per instance the report gives every strategy size c1..c17, tau(G), the c17
+Per instance the report gives every strategy size c0..c17, tau(G), the c17
 ratio and excess |c17| - tau(G), which strategies already reach tau(G),
 c10's decoded cover before the comparison with its reference (``c10_raw``),
 whether c9 (maximum matching reached), c10 (minimum EDS) and c12 (minimum
@@ -71,7 +71,7 @@ import car_common as cc
 from salvador.algorithm import CANDIDATE_NAMES, DEFAULT_EDS_BUDGET, DEFAULT_EDS_MAX_WIDTH, FINAL_NAME, final_candidates
 
 SEED = 20261009
-NAMES = list(CANDIDATE_NAMES)  # c1..c17
+NAMES = list(CANDIDATE_NAMES)  # c0..c17
 
 
 # ----------------------------------------------------------------------------

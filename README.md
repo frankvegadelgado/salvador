@@ -1,6 +1,6 @@
 # Salvador: Approximate Vertex Cover Solver
 
-**Current version:** v0.1.6
+**Current version:** v0.1.7
 
 ![In Loving Memory of Salvador Vega (The Grandfather I Never Knew)](docs/salvador.jpg)
 
@@ -80,7 +80,7 @@ Vertex Cover Found `1, 3, 4`: Nodes `1`, `3`, and `4` constitute an optimal solu
 ## Installation
 
 ```bash
-pip install salvador==0.1.6
+pip install salvador==0.1.7
 ```
 
 ## Execution
@@ -230,7 +230,7 @@ python run_all.py --quick
 Install the package and its dependencies, then run a script from the repository root:
 
 ```bash
-pip install salvador==0.1.6
+pip install salvador==0.1.7
 python car/car_strategies.py
 ```
 
@@ -250,10 +250,11 @@ Each experiment writes its own result files, and `car/run_all_log.txt` records t
 
 ## Strategies
 
-Salvador 0.1.6 runs seventeen strategies in linear time, numbered in the order in which they are computed: the base strategies first, the improvers last.
+Salvador 0.1.7 runs eighteen strategies in linear time, numbered in the order in which they are computed: the base strategies first, the improvers last.  `c0` accepts an optional odd-cycle transversal (modulator): it takes that modulator plus an exact minimum cover of the resulting bipartite remainder.  Without a modulator, it uses the ordinary maximal-matching fallback.
 
 | Strategy | What it does |
 | -------- | ------------ |
+| `c0` | Certified almost-bipartite cover: supplied odd-cycle transversal plus an exact bipartite-remainder cover; maximal-matching fallback when none is supplied. |
 | `c1` | Component amplification: copies (u, 0) and (u, 1) only; edges of the NetworkX minimum maximal matching with both endpoints at index 0 are split off until the split graph has as many components as possible without exceeding the matching size; the NetworkX minimum maximal matching of the split graph is decoded by copy index and degree. |
 | `c2` | Maximal matching (NetworkX minimum maximal matching). |
 | `c3` | Maximum-degree greedy (bucket queue). |
@@ -267,10 +268,12 @@ Salvador 0.1.6 runs seventeen strategies in linear time, numbered in the order i
 | `c11` | Weighted subdivision reduction + reducing-peeling. |
 | `c12` | Bounded-treewidth exact DP. |
 | `c13` | Union of `c2`...`c8`, re-pruned. |
-| `c14` | (1,2)-swap local search from the best of `c1`...`c13`. |
-| `c15` | Reduce-and-search from the best of `c1`...`c14`. |
-| `c16` | Consensus forcing over `c1`...`c15`. |
+| `c14` | (1,2)-swap local search from the best of `c0`...`c13`. |
+| `c15` | Reduce-and-search from the best of `c0`...`c14`. |
+| `c16` | Consensus forcing over `c0`...`c15`. |
 | `c17` | Swap-maximize refinement of every candidate; the smallest refined cover is returned. |
+
+Pass the certificate through `find_vertex_cover(graph, modulator=X)` or `final_candidates(graph, modulator=X)`.  When `G - X` is bipartite, `c17` is no larger than c0's certified cover.
 
 ## What each script does
 

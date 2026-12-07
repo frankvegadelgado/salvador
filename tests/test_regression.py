@@ -1,17 +1,17 @@
-"""Regression smoke tests for Salvador v0.1.6."""
+"""Regression smoke tests for Salvador v0.1.7."""
 
 from __future__ import annotations
 
 import networkx as nx
 
 from salvador import __version__
-from salvador.algorithm import find_vertex_cover
+from salvador.algorithm import almost_bipartite_cover, final_candidates, find_vertex_cover
 from salvador.parser import read
 from salvador.utils import is_vertex_cover
 
 
-def test_version_is_016() -> None:
-    assert __version__ == "0.1.6"
+def test_version_is_017() -> None:
+    assert __version__ == "0.1.7"
 
 
 def test_small_benchmark_cover_is_valid() -> None:
@@ -103,7 +103,7 @@ def test_bipartite_planar_reduction_is_exact_and_valid() -> None:
 
 
 def test_local_search_candidate_never_worse_and_valid() -> None:
-    """c14 is a valid cover no larger than the best of c1..c13."""
+    """c14 is a valid cover no larger than the best of c0..c13."""
     from salvador.algorithm import ensemble_candidates
 
     for seed in range(20):
@@ -111,8 +111,8 @@ def test_local_search_candidate_never_worse_and_valid() -> None:
         cands = ensemble_candidates(graph)
         for cover in cands.values():
             assert is_vertex_cover(graph, cover)
-        assert list(cands) == [f"c{i}" for i in range(1, 17)]
-        assert len(cands["c14"]) <= min(len(cands[f"c{i}"]) for i in range(1, 14))
+        assert list(cands) == [f"c{i}" for i in range(17)]
+        assert len(cands["c14"]) <= min(len(cands[f"c{i}"]) for i in range(14))
 
 
 
@@ -155,7 +155,7 @@ def test_subdivision_c11_valid_and_exact_when_unpeeled() -> None:
                 if vi["exact"] and n <= 14:
                     assert len(c) == len(find_vertex_cover_brute_force(graph))
         cands = ensemble_candidates(graph)
-        assert set(cands) == {f"c{i}" for i in range(1, 17)}
+        assert set(cands) == {f"c{i}" for i in range(17)}
         assert is_vertex_cover(graph, cands["c11"])
 
 
@@ -174,7 +174,7 @@ def test_reduce_search_c15_never_worse_and_valid() -> None:
         assert cover == rs.reduce_search_cover(adj, start, rounds=2, budget=20)
         cands = ensemble_candidates(graph)
         assert is_vertex_cover(graph, cands["c15"])
-        assert len(cands["c15"]) <= min(len(cands[f"c{i}"]) for i in range(1, 15))
+        assert len(cands["c15"]) <= min(len(cands[f"c{i}"]) for i in range(15))
 
 
 def test_a_priori_bound_two_tau_minus_components() -> None:
@@ -232,7 +232,24 @@ def test_consensus_c16_valid_and_never_breaks_the_ensemble() -> None:
         cands = ensemble_candidates(graph, info=info)
         assert is_vertex_cover(graph, cands["c16"])
         assert cands["c16"] == ensemble_candidates(graph)["c16"]
-        assert len(final_candidates(graph)["c17"]) <= min(len(cands[f"c{i}"]) for i in range(1, 17))
+        assert len(final_candidates(graph)["c17"]) <= min(len(cands[f"c{i}"]) for i in range(17))
+
+
+def test_c0_certified_almost_bipartite_candidate() -> None:
+    """A supplied odd-cycle transversal gives c0's exact bipartite-remainder cover.
+
+    c17 is selected after non-increasing refinement, hence cannot be larger
+    than the certificate.  C5 with one removed vertex leaves a path P4.
+    """
+    graph = nx.cycle_graph(5)
+    certificate = almost_bipartite_cover(graph, {0})
+    cands, refined = final_candidates(graph, modulator={0}, return_refined=True)
+    assert is_vertex_cover(graph, certificate)
+    assert cands["c0"] == certificate
+    assert len(certificate) == 3
+    assert is_vertex_cover(graph, refined["c0"])
+    assert len(refined["c0"]) <= len(certificate)
+    assert len(cands["c17"]) <= len(refined["c0"])
 
 
 def test_component_split_c1_valid_and_linear_split() -> None:

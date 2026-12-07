@@ -2,7 +2,7 @@
 
 Idea
 ----
-The strategies c1..c15 are different heuristics, and a vertex that all of
+The strategies c0..c15 are different heuristics, and a vertex that all of
 them (or most of them) put into their covers is likely to belong to a minimum
 cover. Candidate c16 *forces* such vertices into the cover -- equivalently, it
 puts a self-loop on each of them, which no cover can leave uncovered -- deletes

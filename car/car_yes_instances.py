@@ -1,4 +1,4 @@
-"""car/ YES-type instances of the Khot-Regev reduction (Salvador 0.1.6).
+"""car/ YES-type instances of the Khot-Regev reduction (Salvador 0.1.7).
 
 Khot and Regev reduce Unique Games to Vertex Cover. A Unique Games instance
 is a graph H with a label set [k] and, on every edge (v, w), a permutation
@@ -49,7 +49,7 @@ Families vary the label size k, the bias p, the noise eta, the degree d and
 the number of samples per block s. Every vertex label is shuffled, so the
 block structure is not visible from the labels.
 
-Per instance the report gives n, m, every strategy size c1..c17, the planted
+Per instance the report gives n, m, every strategy size c0..c17, the planted
 cover n - |I'|, tau when exact, the final cover c17 (what
 ``find_vertex_cover`` returns), its ratio to the planted cover (a lower
 bound on the true ratio) and to tau when known, and whether c17 found the
@@ -86,7 +86,7 @@ import car_common as cc
 from salvador.algorithm import CANDIDATE_NAMES, DEFAULT_EDS_BUDGET, DEFAULT_EDS_MAX_WIDTH, FINAL_NAME, final_candidates
 
 SEED = 20261009
-NAMES = list(CANDIDATE_NAMES)  # c1..c17
+NAMES = list(CANDIDATE_NAMES)  # c0..c17
 
 
 # ----------------------------------------------------------------------------
@@ -326,7 +326,7 @@ def summarise(rows: list[dict]) -> dict:
 
 def print_table(summary: dict) -> None:
     header = (f"{'family':42} {'inst':>5} {'<=plant':>7} {'max/plant':>9} {'mean/plant':>10}"
-              f" {'tau':>4} {'opt':>4} {'max/tau':>8}  attains |c17| (c1..c17)")
+              f" {'tau':>4} {'opt':>4} {'max/tau':>8}  attains |c17| (c0..c17)")
     print("\nKhot-Regev YES instances: final cover c17 against the planted cover and tau")
     print(header)
     print("-" * len(header))

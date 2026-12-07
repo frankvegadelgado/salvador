@@ -11,7 +11,8 @@ transversal) leaves a bipartite graph. Two scales matter:
 
 car_bipartite.py shows that Salvador is exact when delta = 0; this script sweeps
 k and delta upward from 0 and reports where, and by how much, the final cover c17
-leaves the optimum. Salvador is never given X.
+leaves the optimum.  By default the label-remapped X is supplied to c0; use
+``--without-modulator`` to reproduce the ensemble without this certificate.
 
 Families (every graph has a known modulator X with G - X bipartite; labels are
 shuffled before Salvador sees the graph):
@@ -33,8 +34,11 @@ shuffled before Salvador sees the graph):
                             make the graph non-bipartite, the shape of the YES
                             instances of the Khot-Regev reduction.
 
-Reference values (never given to Salvador)
+Reference values
 ------------------------------------------
+The planted modulator is passed only to c0 (after the same label permutation
+applied to the graph).  The exact optimum and all other reference values below
+are never given to the solver.
 * ``tau`` exact, when |X| <= ``--exact-max-k`` (default 8): for every independent
   set S of G[X] left out of the cover, the neighbours of S are forced into it and
   the rest is bipartite, so tau = min over S of (|X| - |S|) + |N(S)| + nu(G - X - N(S)),
@@ -81,8 +85,8 @@ import car_common as cc
 from salvador.algorithm import CANDIDATE_NAMES, DEFAULT_EDS_BUDGET, DEFAULT_EDS_MAX_WIDTH, FINAL_NAME, final_candidates
 
 SEED = 20261207
-NAMES = list(CANDIDATE_NAMES)  # c1..c17
-BASE_NAMES = NAMES[:13]        # c1..c13: the base strategies, before the improvers c14..c17
+NAMES = list(CANDIDATE_NAMES)  # c0..c17
+BASE_NAMES = NAMES[:14]        # c0..c13: the base strategies, before the improvers c14..c17
 
 
 # ----------------------------------------------------------------------------
@@ -267,11 +271,12 @@ def milp_reference(G: nx.Graph, time_limit: float):
 # ----------------------------------------------------------------------------
 # Evaluation
 # ----------------------------------------------------------------------------
-def shuffle_labels(G: nx.Graph, rng: random.Random) -> nx.Graph:
+def shuffle_labels(G: nx.Graph, rng: random.Random) -> tuple[nx.Graph, dict]:
     nodes = list(G.nodes())
     perm = list(range(len(nodes)))
     rng.shuffle(perm)
-    return nx.relabel_nodes(G, {v: perm[i] for i, v in enumerate(nodes)})
+    mapping = {v: perm[i] for i, v in enumerate(nodes)}
+    return nx.relabel_nodes(G, mapping), mapping
 
 
 def run_instance(name: str, group: str, G: nx.Graph, X: list[int], rng: random.Random, args) -> dict:
@@ -303,11 +308,14 @@ def run_instance(name: str, group: str, G: nx.Graph, X: list[int], rng: random.R
         lb = ub = tau
     assert lb <= ub, f"{name}: lower bound {lb} above upper bound {ub}"
 
-    H = shuffle_labels(G, rng)
+    H, mapping = shuffle_labels(G, rng)
+    H_X = {mapping[x] for x in X}
+    supplied_modulator = None if args.without_modulator else H_X
     info: dict = {}
     t0 = time.perf_counter()
-    cands = final_candidates(H, epsilon=cc.DEFAULT_EPSILON, info=info,
-                             eds_max_width=args.eds_max_width, eds_budget=args.eds_budget)
+    cands, refined = final_candidates(H, epsilon=cc.DEFAULT_EPSILON, info=info,
+                                      eds_max_width=args.eds_max_width, eds_budget=args.eds_budget,
+                                      modulator=supplied_modulator, return_refined=True)
     elapsed = time.perf_counter() - t0
     sizes = {k: len(cands[k]) for k in NAMES}
     for k in NAMES:
@@ -317,11 +325,16 @@ def run_instance(name: str, group: str, G: nx.Graph, X: list[int], rng: random.R
         if len(C) < lb:
             raise AssertionError(f"{name}: strategy {k} is below a certified lower bound -- impossible")
     final = sizes[FINAL_NAME]
+    c0_refined = len(refined["c0"])
+    if supplied_modulator is not None:
+        assert nx.is_bipartite(H.subgraph(set(H) - H_X)), f"{name}: shuffled X is not a modulator"
+        assert final <= c0_refined <= sizes["c0"], f"{name}: c17 lost the c0 certificate"
     best = min(sizes.values())
     base_best = min(sizes[k] for k in BASE_NAMES)
     row = {
         "group": group, "name": name, "n": n, "m": m, "modulator": len(X), "delta": len(X) / n,
-        "bipartite": bipartite, "sizes": sizes, "final": final,
+        "bipartite": bipartite, "used_modulator": supplied_modulator is not None,
+        "sizes": sizes, "c0_refined": c0_refined, "final": final,
         "tau": tau, "tau_how": how, "planted": ub, "lower": lb,
         "ratio_tau": (final / tau if tau else 1.0) if tau is not None else None,
         "excess_tau": (final - tau) if tau is not None else None,
@@ -339,7 +352,7 @@ def run_instance(name: str, group: str, G: nx.Graph, X: list[int], rng: random.R
     }
     ref_txt = f"tau={tau:>6,} ({how})" if tau is not None else f"tau in [{lb:,}, {ub:,}]"
     print(f"  [almost-bip] {group[:36]:36} {name:34} n={n:>6,} |X|={len(X):>5,} {'bip' if bipartite else 'non'}"
-          f" c17={final:>6,} {ref_txt:34} ratio_planted={row['ratio_planted']:.5f}"
+          f" c0={sizes['c0']:>6,} c17={final:>6,} {ref_txt:34} ratio_planted={row['ratio_planted']:.5f}"
           f" ratio_upper={row['ratio_upper']:.5f} gain={row['improver_gain']:<4} {elapsed:6.2f}s", flush=True)
     return row
 
@@ -403,7 +416,7 @@ def print_table(summary: dict) -> None:
               f" {s['mean_base_ratio_planted']:12.6f} {s['mean_improver_gain']:6.1f}  {by}")
     print("r/tau = c17 / exact optimum (only where tau is known); r/plant = c17 / planted cover (a lower bound on the true ratio);")
     print("r/lower = c17 / certified lower bound (an upper bound on the true ratio); beat = instances where c17 is smaller than the planted cover;")
-    print("base r/plant = mean (best of c1..c13) / planted; gain = mean of (best of c1..c13) - c17, the part removed by c14..c17")
+    print("base r/plant = mean (best of c0..c13) / planted; gain = mean of (best of c0..c13) - c17, the part removed by c14..c17")
     print("\nLegend: " + "; ".join(f"{k} = {v}" for k, v in CANDIDATE_NAMES.items()))
 
 
@@ -420,6 +433,8 @@ def main() -> None:
                     help=f"c10: largest elimination bag minus one (default {DEFAULT_EDS_MAX_WIDTH})")
     ap.add_argument("--eds-budget", type=float, default=DEFAULT_EDS_BUDGET,
                     help=f"c10: DP table budget in units of (n + m) (default {DEFAULT_EDS_BUDGET})")
+    ap.add_argument("--without-modulator", action="store_true",
+                    help="do not pass the planted odd-cycle transversal to c0")
     cc.add_timeout_argument(ap)
     args = ap.parse_args()
 
@@ -439,13 +454,13 @@ def main() -> None:
 
     out = cc.OUT_DIR
     with (out / "car_almost_bipartite.csv").open("w", encoding="utf-8") as fh:
-        fh.write("group,name,n,m,modulator,delta,bipartite," + ",".join(NAMES)
-                 + ",final,tau,tau_how,planted,lower,ratio_tau,excess_tau,optimal,ratio_planted,ratio_upper,beats_planted,"
+        fh.write("group,name,n,m,modulator,delta,bipartite,used_modulator," + ",".join(NAMES)
+                 + ",c0_refined,final,tau,tau_how,planted,lower,ratio_tau,excess_tau,optimal,ratio_planted,ratio_upper,beats_planted,"
                    "base_best,improver_gain,attains,c9_exact,c10_exact,c12_exact,elapsed_seconds\n")
         for r in rows:
-            fh.write(f"\"{r['group']}\",{r['name']},{r['n']},{r['m']},{r['modulator']},{r['delta']:.5f},{r['bipartite']},"
+            fh.write(f"\"{r['group']}\",{r['name']},{r['n']},{r['m']},{r['modulator']},{r['delta']:.5f},{r['bipartite']},{r['used_modulator']},"
                      + ",".join(str(r["sizes"][k]) for k in NAMES)
-                     + f",{r['final']},{'' if r['tau'] is None else r['tau']},{r['tau_how']},{r['planted']},{r['lower']},"
+                     + f",{r['c0_refined']},{r['final']},{'' if r['tau'] is None else r['tau']},{r['tau_how']},{r['planted']},{r['lower']},"
                      + f"{fmt(r['ratio_tau'])},{'' if r['excess_tau'] is None else r['excess_tau']},"
                      + f"{'' if r['optimal'] is None else r['optimal']},{r['ratio_planted']:.6f},{r['ratio_upper']:.6f},"
                      + f"{r['beats_planted']},{r['base_best']},{r['improver_gain']},{'+'.join(r['attains'])},"

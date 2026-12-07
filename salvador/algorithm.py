@@ -1,11 +1,15 @@
-"""Public vertex-cover solvers exposed by Salvador (version 0.1.6).
+"""Public vertex-cover solvers exposed by Salvador (version 0.1.7).
 
-:func:`find_vertex_cover` runs an ensemble of seventeen strategies, numbered in
+:func:`find_vertex_cover` runs an ensemble of eighteen strategies, numbered in
 the order in which they are computed. The base strategies come first, the
 improvers (combination, local search, swaps, consensus, refinement) last:
 
 Base strategies
 
+* c0  -- certified almost-bipartite cover: when the caller supplies an
+  odd-cycle transversal ``X``, return ``X`` plus a cover of the bipartite
+  remainder computed in linear time (minimum when the Hopcroft--Karp phases
+  reach a maximum matching); otherwise use the maximal-matching fallback.
 * c1  -- component amplification (:mod:`salvador.component_split`): copies
   ``(u, 0)`` and ``(u, 1)`` only; edges of the NetworkX minimum maximal matching
   ``M`` with both endpoints at index 0 are split off as isolated edges until the
@@ -27,7 +31,7 @@ Base strategies
   components split into bipartite edge layers (copy indices 0, 1, ...), solved
   in several orders, a vertex selected in one layer discarded from the later ones.
 * c10 -- labelled, weighted edge-dominating-set gadget + treewidth DP on the
-  bipartite components (:mod:`salvador.eds_treewidth`); reference: best of c1..c9.
+  bipartite components (:mod:`salvador.eds_treewidth`); reference: best of c0..c9.
 * c11 -- weighted subdivision reduction + reducing-peeling
   (:mod:`salvador.subdivision_reduction`); guided variant along the best of c1..c10.
 * c12 -- bounded-treewidth exact DP (:mod:`salvador.treewidth_dp`); core fixed
@@ -37,11 +41,11 @@ Improvers
 
 * c13 -- union of c2..c8, re-pruned (Hvala's pruning, :func:`prune_redundant_vertices`).
 * c14 -- budgeted (1,2)-swap iterated local search (:mod:`salvador.local_search`)
-  from the best of c1..c13.
-* c15 -- reduce-and-search (:mod:`salvador.reduce_search`) from the best of c1..c14.
-* c16 -- consensus forcing (:mod:`salvador.consensus_force`), votes of c1..c15.
+  from the best of c0..c13.
+* c15 -- reduce-and-search (:mod:`salvador.reduce_search`) from the best of c0..c14.
+* c16 -- consensus forcing (:mod:`salvador.consensus_force`), votes of c0..c15.
 * c17 -- budgeted swap-maximize refinement (:func:`refine_cover`) of every
-  candidate c1..c16; the smallest refined cover is returned.
+  candidate c0..c16; the smallest refined cover is returned.
 
 Every strategy runs in linear time ``O(n + m)`` for the default parameters (c1 in
 ``O((n + m) alpha(n))`` with a union-find structure; c9, c10, c12, c14, c15 and
@@ -481,6 +485,7 @@ def prune_redundant_vertices(adj, C):
 
 #: Human-readable names of the strategies, in evaluation order.
 CANDIDATE_NAMES: dict[str, str] = {
+    "c0": "certified almost-bipartite cover (supplied modulator; maximal-matching fallback)",
     "c1": "component amplification (indices 0/1) + NetworkX min maximal matching",
     "c2": "maximal matching",
     "c3": "max-degree greedy",
@@ -494,14 +499,14 @@ CANDIDATE_NAMES: dict[str, str] = {
     "c11": "weighted subdivision reduction (bipartite) + reducing-peeling",
     "c12": "bounded-treewidth exact DP",
     "c13": "union re-prune of c2..c8",
-    "c14": "(1,2)-swap local search from the best of c1..c13",
-    "c15": "reduce-and-search: (1,2)-swap ILS + exact reductions/folds, from best of c1..c14",
-    "c16": "consensus forcing: vertices in all/most of c1..c15 forced, rest re-solved",
-    "c17": "swap-maximize refinement of c1..c16",
+    "c14": "(1,2)-swap local search from the best of c0..c13",
+    "c15": "reduce-and-search: (1,2)-swap ILS + exact reductions/folds, from best of c0..c14",
+    "c16": "consensus forcing: vertices in all/most of c0..c15 forced, rest re-solved",
+    "c17": "swap-maximize refinement of c0..c16",
 }
 
-#: Base strategies c1..c12 (c10, c11 and c12 complete or guide with the best earlier cover).
-BASE_NAMES: tuple[str, ...] = tuple(f"c{i}" for i in range(1, 13))
+#: Base strategies c0..c12 (c10, c11 and c12 complete or guide with the best earlier cover).
+BASE_NAMES: tuple[str, ...] = tuple(f"c{i}" for i in range(13))
 
 #: The improvers, computed after the base strategies.
 IMPROVER_NAMES: tuple[str, ...] = ("c13", "c14", "c15", "c16", "c17")
@@ -510,7 +515,7 @@ IMPROVER_NAMES: tuple[str, ...] = ("c13", "c14", "c15", "c16", "c17")
 C13_INPUT_NAMES: tuple[str, ...] = ("c2", "c3", "c4", "c5", "c6", "c7", "c8")
 
 #: The candidates whose best cover is c10's reference (core and non-bipartite parts).
-C10_INPUT_NAMES: tuple[str, ...] = tuple(f"c{i}" for i in range(1, 10))
+C10_INPUT_NAMES: tuple[str, ...] = tuple(f"c{i}" for i in range(10))
 
 #: The strategy whose refined candidates give the final cover.
 FINAL_NAME: str = "c17"
@@ -591,6 +596,54 @@ def c9_cover(adj: dict[Any, set[Any]], phases: int = DEFAULT_LAYER_PHASES, max_o
     return prune_redundant_vertices(adj, bipartite_peel.bipartite_layers_cover(adj, phases, max_orders, info))
 
 
+def almost_bipartite_cover(graph: nx.Graph, modulator, phases: int = DEFAULT_LAYER_PHASES,
+                           info: dict | None = None) -> set[Any]:
+    """Return ``X`` plus a cover of the bipartite remainder ``G - X``, in ``O(phases * (n + m))`` time.
+
+    ``modulator`` is an odd-cycle transversal supplied by the caller.  A depth-first 2-colouring of
+    ``G - X`` (``O(n + m)``) validates it and gives the sides; the remainder is then solved by
+    :func:`salvador.bipartite_peel.bipartite_cover`: the NetworkX minimum maximal matching, at most
+    ``phases`` Hopcroft--Karp phases (each ``O(n + m)``) and Koenig's construction.  The result is
+    always a vertex cover of ``G``; the part on ``G - X`` is a minimum cover of ``G - X`` when the last
+    phase finds no augmenting path (``info["exact"]``), and then the cover has at most
+    ``tau(G) + |X|`` vertices.  This is the certified candidate used by c0 when the caller provides an
+    odd-cycle transversal.
+    """
+    G = _clean(graph)
+    X = set(modulator) & set(G)
+    adj = {v: {u for u in G[v] if u not in X} for v in G if v not in X}
+    side: dict[Any, int] = {}
+    for root in adj:
+        if root in side:
+            continue
+        side[root] = 0
+        stack = [root]
+        while stack:
+            v = stack.pop()
+            for u in adj[v]:
+                if u not in side:
+                    side[u] = 1 - side[v]
+                    stack.append(u)
+                elif side[u] == side[v]:
+                    raise ValueError("modulator does not leave a bipartite remainder")
+    return X | bipartite_peel.bipartite_cover(adj, side, phases, info)
+
+
+def c0_cover(graph: nx.Graph, modulator=None) -> set[Any]:
+    """Return the ``c0`` almost-bipartite candidate.
+
+    When an odd-cycle transversal is supplied, this is the certified cover
+    from :func:`almost_bipartite_cover`.  Without one, c0 deliberately falls
+    back to the standard pruned maximal-matching cover so that the numbered
+    ensemble remains a total API on arbitrary graphs.
+    """
+    G = _clean(graph)
+    if modulator is not None:
+        return almost_bipartite_cover(G, modulator)
+    adj = {v: set(G[v]) for v in G}
+    return prune_redundant_vertices(adj, maximal_matching_vertex_cover(G))
+
+
 def _best(cands: dict[str, set[Any]], names) -> set[Any]:
     return min((cands[k] for k in names), key=len)
 
@@ -610,15 +663,16 @@ def ensemble_candidates(
     c1_rule: str | None = None,
     layer_phases: int = DEFAULT_LAYER_PHASES,
     layer_orders: int = DEFAULT_LAYER_ORDERS,
+    modulator=None,
 ) -> dict[str, set[Any]]:
-    """Return every candidate ``c1``...``c16`` by name, each a valid vertex cover of ``graph``.
+    """Return every candidate ``c0``...``c16`` by name, each a valid vertex cover of ``graph``.
 
     The strategies are computed in their numbering order (see the module
-    docstring): the base strategies c1..c12, then the improvers c13 (union
-    re-prune of c2..c8), c14 ((1,2)-swap local search from the best of c1..c13,
+    docstring): the base strategies c0..c12, then the improvers c13 (union
+    re-prune of c2..c8), c14 ((1,2)-swap local search from the best of c0..c13,
     ``local_search_budget * (n + m)`` work; ``0`` disables it), c15
-    (reduce-and-search from the best of c1..c14, ``search_rounds`` rounds of
-    ``search_budget * (n + m)``), and c16 (consensus forcing over c1..c15, up to
+    (reduce-and-search from the best of c0..c14, ``search_rounds`` rounds of
+    ``search_budget * (n + m)``), and c16 (consensus forcing over c0..c15, up to
     ``consensus_rounds`` rounds). c10 and c12 are kept only when they are not larger
     than their reference, c14 and c15 only when they are not larger than their
     start, so ``|c14| <= min(|c1|, ..., |c13|)`` and ``|c15| <= |c14|``.
@@ -645,6 +699,9 @@ def ensemble_candidates(
     cands: dict[str, set[Any]] = {}
 
     # ---- Base strategies ----
+    # 0: exact bipartite remainder if an odd-cycle transversal is supplied;
+    # otherwise the ordinary maximal-matching fallback.
+    cands["c0"] = c0_cover(G, modulator)
     # 1: component amplification of the split graph (indices 0/1) + NetworkX min maximal matching.
     c1_info: dict = {}
     cands["c1"] = c1_cover(G, adj, c1_rule, c1_info)
@@ -661,7 +718,7 @@ def ensemble_candidates(
     # 9: bipartite layers, each solved by matching + bounded Hopcroft-Karp + Koenig.
     c9_info: dict = {}
     cands["c9"] = c9_cover(adj, layer_phases, layer_orders, c9_info)
-    # 10: EDS gadget + treewidth DP on the bipartite components; reference: best of c1..c9.
+    # 10: EDS gadget + treewidth DP on the bipartite components; reference: best of c0..c9.
     best = _best(cands, C10_INPUT_NAMES)
     eds_info: dict = {}
     c10 = prune_redundant_vertices(adj, eds_treewidth.eds_treewidth_cover(adj, best, eds_max_width, eds_budget, eds_info))
@@ -683,21 +740,21 @@ def ensemble_candidates(
     # ---- Improvers ----
     # 13: union of c2..c8, re-pruned.
     cands["c13"] = prune_redundant_vertices(adj, set().union(*(cands[k] for k in C13_INPUT_NAMES)))
-    # 14: budgeted (1,2)-swap iterated local search from the best of c1..c13.
+    # 14: budgeted (1,2)-swap iterated local search from the best of c0..c13.
     best = _best(cands, cands)
     c14 = local_search.improve_vertex_cover(adj, best, budget=local_search_budget)
     cands["c14"] = c14 if len(c14) <= len(best) else set(best)
-    # 15: reduce-and-search from the best of c1..c14.
+    # 15: reduce-and-search from the best of c0..c14.
     best = _best(cands, cands)
     search_info: dict = {}
     c15 = prune_redundant_vertices(
         adj, reduce_search.reduce_search_cover(adj, best, search_rounds, search_budget, info=search_info))
     cands["c15"] = c15 if len(c15) <= len(best) else set(best)
-    # 16: consensus forcing over c1..c15: vertices that all (then most) of them contain are forced
+    # 16: consensus forcing over c0..c15: vertices that all (then most) of them contain are forced
     # into the cover -- deleted from the graph and added to the cover -- and the rest is solved again.
     cons_info: dict = {}
     cands["c16"] = consensus_force.consensus_force_cover(
-        adj, [cands[f"c{i}"] for i in range(1, 16)], _consensus_inner, prune_redundant_vertices,
+        adj, [cands[f"c{i}"] for i in range(16)], _consensus_inner, prune_redundant_vertices,
         rounds=consensus_rounds, info=cons_info)
 
     if info is not None:
@@ -904,16 +961,19 @@ def final_candidates(
     c1_rule: str | None = None,
     layer_phases: int = DEFAULT_LAYER_PHASES,
     layer_orders: int = DEFAULT_LAYER_ORDERS,
+    modulator=None,
 ):
-    """Every strategy of Salvador 0.1.6 (``c1``...``c17``) by name.
+    """Every strategy of Salvador 0.1.7 (``c0``...``c17``) by name.
 
-    ``c1``...``c16`` are the candidates of :func:`ensemble_candidates`. ``c17``
+    ``c0``...``c16`` are the candidates of :func:`ensemble_candidates`. ``c17``
     is the final swap-maximize refinement: :func:`refine_cover` is applied to
-    every candidate ``c1``...``c16`` (with the same maximum-degree vertex
+    every candidate ``c0``...``c16`` (with the same maximum-degree vertex
     ``v_max`` for all of them, and a work budget of ``refine_budget * (n + m)``
     per distinct cover) and the smallest refined cover is kept. A refined
     cover is never larger than its input, so
-    ``|c17| <= min(|c1|, ..., |c16|)``. Identical candidate covers are refined
+    ``|c17| <= min(|c0|, ..., |c16|)``.  In particular, with a valid supplied
+    odd-cycle transversal, c17 is no larger than the certified c0 cover.
+    Identical candidate covers are refined
     only once.
 
     With ``return_refined=True`` the result is ``(candidates, refined)``, where
@@ -927,7 +987,8 @@ def final_candidates(
                                 eds_max_width=eds_max_width, eds_budget=eds_budget,
                                 search_rounds=search_rounds, search_budget=search_budget,
                                 consensus_rounds=consensus_rounds, c1_rule=c1_rule,
-                                layer_phases=layer_phases, layer_orders=layer_orders)
+                                layer_phases=layer_phases, layer_orders=layer_orders,
+                                modulator=modulator)
     if G.number_of_edges() == 0:
         cands[FINAL_NAME] = set()
         return (cands, {k: set() for k in cands}) if return_refined else cands
@@ -949,11 +1010,17 @@ def find_vertex_cover(
     refine_budget: float | None = DEFAULT_REFINE_BUDGET,
     eds_max_width: int = DEFAULT_EDS_MAX_WIDTH,
     eds_budget: float = DEFAULT_EDS_BUDGET,
+    modulator=None,
 ) -> set[Any]:
-    """Return the final cover of Salvador 0.1.6 (``c17``, the smallest refined candidate), in linear time.
+    """Return Salvador 0.1.7's final cover (``c17``) in linear time.
+
+    ``modulator`` may be an odd-cycle transversal.  If supplied and valid, it
+    activates c0's exact bipartite-remainder certificate, and c17 is selected
+    no larger than that certificate.
     """
     return final_candidates(graph, epsilon, refine_budget=refine_budget,
-                            eds_max_width=eds_max_width, eds_budget=eds_budget)[FINAL_NAME]
+                            eds_max_width=eds_max_width, eds_budget=eds_budget,
+                            modulator=modulator)[FINAL_NAME]
 
 
 def find_vertex_cover_brute_force(graph: nx.Graph) -> set[Any] | None:
