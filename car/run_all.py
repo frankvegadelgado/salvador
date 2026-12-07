@@ -38,6 +38,7 @@ SCRIPTS: dict[str, tuple[str, list[str]]] = {
     "c9_layers":      ("car_c9_layers.py",      ["--quick"]),
     "regular":        ("car_regular.py",        ["--quick"]),
     "bipartite":      ("car_bipartite.py",      ["--quick", "--max-n", "1000"]),
+    "almost_bipartite": ("car_almost_bipartite.py", ["--quick", "--max-n", "1000", "--exact-time", "20"]),
     "yes_instances":  ("car_yes_instances.py",  ["--quick", "--max-n", "1280", "--exact-time", "20"]),
     "mechanism":      ("car_mechanism.py",      ["--quick", "--exact-time", "20"]),
     "triangle_free":  ("car_triangle_free.py",  ["--quick", "--max-n", "2000", "--exact-time", "20",
@@ -58,7 +59,7 @@ def main() -> None:
 
     if args.list:
         for name, (script, quick) in SCRIPTS.items():
-            print(f"{name:15} {script:24} quick: {' '.join(quick)}")
+            print(f"{name:17} {script:24} quick: {' '.join(quick)}")
         return
 
     names = [n for n in (args.only or list(SCRIPTS)) if n not in args.skip]
@@ -74,13 +75,13 @@ def main() -> None:
         dt = time.time() - t0
         status = "ok" if code == 0 else f"FAILED (exit {code})"
         print(f"=== {name}: {status} in {dt:.1f} s", flush=True)
-        log_lines.append(f"{name:15} {status:18} {dt:10.1f} s   {' '.join(cmd[1:])}")
+        log_lines.append(f"{name:17} {status:18} {dt:10.1f} s   {' '.join(cmd[1:])}")
         if code != 0:
             failures.append(name)
             if args.stop_on_error:
                 break
     total = time.time() - started
-    log_lines.append(f"{'total':15} {'':18} {total:10.1f} s   mode: {'quick' if args.quick else 'full'}")
+    log_lines.append(f"{'total':17} {'':18} {total:10.1f} s   mode: {'quick' if args.quick else 'full'}")
     (HERE / "run_all_log.txt").write_text("\n".join(log_lines) + "\n", encoding="utf-8")
     print("\n" + "\n".join(log_lines))
     if failures:
