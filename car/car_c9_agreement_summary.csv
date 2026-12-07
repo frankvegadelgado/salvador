@@ -1,0 +1,26 @@
+group,instances,agree_all,min_frac_layer0,total_missing,max_layers,exact_natural,applicable,applicable_holds_planted,tau_known,tau_known_applicable,applicable_holds_tau,holds_tau_all,seconds
+"OCT modulator k=00",12,12,1.0,0,1,9,9,9,12,9,9,9,0.0
+"OCT modulator k=01",12,9,0.9889033942558747,32,2,8,6,6,12,6,6,8,0.0
+"OCT modulator k=02",12,5,0.9709677419354839,94,2,10,4,4,12,4,4,9,0.0
+"OCT modulator k=04",12,1,0.9071757735352205,373,2,8,1,1,12,1,1,8,0.0
+"OCT modulator k=08",12,1,0.9102564102564102,482,3,8,1,1,12,1,1,10,0.0
+"OCT modulator k=12",12,0,0.8,740,4,8,0,0,0,0,0,0,0.0
+"OCT modulator k=16",12,0,0.7985611510791367,12711,4,7,0,0,0,0,0,0,0.0
+"odd-cycle edges q=01",12,11,0.9999666232769266,1,2,8,8,8,12,8,8,9,0.0
+"odd-cycle edges q=02",12,10,0.9845559845559846,7,2,8,6,6,12,6,6,9,0.0
+"odd-cycle edges q=04",12,6,0.9773584905660377,48,2,8,6,6,12,6,6,10,0.0
+"odd-cycle edges q=08",10,3,0.9024390243902439,118,2,7,3,3,10,3,3,9,0.0
+"odd-cycle edges q=20",12,1,0.9010989010989011,279,2,8,1,1,0,0,0,0,0.0
+"odd-cycle edges q=60",12,0,0.7733990147783252,1265,3,9,0,0,0,0,0,0,0.0
+"delta-almost-bipartite delta=0.01",12,3,0.9139344262295082,3401,3,9,3,3,4,2,2,3,0.0
+"delta-almost-bipartite delta=0.02",12,1,0.8076923076923077,8846,3,9,1,1,4,1,1,3,0.0
+"delta-almost-bipartite delta=0.05",12,0,0.7017310252996005,23773,3,10,0,0,0,0,0,0,0.0
+"delta-almost-bipartite delta=0.10",12,0,0.7244494635798984,27076,3,9,0,0,0,0,0,0,0.0
+"delta-almost-bipartite delta=0.20",12,0,0.6920238876903355,33107,4,8,0,0,0,0,0,0,0.0
+"planted near-half delta=0.02 d_in=0.5",6,6,1.0,0,3,6,6,6,0,0,0,0,0.0
+"planted near-half delta=0.02 d_in=2.0",6,6,1.0,0,3,6,6,6,0,0,0,0,0.0
+"planted near-half delta=0.05 d_in=0.5",6,6,1.0,0,3,5,5,5,0,0,0,0,0.0
+"planted near-half delta=0.05 d_in=2.0",6,6,1.0,0,3,6,6,6,0,0,0,0,0.0
+"planted near-half delta=0.10 d_in=0.5",6,6,1.0,0,3,5,5,5,0,0,0,0,0.0
+"planted near-half delta=0.10 d_in=2.0",6,6,1.0,0,3,6,6,6,0,0,0,0,0.0
+"ALL",250,99,0.6920238876903355,112353,4,185,83,83,114,47,47,87,0.0

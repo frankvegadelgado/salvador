@@ -1,0 +1,251 @@
+group,name,n,m,modulator,components,components_with_gmx,components_agree,gmx_edges,missing,frac_layer0,agree_all,layer0_edges,max_layers,layers_total,exact_natural,size_natural,tau,planted,bound,holds_tau,holds_planted,applicable
+"OCT modulator k=00",oct_n200_d3_k0_r0,200,299,0,2,2,2,299,0,1.0,True,299,1,2,True,89,89,89,0,True,True,True
+"OCT modulator k=01",oct_n200_d3_k1_r0,200,270,1,3,3,3,264,0,1.0,True,270,1,3,True,88,88,88,0,True,True,True
+"OCT modulator k=02",oct_n200_d3_k2_r0,200,292,2,2,2,1,280,2,0.9928571428571429,False,286,2,3,True,94,94,94,2,True,True,False
+"OCT modulator k=04",oct_n200_d3_k4_r0,200,310,4,3,3,2,282,10,0.9645390070921985,False,295,2,4,True,96,94,95,4,True,True,False
+"OCT modulator k=08",oct_n200_d3_k8_r0,200,376,8,2,2,1,312,28,0.9102564102564102,False,333,3,4,True,102,98,98,16,True,True,False
+"OCT modulator k=12",oct_n200_d3_k12_r0,200,391,12,1,1,0,286,27,0.9055944055944056,False,340,3,3,True,107,,99,24,,True,False
+"OCT modulator k=16",oct_n200_d3_k16_r0,200,433,16,1,1,0,278,56,0.7985611510791367,False,330,3,3,True,109,,103,32,,True,False
+"odd-cycle edges q=01",oddedges_n200_d3_q1_r0,200,329,1,1,1,1,322,0,1.0,True,328,2,2,True,94,94,94,1,True,True,True
+"odd-cycle edges q=02",oddedges_n200_d3_q2_r0,200,312,2,1,1,1,307,0,1.0,True,309,2,2,True,93,93,94,2,True,True,True
+"odd-cycle edges q=04",oddedges_n200_d3_q4_r0,200,279,4,2,2,1,265,6,0.9773584905660377,False,271,2,3,True,93,92,93,4,True,True,False
+"odd-cycle edges q=08",oddedges_n200_d3_q8_r0,200,323,8,2,2,1,287,28,0.9024390243902439,False,290,2,3,True,97,95,96,8,True,True,False
+"odd-cycle edges q=20",oddedges_n200_d3_q20_r0,200,357,19,1,1,0,273,27,0.9010989010989011,False,316,2,2,True,109,,102,19,,True,False
+"odd-cycle edges q=60",oddedges_n200_d3_q60_r0,200,347,54,1,1,0,145,27,0.8137931034482758,False,276,2,2,True,106,,109,54,,True,False
+"delta-almost-bipartite delta=0.01",delta_n200_d3_delta0.01_r0,200,309,2,1,1,1,296,0,1.0,True,303,2,2,True,93,93,93,2,True,True,True
+"delta-almost-bipartite delta=0.02",delta_n200_d3_delta0.02_r0,200,315,4,3,3,2,286,55,0.8076923076923077,False,258,2,4,True,106,93,93,4,False,False,False
+"delta-almost-bipartite delta=0.05",delta_n200_d3_delta0.05_r0,200,362,10,2,2,1,291,19,0.9347079037800687,False,326,2,3,True,101,,98,10,,True,False
+"delta-almost-bipartite delta=0.10",delta_n200_d3_delta0.1_r0,200,414,20,1,1,0,272,60,0.7794117647058824,False,322,2,2,True,109,,104,20,,True,False
+"delta-almost-bipartite delta=0.20",delta_n200_d3_delta0.2_r0,200,529,40,1,1,0,242,54,0.7768595041322314,False,396,3,3,True,130,,114,80,,True,False
+"OCT modulator k=00",oct_n200_d8_k0_r0,200,829,0,1,1,1,829,0,1.0,True,829,1,1,True,100,100,100,0,True,True,True
+"OCT modulator k=01",oct_n200_d8_k1_r0,200,784,1,1,1,1,768,0,1.0,True,775,2,2,True,100,100,100,1,True,True,True
+"OCT modulator k=02",oct_n200_d8_k2_r0,200,840,2,1,1,1,808,0,1.0,True,821,2,2,True,101,101,101,2,True,True,True
+"OCT modulator k=04",oct_n200_d8_k4_r0,200,834,4,1,1,0,767,14,0.9817470664928292,False,793,2,2,True,102,102,102,4,True,True,False
+"OCT modulator k=08",oct_n200_d8_k8_r0,200,922,8,1,1,1,779,0,1.0,True,859,3,3,True,104,104,104,16,True,True,True
+"OCT modulator k=12",oct_n200_d8_k12_r0,200,964,12,1,1,0,739,5,0.993234100135318,False,864,3,3,True,108,,106,24,,True,False
+"OCT modulator k=16",oct_n200_d8_k16_r0,200,1104,16,1,1,0,789,21,0.973384030418251,False,950,4,4,True,108,,108,48,,True,False
+"odd-cycle edges q=01",oddedges_n200_d8_q1_r0,200,810,1,1,1,1,803,0,1.0,True,809,2,2,True,101,100,100,1,True,True,True
+"odd-cycle edges q=02",oddedges_n200_d8_q2_r0,200,770,2,1,1,1,750,0,1.0,True,768,2,2,True,101,101,101,2,True,True,True
+"odd-cycle edges q=04",oddedges_n200_d8_q4_r0,200,859,4,1,1,1,828,0,1.0,True,855,2,2,True,101,101,101,4,True,True,True
+"odd-cycle edges q=08",oddedges_n200_d8_q8_r0,200,815,8,1,1,1,742,0,1.0,True,807,2,2,True,100,100,100,8,True,True,True
+"odd-cycle edges q=20",oddedges_n200_d8_q20_r0,200,844,19,1,1,0,680,14,0.9794117647058823,False,799,2,2,True,110,,108,19,,True,False
+"odd-cycle edges q=60",oddedges_n200_d8_q60_r0,200,775,54,1,1,0,378,33,0.9126984126984127,False,651,3,3,True,126,,124,108,,True,False
+"delta-almost-bipartite delta=0.01",delta_n200_d8_delta0.01_r0,200,787,2,1,1,1,754,0,1.0,True,775,2,2,True,101,101,101,2,True,True,True
+"delta-almost-bipartite delta=0.02",delta_n200_d8_delta0.02_r0,200,864,4,1,1,1,797,0,1.0,True,835,2,2,True,102,102,102,4,True,True,True
+"delta-almost-bipartite delta=0.05",delta_n200_d8_delta0.05_r0,200,925,10,1,1,0,751,224,0.7017310252996005,False,649,3,3,True,125,,104,20,,False,False
+"delta-almost-bipartite delta=0.10",delta_n200_d8_delta0.1_r0,200,1065,20,1,1,0,725,39,0.9462068965517242,False,874,3,3,True,110,,110,40,,True,False
+"delta-almost-bipartite delta=0.20",delta_n200_d8_delta0.2_r0,200,1349,40,1,1,0,678,53,0.9218289085545722,False,1014,3,3,True,124,,120,80,,True,False
+"planted near-half delta=0.02 d_in=0.5",planted_n200_delta0.02_din0.5_r0,200,629,104,1,0,0,0,0,1.0,True,551,3,3,True,117,,104,208,,True,True
+"planted near-half delta=0.02 d_in=2.0",planted_n200_delta0.02_din2.0_r0,200,736,104,1,0,0,0,0,1.0,True,552,3,3,True,115,,104,208,,True,True
+"planted near-half delta=0.05 d_in=0.5",planted_n200_delta0.05_din0.5_r0,200,634,110,1,0,0,0,0,1.0,True,575,2,2,True,109,,110,110,,True,True
+"planted near-half delta=0.05 d_in=2.0",planted_n200_delta0.05_din2.0_r0,200,741,110,1,0,0,0,0,1.0,True,567,3,3,True,133,,110,220,,True,True
+"planted near-half delta=0.10 d_in=0.5",planted_n200_delta0.1_din0.5_r0,200,658,120,1,0,0,0,0,1.0,True,609,2,2,True,101,,120,120,,True,True
+"planted near-half delta=0.10 d_in=2.0",planted_n200_delta0.1_din2.0_r0,200,730,120,1,0,0,0,0,1.0,True,585,3,3,True,129,,120,240,,True,True
+"OCT modulator k=00",oct_n200_d3_k0_r1,200,297,0,1,1,1,297,0,1.0,True,297,1,1,True,93,93,93,0,True,True,True
+"OCT modulator k=01",oct_n200_d3_k1_r1,200,294,1,1,1,1,288,0,1.0,True,291,2,2,True,89,89,89,1,True,True,True
+"OCT modulator k=02",oct_n200_d3_k2_r1,200,323,2,1,1,0,310,9,0.9709677419354839,False,310,2,2,True,99,96,96,2,False,False,False
+"OCT modulator k=04",oct_n200_d3_k4_r1,200,328,4,1,1,0,301,1,0.9966777408637874,False,317,2,2,True,94,94,95,4,True,True,False
+"OCT modulator k=08",oct_n200_d3_k8_r1,200,359,8,1,1,0,297,5,0.9831649831649831,False,333,3,3,True,102,100,100,16,True,True,False
+"OCT modulator k=12",oct_n200_d3_k12_r1,200,396,12,1,1,0,295,59,0.8,False,310,3,3,True,113,,99,24,,True,False
+"OCT modulator k=16",oct_n200_d3_k16_r1,200,421,16,2,2,1,265,52,0.8037735849056604,False,321,3,4,True,111,,101,32,,True,False
+"odd-cycle edges q=01",oddedges_n200_d3_q1_r1,200,295,1,3,3,3,292,0,1.0,True,294,2,4,True,91,91,91,1,True,True,True
+"odd-cycle edges q=02",oddedges_n200_d3_q2_r1,200,269,2,2,2,1,259,4,0.9845559845559846,False,265,2,3,True,87,86,86,2,True,True,False
+"odd-cycle edges q=04",oddedges_n200_d3_q4_r1,200,290,4,2,2,1,273,3,0.989010989010989,False,286,2,3,True,93,93,93,4,True,True,False
+"odd-cycle edges q=08",oddedges_n200_d3_q8_r1,200,312,7,2,2,1,284,9,0.9683098591549296,False,296,2,3,True,98,95,97,7,True,True,False
+"odd-cycle edges q=20",oddedges_n200_d3_q20_r1,200,313,20,1,1,0,241,7,0.970954356846473,False,293,2,2,True,101,,102,20,,True,False
+"odd-cycle edges q=60",oddedges_n200_d3_q60_r1,200,390,44,1,1,0,203,46,0.7733990147783252,False,311,2,2,True,112,,110,44,,True,False
+"delta-almost-bipartite delta=0.01",delta_n200_d3_delta0.01_r1,200,303,2,1,1,0,290,12,0.9586206896551724,False,291,2,2,True,101,95,95,2,False,False,False
+"delta-almost-bipartite delta=0.02",delta_n200_d3_delta0.02_r1,200,323,4,2,2,1,295,6,0.9796610169491525,False,308,2,3,True,91,90,90,4,True,True,False
+"delta-almost-bipartite delta=0.05",delta_n200_d3_delta0.05_r1,200,332,10,2,2,1,257,7,0.9727626459143969,False,301,3,4,True,93,,91,20,,True,False
+"delta-almost-bipartite delta=0.10",delta_n200_d3_delta0.1_r1,200,401,20,1,1,0,258,45,0.8255813953488372,False,326,3,3,True,110,,101,40,,True,False
+"delta-almost-bipartite delta=0.20",delta_n200_d3_delta0.2_r1,200,539,40,1,1,0,260,55,0.7884615384615384,False,403,3,3,True,121,,115,80,,True,False
+"OCT modulator k=00",oct_n200_d8_k0_r1,200,789,0,1,1,1,789,0,1.0,True,789,1,1,True,100,100,100,0,True,True,True
+"OCT modulator k=01",oct_n200_d8_k1_r1,200,799,1,1,1,0,783,6,0.9923371647509579,False,784,2,2,True,101,100,100,1,True,True,False
+"OCT modulator k=02",oct_n200_d8_k2_r1,200,827,2,1,1,1,794,0,1.0,True,814,2,2,True,101,101,101,2,True,True,True
+"OCT modulator k=04",oct_n200_d8_k4_r1,200,805,4,1,1,0,738,15,0.9796747967479675,False,765,2,2,True,102,102,102,4,True,True,False
+"OCT modulator k=08",oct_n200_d8_k8_r1,200,886,8,1,1,0,745,63,0.9154362416107382,False,765,3,3,True,106,104,104,16,True,True,False
+"OCT modulator k=12",oct_n200_d8_k12_r1,200,978,12,1,1,0,750,8,0.9893333333333333,False,863,4,4,True,108,,106,36,,True,False
+"OCT modulator k=16",oct_n200_d8_k16_r1,200,1021,16,1,1,0,699,61,0.9127324749642346,False,831,3,3,True,113,,108,32,,True,False
+"odd-cycle edges q=01",oddedges_n200_d8_q1_r1,200,772,1,1,1,1,760,0,1.0,True,771,2,2,True,101,100,100,1,True,True,True
+"odd-cycle edges q=02",oddedges_n200_d8_q2_r1,200,780,2,1,1,1,769,0,1.0,True,778,2,2,True,101,101,101,2,True,True,True
+"odd-cycle edges q=04",oddedges_n200_d8_q4_r1,200,806,4,1,1,1,772,0,1.0,True,796,2,2,True,102,102,102,4,True,True,True
+"odd-cycle edges q=08",oddedges_n200_d8_q8_r1,200,798,8,1,1,1,727,0,1.0,True,790,2,2,True,106,102,102,8,True,True,True
+"odd-cycle edges q=20",oddedges_n200_d8_q20_r1,200,823,19,1,1,1,668,0,1.0,True,803,2,2,True,107,,108,19,,True,True
+"odd-cycle edges q=60",oddedges_n200_d8_q60_r1,200,851,52,1,1,0,430,13,0.9697674418604652,False,767,3,3,True,123,,125,104,,True,False
+"delta-almost-bipartite delta=0.01",delta_n200_d8_delta0.01_r1,200,805,2,1,1,0,772,9,0.9883419689119171,False,784,2,2,True,102,101,101,2,True,True,False
+"delta-almost-bipartite delta=0.02",delta_n200_d8_delta0.02_r1,200,802,4,1,1,0,736,5,0.9932065217391305,False,769,2,2,True,103,102,102,4,True,True,False
+"delta-almost-bipartite delta=0.05",delta_n200_d8_delta0.05_r1,200,914,10,1,1,0,742,29,0.9609164420485176,False,818,3,3,True,105,,105,20,,True,False
+"delta-almost-bipartite delta=0.10",delta_n200_d8_delta0.1_r1,200,1055,20,1,1,0,713,98,0.8625525946704067,False,811,3,3,True,117,,110,40,,True,False
+"delta-almost-bipartite delta=0.20",delta_n200_d8_delta0.2_r1,200,1335,40,1,1,0,658,64,0.9027355623100304,False,992,3,3,True,127,,120,80,,True,False
+"planted near-half delta=0.02 d_in=0.5",planted_n200_delta0.02_din0.5_r1,200,639,104,1,0,0,0,0,1.0,True,604,2,2,True,112,,104,104,,True,True
+"planted near-half delta=0.02 d_in=2.0",planted_n200_delta0.02_din2.0_r1,200,772,104,1,0,0,0,0,1.0,True,602,3,3,True,119,,104,208,,True,True
+"planted near-half delta=0.05 d_in=0.5",planted_n200_delta0.05_din0.5_r1,200,596,110,1,0,0,0,0,1.0,True,564,2,2,True,110,,110,110,,True,True
+"planted near-half delta=0.05 d_in=2.0",planted_n200_delta0.05_din2.0_r1,200,725,110,1,0,0,0,0,1.0,True,507,3,3,True,142,,110,220,,True,True
+"planted near-half delta=0.10 d_in=0.5",planted_n200_delta0.1_din0.5_r1,200,580,120,1,0,0,0,0,1.0,True,532,2,2,True,105,,120,120,,True,True
+"planted near-half delta=0.10 d_in=2.0",planted_n200_delta0.1_din2.0_r1,200,710,120,1,0,0,0,0,1.0,True,599,3,3,True,130,,120,240,,True,True
+"OCT modulator k=00",oct_n1000_d3_k0_r0,1000,1400,0,6,6,6,1400,0,1.0,True,1400,1,6,True,447,447,447,0,True,True,True
+"OCT modulator k=01",oct_n1000_d3_k1_r0,1000,1479,1,5,5,5,1473,0,1.0,True,1477,2,6,False,462,458,458,1,False,False,False
+"OCT modulator k=02",oct_n1000_d3_k2_r0,1000,1544,2,2,2,1,1532,2,0.9986945169712794,False,1541,2,3,True,469,469,469,2,True,True,False
+"OCT modulator k=04",oct_n1000_d3_k4_r0,1000,1547,4,4,4,3,1519,141,0.9071757735352205,False,1405,2,5,False,477,461,461,4,False,False,False
+"OCT modulator k=08",oct_n1000_d3_k8_r0,1000,1596,8,4,4,3,1533,3,0.9980430528375734,False,1572,2,5,False,467,467,468,8,True,True,False
+"OCT modulator k=12",oct_n1000_d3_k12_r0,1000,1575,12,4,4,3,1471,115,0.9218218898708361,False,1443,3,6,False,490,,472,24,,True,False
+"OCT modulator k=16",oct_n1000_d3_k16_r0,1000,1651,16,4,4,3,1499,35,0.9766511007338226,False,1572,3,6,False,481,,476,32,,True,False
+"odd-cycle edges q=01",oddedges_n1000_d3_q1_r0,1000,1552,1,8,8,8,1548,0,1.0,True,1551,2,9,False,469,469,469,1,True,True,False
+"odd-cycle edges q=02",oddedges_n1000_d3_q2_r0,1000,1531,2,4,4,4,1521,0,1.0,True,1529,2,5,False,464,461,461,2,False,False,False
+"odd-cycle edges q=04",oddedges_n1000_d3_q4_r0,1000,1539,4,5,5,4,1523,1,0.9993434011818779,False,1535,2,6,False,470,468,470,4,True,True,False
+"odd-cycle edges q=08",oddedges_n1000_d3_q8_r0,1000,1526,8,7,7,6,1493,3,0.9979906229068989,False,1518,2,8,False,466,462,465,8,True,True,False
+"odd-cycle edges q=20",oddedges_n1000_d3_q20_r0,1000,1550,20,4,4,3,1478,23,0.9844384303112313,False,1512,2,5,False,468,,469,20,,True,False
+"odd-cycle edges q=60",oddedges_n1000_d3_q60_r0,1000,1603,58,4,4,3,1377,108,0.9215686274509804,False,1444,2,5,False,498,,494,58,,True,False
+"delta-almost-bipartite delta=0.01",delta_n1000_d3_delta0.01_r0,1000,1537,10,2,2,1,1464,126,0.9139344262295082,False,1400,2,3,False,479,,465,10,,False,False
+"delta-almost-bipartite delta=0.02",delta_n1000_d3_delta0.02_r0,1000,1609,20,3,3,2,1468,160,0.8910081743869209,False,1429,2,4,True,494,,470,20,,False,False
+"delta-almost-bipartite delta=0.05",delta_n1000_d3_delta0.05_r0,1000,1706,50,3,3,2,1358,242,0.8217967599410898,False,1392,2,4,True,540,,485,50,,False,False
+"delta-almost-bipartite delta=0.10",delta_n1000_d3_delta0.1_r0,1000,2098,100,2,2,1,1393,267,0.8083273510409189,False,1674,2,3,True,562,,522,100,,True,False
+"delta-almost-bipartite delta=0.20",delta_n1000_d3_delta0.2_r0,1000,2657,200,1,1,0,1239,288,0.7675544794188862,False,1989,3,3,False,621,,570,400,,True,False
+"OCT modulator k=00",oct_n1000_d8_k0_r0,1000,3979,0,1,1,1,3979,0,1.0,True,3979,1,1,True,499,499,499,0,True,True,True
+"OCT modulator k=01",oct_n1000_d8_k1_r0,1000,4095,1,1,1,0,4079,9,0.9977935768570728,False,4078,2,2,True,501,500,500,1,True,True,False
+"OCT modulator k=02",oct_n1000_d8_k2_r0,1000,3956,2,1,1,0,3923,37,0.9905684425184808,False,3909,2,2,True,501,501,501,2,True,True,False
+"OCT modulator k=04",oct_n1000_d8_k4_r0,1000,4107,4,1,1,1,4041,0,1.0,True,4074,2,2,True,502,502,502,4,True,True,True
+"OCT modulator k=08",oct_n1000_d8_k8_r0,1000,4200,8,1,1,0,4055,98,0.9758323057953144,False,4053,3,3,True,505,504,504,16,True,True,False
+"OCT modulator k=12",oct_n1000_d8_k12_r0,1000,4193,12,1,1,0,3963,81,0.979560938682816,False,4019,3,3,True,507,,506,24,,True,False
+"OCT modulator k=16",oct_n1000_d8_k16_r0,1000,4361,16,1,1,0,4039,166,0.9589007179995048,False,4061,3,3,True,511,,508,32,,True,False
+"odd-cycle edges q=01",oddedges_n1000_d8_q1_r0,1000,3883,1,1,1,1,3875,0,1.0,True,3882,2,2,True,500,500,500,1,True,True,True
+"odd-cycle edges q=02",oddedges_n1000_d8_q2_r0,1000,4059,2,1,1,1,4037,0,1.0,True,4057,2,2,True,502,500,500,2,True,True,True
+"odd-cycle edges q=04",oddedges_n1000_d8_q4_r0,1000,3947,4,1,1,1,3914,0,1.0,True,3943,2,2,True,503,501,501,4,True,True,True
+"odd-cycle edges q=08",oddedges_n1000_d8_q8_r0,1000,4010,8,1,1,0,3935,37,0.9905972045743329,False,3967,2,2,True,505,504,504,8,True,True,False
+"odd-cycle edges q=20",oddedges_n1000_d8_q20_r0,1000,3937,20,1,1,0,3771,8,0.9978785468045611,False,3910,2,2,True,512,,509,20,,True,False
+"odd-cycle edges q=60",oddedges_n1000_d8_q60_r0,1000,4174,57,1,1,0,3683,7,0.9980993755090959,False,4098,2,2,True,528,,528,57,,True,False
+"delta-almost-bipartite delta=0.01",delta_n1000_d8_delta0.01_r0,1000,4240,10,1,1,1,4073,0,1.0,True,4164,2,2,True,505,,505,10,,True,True
+"delta-almost-bipartite delta=0.02",delta_n1000_d8_delta0.02_r0,1000,4327,20,1,1,0,3989,235,0.9410879919779394,False,3947,3,3,True,518,,510,40,,True,False
+"delta-almost-bipartite delta=0.05",delta_n1000_d8_delta0.05_r0,1000,4614,50,1,1,0,3756,180,0.952076677316294,False,4067,3,3,True,535,,525,100,,True,False
+"delta-almost-bipartite delta=0.10",delta_n1000_d8_delta0.1_r0,1000,5243,100,1,1,0,3542,976,0.7244494635798984,False,3683,3,3,True,667,,550,200,,True,False
+"delta-almost-bipartite delta=0.20",delta_n1000_d8_delta0.2_r0,1000,6630,200,1,1,0,3227,747,0.7685156492097924,False,4580,4,4,True,670,,599,600,,True,False
+"planted near-half delta=0.02 d_in=0.5",planted_n1000_delta0.02_din0.5_r0,1000,3052,520,1,0,0,0,0,1.0,True,2806,2,2,True,579,,520,520,,True,True
+"planted near-half delta=0.02 d_in=2.0",planted_n1000_delta0.02_din2.0_r0,1000,3515,520,1,0,0,0,0,1.0,True,2611,3,3,True,608,,520,1040,,True,True
+"planted near-half delta=0.05 d_in=0.5",planted_n1000_delta0.05_din0.5_r0,1000,3205,550,1,0,0,0,0,1.0,True,3000,2,2,True,546,,550,550,,True,True
+"planted near-half delta=0.05 d_in=2.0",planted_n1000_delta0.05_din2.0_r0,1000,3472,550,1,0,0,0,0,1.0,True,2620,3,3,True,605,,550,1100,,True,True
+"planted near-half delta=0.10 d_in=0.5",planted_n1000_delta0.1_din0.5_r0,1000,3094,600,1,0,0,0,0,1.0,True,2882,2,2,True,511,,600,600,,True,True
+"planted near-half delta=0.10 d_in=2.0",planted_n1000_delta0.1_din2.0_r0,1000,3607,600,1,0,0,0,0,1.0,True,2797,3,3,True,659,,600,1200,,True,True
+"OCT modulator k=00",oct_n1000_d3_k0_r1,1000,1541,0,6,6,6,1541,0,1.0,True,1541,1,6,False,471,470,470,0,False,False,False
+"OCT modulator k=01",oct_n1000_d3_k1_r1,1000,1538,1,5,5,4,1532,17,0.9889033942558747,False,1521,2,6,False,467,464,464,1,False,False,False
+"OCT modulator k=02",oct_n1000_d3_k2_r1,1000,1513,2,6,6,6,1500,0,1.0,True,1512,2,7,True,469,469,470,2,True,True,True
+"OCT modulator k=04",oct_n1000_d3_k4_r1,1000,1494,4,8,8,7,1466,4,0.9972714870395635,False,1485,2,9,False,463,462,463,4,True,True,False
+"OCT modulator k=08",oct_n1000_d3_k8_r1,1000,1547,8,6,6,5,1485,52,0.9649831649831649,False,1483,3,8,False,460,452,454,16,True,True,False
+"OCT modulator k=12",oct_n1000_d3_k12_r1,1000,1576,12,6,6,5,1469,184,0.8747447243022464,False,1371,3,8,False,491,,470,24,,True,False
+"OCT modulator k=16",oct_n1000_d3_k16_r1,1000,1630,16,5,5,4,1468,85,0.9420980926430518,False,1505,3,7,False,476,,470,32,,True,False
+"odd-cycle edges q=01",oddedges_n1000_d3_q1_r1,1000,1452,1,5,5,5,1451,0,1.0,True,1452,1,5,False,464,463,464,0,False,True,False
+"odd-cycle edges q=02",oddedges_n1000_d3_q2_r1,1000,1511,2,6,6,6,1502,0,1.0,True,1509,2,7,False,460,460,460,2,True,True,False
+"odd-cycle edges q=04",oddedges_n1000_d3_q4_r1,1000,1511,4,3,3,2,1496,21,0.9859625668449198,False,1486,2,4,False,464,463,464,4,True,True,False
+"odd-cycle edges q=08",oddedges_n1000_d3_q8_r1,1000,1580,8,3,3,2,1547,10,0.9935358758888171,False,1566,2,4,False,470,468,471,8,True,True,False
+"odd-cycle edges q=20",oddedges_n1000_d3_q20_r1,1000,1534,20,10,10,9,1445,19,0.9868512110726644,False,1501,2,11,False,476,,475,20,,True,False
+"odd-cycle edges q=60",oddedges_n1000_d3_q60_r1,1000,1487,59,4,3,2,1264,136,0.8924050632911392,False,1309,2,5,True,486,,474,59,,True,False
+"delta-almost-bipartite delta=0.01",delta_n1000_d3_delta0.01_r1,1000,1577,10,7,7,6,1501,53,0.9646902065289806,False,1507,2,8,True,477,,474,10,,True,False
+"delta-almost-bipartite delta=0.02",delta_n1000_d3_delta0.02_r1,1000,1644,20,5,5,4,1496,278,0.8141711229946524,False,1345,2,6,False,511,,466,20,,False,False
+"delta-almost-bipartite delta=0.05",delta_n1000_d3_delta0.05_r1,1000,1817,50,2,2,1,1458,147,0.8991769547325102,False,1589,2,3,True,504,,495,50,,True,False
+"delta-almost-bipartite delta=0.10",delta_n1000_d3_delta0.1_r1,1000,2077,100,2,2,1,1373,225,0.8361252731245448,False,1667,2,3,False,547,,514,100,,True,False
+"delta-almost-bipartite delta=0.20",delta_n1000_d3_delta0.2_r1,1000,2552,200,1,1,0,1177,298,0.7468139337298216,False,1900,3,3,True,604,,562,400,,True,False
+"OCT modulator k=00",oct_n1000_d8_k0_r1,1000,3910,0,1,1,1,3910,0,1.0,True,3910,1,1,True,499,499,499,0,True,True,True
+"OCT modulator k=01",oct_n1000_d8_k1_r1,1000,4102,1,1,1,1,4086,0,1.0,True,4097,2,2,True,500,500,500,1,True,True,True
+"OCT modulator k=02",oct_n1000_d8_k2_r1,1000,3990,2,1,1,0,3957,4,0.9989891331817033,False,3970,2,2,True,501,501,501,2,True,True,False
+"OCT modulator k=04",oct_n1000_d8_k4_r1,1000,4054,4,1,1,0,3988,6,0.9984954864593781,False,4020,2,2,True,502,501,501,4,True,True,False
+"OCT modulator k=08",oct_n1000_d8_k8_r1,1000,4075,8,1,1,0,3932,1,0.9997456765005086,False,4013,3,3,True,504,504,504,16,True,True,False
+"OCT modulator k=12",oct_n1000_d8_k12_r1,1000,4156,12,1,1,0,3932,83,0.9788911495422177,False,3973,3,3,True,506,,505,24,,True,False
+"OCT modulator k=16",oct_n1000_d8_k16_r1,1000,4202,16,1,1,0,3897,16,0.9958942776494739,False,4051,3,3,True,508,,507,32,,True,False
+"odd-cycle edges q=01",oddedges_n1000_d8_q1_r1,1000,3995,1,1,1,1,3988,0,1.0,True,3994,2,2,True,500,500,500,1,True,True,True
+"odd-cycle edges q=02",oddedges_n1000_d8_q2_r1,1000,4002,2,1,1,1,3980,0,1.0,True,4000,2,2,True,501,501,501,2,True,True,True
+"odd-cycle edges q=04",oddedges_n1000_d8_q4_r1,1000,4005,4,1,1,1,3963,0,1.0,True,4001,2,2,True,500,500,500,4,True,True,True
+"odd-cycle edges q=08",oddedges_n1000_d8_q8_r1,1000,4069,8,1,1,1,3998,0,1.0,True,4057,2,2,True,503,503,503,8,True,True,True
+"odd-cycle edges q=20",oddedges_n1000_d8_q20_r1,1000,4019,20,1,1,0,3836,6,0.9984358706986444,False,3984,2,2,True,511,,508,20,,True,False
+"odd-cycle edges q=60",oddedges_n1000_d8_q60_r1,1000,4025,59,1,1,0,3524,57,0.9838251986379115,False,3882,2,2,True,529,,529,59,,True,False
+"delta-almost-bipartite delta=0.01",delta_n1000_d8_delta0.01_r1,1000,4058,10,1,1,0,3885,16,0.9958815958815959,False,3970,3,3,True,505,,505,20,,True,False
+"delta-almost-bipartite delta=0.02",delta_n1000_d8_delta0.02_r1,1000,4316,20,1,1,0,3969,166,0.9581758629377677,False,4017,3,3,True,519,,509,40,,True,False
+"delta-almost-bipartite delta=0.05",delta_n1000_d8_delta0.05_r1,1000,4690,50,1,1,0,3847,922,0.760332726800104,False,3474,3,3,True,618,,525,100,,True,False
+"delta-almost-bipartite delta=0.10",delta_n1000_d8_delta0.1_r1,1000,5331,100,1,1,0,3644,315,0.9135565312843029,False,4342,3,3,True,578,,550,200,,True,False
+"delta-almost-bipartite delta=0.20",delta_n1000_d8_delta0.2_r1,1000,6607,200,1,1,0,3200,588,0.81625,False,4699,3,3,True,652,,600,400,,True,False
+"planted near-half delta=0.02 d_in=0.5",planted_n1000_delta0.02_din0.5_r1,1000,3166,520,2,0,0,0,0,1.0,True,2917,2,3,True,575,,520,520,,True,True
+"planted near-half delta=0.02 d_in=2.0",planted_n1000_delta0.02_din2.0_r1,1000,3458,520,1,0,0,0,0,1.0,True,2574,3,3,True,611,,520,1040,,True,True
+"planted near-half delta=0.05 d_in=0.5",planted_n1000_delta0.05_din0.5_r1,1000,3117,550,1,0,0,0,0,1.0,True,2793,2,2,True,553,,550,550,,True,True
+"planted near-half delta=0.05 d_in=2.0",planted_n1000_delta0.05_din2.0_r1,1000,3630,550,1,0,0,0,0,1.0,True,2702,3,3,True,623,,550,1100,,True,True
+"planted near-half delta=0.10 d_in=0.5",planted_n1000_delta0.1_din0.5_r1,1000,3141,600,1,0,0,0,0,1.0,True,2725,2,2,True,524,,600,600,,True,True
+"planted near-half delta=0.10 d_in=2.0",planted_n1000_delta0.1_din2.0_r1,1000,3604,600,1,0,0,0,0,1.0,True,2698,3,3,True,673,,600,1200,,True,True
+"OCT modulator k=00",oct_n5000_d3_k0_r0,5000,7573,0,22,22,22,7573,0,1.0,True,7573,1,22,False,2336,2328,2328,0,False,False,False
+"OCT modulator k=01",oct_n5000_d3_k1_r0,5000,7412,1,26,26,26,7406,0,1.0,True,7410,2,27,False,2321,2308,2308,1,False,False,False
+"OCT modulator k=02",oct_n5000_d3_k2_r0,5000,7434,2,28,28,27,7422,3,0.9995957962813258,False,7428,2,29,False,2312,2297,2298,2,False,False,False
+"OCT modulator k=04",oct_n5000_d3_k4_r0,5000,7520,4,24,24,23,7492,6,0.9991991457554725,False,7510,2,25,False,2321,2308,2308,4,False,False,False
+"OCT modulator k=08",oct_n5000_d3_k8_r0,5000,7491,8,32,32,31,7430,71,0.9904441453566621,False,7412,2,33,False,2345,2325,2326,8,False,False,False
+"OCT modulator k=12",oct_n5000_d3_k12_r0,5000,7653,12,23,23,22,7546,20,0.9973495891863239,False,7601,3,25,False,2319,,2309,24,,True,False
+"OCT modulator k=16",oct_n5000_d3_k16_r0,5000,7584,16,19,19,18,7424,454,0.9388469827586207,False,7102,3,21,False,2384,,2325,32,,False,False
+"odd-cycle edges q=01",oddedges_n5000_d3_q1_r0,5000,7642,1,19,19,19,7640,0,1.0,True,7641,2,20,False,2342,2336,2337,1,False,False,False
+"odd-cycle edges q=02",oddedges_n5000_d3_q2_r0,5000,7363,2,29,29,29,7357,0,1.0,True,7361,2,30,False,2307,2304,2304,2,False,False,False
+"odd-cycle edges q=04",oddedges_n5000_d3_q4_r0,5000,7466,4,23,23,22,7451,3,0.9995973694806066,False,7461,2,24,False,2313,2302,2303,4,False,False,False
+"odd-cycle edges q=08",oddedges_n5000_d3_q8_r0,5000,7364,8,24,24,23,7333,29,0.9960452747852175,False,7328,2,25,False,2307,2293,2295,8,False,False,False
+"odd-cycle edges q=20",oddedges_n5000_d3_q20_r0,5000,7525,20,25,25,24,7442,31,0.9958344531040043,False,7473,2,26,False,2324,,2320,20,,True,False
+"odd-cycle edges q=60",oddedges_n5000_d3_q60_r0,5000,7731,60,25,25,24,7469,192,0.9742937474896238,False,7502,2,26,False,2386,,2366,60,,True,False
+"delta-almost-bipartite delta=0.01",delta_n5000_d3_delta0.01_r0,5000,7615,50,28,28,27,7252,278,0.9616657473800331,False,7275,2,29,False,2354,,2313,50,,True,False
+"delta-almost-bipartite delta=0.02",delta_n5000_d3_delta0.02_r0,5000,7956,100,23,23,22,7262,797,0.8902506196640044,False,7032,2,24,False,2443,,2363,100,,True,False
+"delta-almost-bipartite delta=0.05",delta_n5000_d3_delta0.05_r0,5000,8829,250,13,13,12,7074,870,0.8770144189991518,False,7561,2,14,False,2581,,2461,250,,True,False
+"delta-almost-bipartite delta=0.10",delta_n5000_d3_delta0.1_r0,5000,10182,500,9,9,8,6685,1408,0.7893792071802543,False,7968,3,11,False,2757,,2588,1000,,True,False
+"delta-almost-bipartite delta=0.20",delta_n5000_d3_delta0.2_r0,5000,12908,1000,1,1,0,5887,1442,0.7550535077288942,False,9632,3,3,False,3085,,2843,2000,,True,False
+"OCT modulator k=00",oct_n5000_d8_k0_r0,5000,20054,0,1,1,1,20054,0,1.0,True,20054,1,1,True,2500,2500,2500,0,True,True,True
+"OCT modulator k=01",oct_n5000_d8_k1_r0,5000,20101,1,1,1,1,20085,0,1.0,True,20091,2,2,True,2497,2497,2497,1,True,True,True
+"OCT modulator k=02",oct_n5000_d8_k2_r0,5000,20159,2,1,1,1,20127,0,1.0,True,20143,2,2,True,2501,2501,2501,2,True,True,True
+"OCT modulator k=04",oct_n5000_d8_k4_r0,5000,19909,4,1,1,0,19841,15,0.9992439897182601,False,19862,2,2,True,2501,2500,2500,4,True,True,False
+"OCT modulator k=08",oct_n5000_d8_k8_r0,5000,20270,8,1,1,0,20127,54,0.997317036816217,False,20152,2,2,True,2505,2503,2503,8,True,True,False
+"OCT modulator k=12",oct_n5000_d8_k12_r0,5000,20206,12,1,1,0,19984,65,0.9967473979183347,False,20040,3,3,True,2506,,2504,24,,True,False
+"OCT modulator k=16",oct_n5000_d8_k16_r0,5000,20345,16,1,1,0,20029,52,0.997403764541415,False,20145,3,3,True,2508,,2505,32,,True,False
+"odd-cycle edges q=01",oddedges_n5000_d8_q1_r0,5000,19760,1,1,1,1,19751,0,1.0,True,19759,2,2,True,2500,2500,2500,1,True,True,True
+"odd-cycle edges q=02",oddedges_n5000_d8_q2_r0,5000,19919,2,1,1,0,19900,3,0.9998492462311558,False,19915,2,2,True,2498,2498,2498,2,True,True,False
+"odd-cycle edges q=04",oddedges_n5000_d8_q4_r0,5000,20224,4,1,1,1,20192,0,1.0,True,20220,2,2,True,2500,2500,2500,4,True,True,True
+"odd-cycle edges q=08",oddedges_n5000_d8_q8_r0,5000,19892,8,1,1,0,19825,2,0.9998991172761664,False,19876,2,2,True,2504,2503,2503,8,True,True,False
+"odd-cycle edges q=20",oddedges_n5000_d8_q20_r0,5000,20071,20,1,1,0,19906,20,0.9989952778056868,False,20032,2,2,True,2507,,2507,20,,True,False
+"odd-cycle edges q=60",oddedges_n5000_d8_q60_r0,5000,19899,60,1,1,0,19413,25,0.998712203162829,False,19804,2,2,True,2533,,2521,60,,True,False
+"delta-almost-bipartite delta=0.01",delta_n5000_d8_delta0.01_r0,5000,20863,50,1,1,0,20010,196,0.9902048975512244,False,20286,3,3,True,2532,,2525,100,,True,False
+"delta-almost-bipartite delta=0.02",delta_n5000_d8_delta0.02_r0,5000,20945,100,1,1,0,19247,511,0.9734504078557698,False,19734,3,3,True,2580,,2547,200,,True,False
+"delta-almost-bipartite delta=0.05",delta_n5000_d8_delta0.05_r0,5000,22967,250,1,1,0,18705,4688,0.7493718257150495,False,16787,3,3,True,3193,,2624,500,,False,False
+"delta-almost-bipartite delta=0.10",delta_n5000_d8_delta0.1_r0,5000,26597,500,1,1,0,18071,4455,0.753472414365558,False,19065,3,3,True,3287,,2750,1000,,True,False
+"delta-almost-bipartite delta=0.20",delta_n5000_d8_delta0.2_r0,5000,32974,1000,1,1,0,15974,3732,0.7663703518217103,False,22859,4,4,True,3408,,3000,3000,,True,False
+"planted near-half delta=0.02 d_in=0.5",planted_n5000_delta0.02_din0.5_r0,5000,15710,2600,1,0,0,0,0,1.0,True,14599,2,2,True,2855,,2600,2600,,True,True
+"planted near-half delta=0.02 d_in=2.0",planted_n5000_delta0.02_din2.0_r0,5000,17534,2600,1,0,0,0,0,1.0,True,12997,3,3,True,3048,,2600,5200,,True,True
+"planted near-half delta=0.05 d_in=0.5",planted_n5000_delta0.05_din0.5_r0,5000,15839,2750,1,0,0,0,0,1.0,True,14387,3,3,True,2788,,2750,5500,,True,True
+"planted near-half delta=0.05 d_in=2.0",planted_n5000_delta0.05_din2.0_r0,5000,17737,2750,1,0,0,0,0,1.0,True,13293,3,3,True,3119,,2750,5500,,True,True
+"planted near-half delta=0.10 d_in=0.5",planted_n5000_delta0.1_din0.5_r0,5000,15768,3000,1,0,0,0,0,1.0,True,14675,2,2,True,2535,,3000,3000,,True,True
+"planted near-half delta=0.10 d_in=2.0",planted_n5000_delta0.1_din2.0_r0,5000,17856,3000,1,0,0,0,0,1.0,True,12946,3,3,True,3473,,3000,6000,,True,True
+"OCT modulator k=00",oct_n20000_d3_k0_r0,20000,29827,0,81,81,81,29827,0,1.0,True,29827,1,81,False,9312,9277,9277,0,False,False,False
+"OCT modulator k=01",oct_n20000_d3_k1_r0,20000,29897,1,104,104,104,29891,0,1.0,True,29895,2,105,False,9291,9249,9249,1,False,False,False
+"OCT modulator k=02",oct_n20000_d3_k2_r0,20000,29921,2,86,86,86,29908,0,1.0,True,29916,2,87,False,9272,9237,9237,2,False,False,False
+"OCT modulator k=04",oct_n20000_d3_k4_r0,20000,30261,4,74,74,73,30234,6,0.9998015479261758,False,30247,2,75,False,9302,9275,9275,4,False,False,False
+"OCT modulator k=08",oct_n20000_d3_k8_r0,20000,29901,8,69,69,68,29837,102,0.9965814257465563,False,29791,3,71,False,9305,9266,9267,16,False,False,False
+"OCT modulator k=12",oct_n20000_d3_k12_r0,20000,30464,12,78,78,77,30360,75,0.9975296442687747,False,30367,2,79,False,9383,,9333,12,,False,False
+"OCT modulator k=16",oct_n20000_d3_k16_r0,20000,30231,16,92,92,91,30078,1441,0.9520912294700445,False,28772,3,94,False,9453,,9268,32,,False,False
+"odd-cycle edges q=01",oddedges_n20000_d3_q1_r0,20000,29970,1,67,67,66,29961,1,0.9999666232769266,False,29969,2,68,False,9281,9254,9254,1,False,False,False
+"odd-cycle edges q=02",oddedges_n20000_d3_q2_r0,20000,29796,2,88,88,88,29791,0,1.0,True,29794,2,89,False,9257,9234,9234,2,False,False,False
+"odd-cycle edges q=04",oddedges_n20000_d3_q4_r0,20000,30329,4,81,81,80,30317,14,0.9995382128838606,False,30314,2,82,False,9313,9276,9276,4,False,False,False
+"odd-cycle edges q=20",oddedges_n20000_d3_q20_r0,20000,30311,20,81,81,80,30229,63,0.9979159085646234,False,30233,2,82,False,9328,,9294,20,,False,False
+"odd-cycle edges q=60",oddedges_n20000_d3_q60_r0,20000,30209,60,90,90,89,29947,59,0.9980298527398404,False,30096,2,91,False,9335,,9311,60,,True,False
+"delta-almost-bipartite delta=0.01",delta_n20000_d3_delta0.01_r0,20000,31453,200,78,78,77,30057,1894,0.936986392520877,False,29285,3,80,False,9601,,9387,400,,True,False
+"delta-almost-bipartite delta=0.02",delta_n20000_d3_delta0.02_r0,20000,32154,400,71,71,70,29335,2771,0.9055394579853417,False,28883,2,72,False,9813,,9475,400,,True,False
+"delta-almost-bipartite delta=0.05",delta_n20000_d3_delta0.05_r0,20000,35702,1000,37,37,36,28704,4960,0.8272017837235228,False,29315,3,39,False,10466,,9843,2000,,True,False
+"delta-almost-bipartite delta=0.10",delta_n20000_d3_delta0.1_r0,20000,40948,2000,21,21,20,26871,5868,0.7816233113765769,False,31925,3,23,False,11193,,10340,4000,,True,False
+"delta-almost-bipartite delta=0.20",delta_n20000_d3_delta0.2_r0,20000,51888,4000,5,5,4,23743,6086,0.7436718190624605,False,38632,3,7,False,12411,,11398,8000,,True,False
+"OCT modulator k=00",oct_n20000_d8_k0_r0,20000,80158,0,1,1,1,80158,0,1.0,True,80158,1,1,True,9995,9995,9995,0,True,True,True
+"OCT modulator k=01",oct_n20000_d8_k1_r0,20000,80113,1,1,1,1,80097,0,1.0,True,80103,2,2,True,9997,9997,9997,1,True,True,True
+"OCT modulator k=02",oct_n20000_d8_k2_r0,20000,80147,2,1,1,0,80114,37,0.9995381581246724,False,80097,2,2,True,9993,9993,9993,2,True,True,False
+"OCT modulator k=04",oct_n20000_d8_k4_r0,20000,79762,4,1,1,0,79696,155,0.99805510941578,False,79591,2,2,True,10007,9998,9998,4,False,False,False
+"OCT modulator k=08",oct_n20000_d8_k8_r0,20000,79923,8,1,1,0,79778,5,0.9999373260798716,False,79858,3,3,True,10001,10001,10001,16,True,True,False
+"OCT modulator k=12",oct_n20000_d8_k12_r0,20000,80106,12,1,1,0,79876,18,0.9997746507085983,False,79984,3,3,True,10005,,10003,24,,True,False
+"OCT modulator k=16",oct_n20000_d8_k16_r0,20000,80042,16,1,1,0,79719,10272,0.8711474052609792,False,69727,3,3,False,10573,,10005,32,,False,False
+"odd-cycle edges q=01",oddedges_n20000_d8_q1_r0,20000,80279,1,1,1,1,80272,0,1.0,True,80278,2,2,True,9996,9996,9996,1,True,True,True
+"odd-cycle edges q=02",oddedges_n20000_d8_q2_r0,20000,79821,2,1,1,1,79809,0,1.0,True,79819,2,2,True,9999,9999,9999,2,True,True,True
+"odd-cycle edges q=04",oddedges_n20000_d8_q4_r0,20000,80049,4,1,1,1,80016,0,1.0,True,80045,2,2,True,9997,9997,9997,4,True,True,True
+"odd-cycle edges q=20",oddedges_n20000_d8_q20_r0,20000,79914,20,1,1,0,79728,61,0.9992348986554285,False,79832,2,2,True,10010,,10005,20,,True,False
+"odd-cycle edges q=60",oddedges_n20000_d8_q60_r0,20000,79779,60,1,1,0,79228,562,0.9929065481900339,False,79137,2,2,True,10033,,10024,60,,True,False
+"delta-almost-bipartite delta=0.01",delta_n20000_d8_delta0.01_r0,20000,82925,200,1,1,0,79518,817,0.9897255967202394,False,80679,3,3,True,10132,,10097,400,,True,False
+"delta-almost-bipartite delta=0.02",delta_n20000_d8_delta0.02_r0,20000,85335,400,1,1,0,78499,3862,0.9508019210435802,False,78768,3,3,True,10316,,10195,800,,True,False
+"delta-almost-bipartite delta=0.05",delta_n20000_d8_delta0.05_r0,20000,92998,1000,1,1,0,76043,11485,0.848967031810949,False,75138,3,3,True,11446,,10499,2000,,True,False
+"delta-almost-bipartite delta=0.10",delta_n20000_d8_delta0.1_r0,20000,106312,2000,1,1,0,72291,13320,0.8157446985101879,False,80183,3,3,True,12379,,10996,4000,,True,False
+"delta-almost-bipartite delta=0.20",delta_n20000_d8_delta0.2_r0,20000,131934,4000,1,1,0,63966,19700,0.6920238876903355,False,87443,4,4,False,15581,,11997,12000,,True,False
+"planted near-half delta=0.02 d_in=0.5",planted_n20000_delta0.02_din0.5_r0,20000,62467,10400,1,0,0,0,0,1.0,True,56420,3,3,True,11575,,10400,20800,,True,True
+"planted near-half delta=0.02 d_in=2.0",planted_n20000_delta0.02_din2.0_r0,20000,70575,10400,1,0,0,0,0,1.0,True,52153,3,3,True,12298,,10400,20800,,True,True
+"planted near-half delta=0.05 d_in=0.5",planted_n20000_delta0.05_din0.5_r0,20000,63169,11000,2,0,0,0,0,1.0,True,52127,3,4,False,11200,,11000,22000,,True,False
+"planted near-half delta=0.05 d_in=2.0",planted_n20000_delta0.05_din2.0_r0,20000,71130,11000,1,0,0,0,0,1.0,True,50787,3,3,True,13579,,11000,22000,,True,True
+"planted near-half delta=0.10 d_in=0.5",planted_n20000_delta0.1_din0.5_r0,20000,63116,12000,2,0,0,0,0,1.0,True,51782,3,4,False,10413,,12000,24000,,True,False
+"planted near-half delta=0.10 d_in=2.0",planted_n20000_delta0.1_din2.0_r0,20000,72605,12000,1,0,0,0,0,1.0,True,53859,3,3,True,13583,,12000,24000,,True,True
